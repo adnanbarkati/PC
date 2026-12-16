@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" class="t-a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept A, Olive Grove · Zaitoon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600&family=Noto+Kufi+Arabic:wght@500;700&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}a{color:inherit}
+[lang=ar]{font-family:"Noto Kufi Arabic",sans-serif}
+.wrap{width:min(100% - 2*clamp(20px,4vw,56px),1280px);margin-inline:auto}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.js .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.16,1,.3,1) var(--d)}
+.js .in .w>span{transform:none}
+.js [data-reveal]{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*90ms)}
+.js [data-reveal].in{opacity:1;transform:none}
+.tablist{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.tablist button{cursor:pointer;font:inherit;border:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.grid.in>*{animation:plate-in .9s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes plate-in{from{opacity:0;transform:translateY(40px) rotate(-8deg) scale(.92)}}
+.marquee{overflow:hidden;white-space:nowrap}.marquee>div{display:inline-flex;gap:40px;animation:mq 40s linear infinite;padding-right:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.cycle{display:inline-block;transition:opacity .35s,transform .35s}.cycle.out{opacity:0;transform:translateY(-30%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:99px;font-weight:600;text-decoration:none;transition:transform .3s,background-color .3s,color .3s}
+.btn:active{transform:scale(.97)}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:16px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js [data-reveal],.js .w>span{opacity:1;transform:none}}
+
+:root{--paper:#f6f1e6;--paper-2:#ece5d4;--olive:#899b3a;--olive-d:#3f4a18;--ink:#1b1c14;--ink-2:#55574a}
+body{background:var(--paper);color:var(--ink-2);font:400 1rem/1.6 Poppins,sans-serif}
+h1,h2{font-family:Marcellus,serif;font-weight:400;color:var(--ink);line-height:1}
+.nav{position:fixed;inset:0 0 auto;z-index:9;display:flex;align-items:center;gap:30px;padding:16px clamp(20px,4vw,56px);transition:background-color .4s,box-shadow .4s}
+.nav.solid{background:rgba(246,241,230,.96);box-shadow:0 1px 0 rgba(63,74,24,.12)}
+.nav img{width:130px}.nav ul{display:flex;gap:28px;margin-left:auto;font-weight:500;color:var(--ink)}.nav a{text-decoration:none}
+.btn--olive{background:var(--olive-d);color:#fff}.btn--olive:hover{background:var(--olive)}
+.btn--line{box-shadow:inset 0 0 0 1.5px var(--olive-d);color:var(--olive-d)}.btn--line:hover{background:var(--olive-d);color:#fff}
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:120px 0 60px;overflow:hidden}
+.hero__grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+.hero__ar{position:absolute;right:-2vw;bottom:-8vh;font:700 clamp(10rem,30vw,28rem)/1 "Noto Kufi Arabic";color:rgba(137,155,58,.09);pointer-events:none}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--olive-d)}
+.kicker::before{content:"";width:28px;height:2px;background:var(--olive)}
+.hero h1{font-size:clamp(3rem,6.4vw,6.4rem);margin:22px 0}
+.hero p{font-size:1.15rem;max-width:30em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.plate{position:relative;justify-self:center;width:min(100%,600px);aspect-ratio:1}
+.plate::before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,var(--paper-2) 0 60%,transparent 61%);transform:scale(.4);opacity:0;animation:halo 1.4s cubic-bezier(.16,1,.3,1) .3s forwards}
+@keyframes halo{to{transform:scale(1.15);opacity:1}}
+.plate img{position:relative;width:100%;filter:drop-shadow(0 40px 40px rgba(60,50,20,.25));transform:rotate(var(--spin,0deg));animation:spin-in 1.8s cubic-bezier(.16,1,.3,1) .2s both}
+@keyframes spin-in{from{transform:translateX(30%) rotate(-140deg) scale(.6);opacity:0}}
+.price-tag{position:absolute;right:6%;bottom:12%;display:grid;place-content:center;gap:4px;width:150px;height:150px;border-radius:50%;background:var(--olive-d);color:#fff;font:500 .8rem/1.2 Poppins;text-align:center;animation:pop 1s cubic-bezier(.34,1.56,.64,1) 1.4s both}
+.price-tag b{display:block;font:400 1.9rem/1 Marcellus}
+@keyframes pop{from{transform:scale(0) rotate(-30deg)}}
+.strip{background:var(--olive-d);color:#f6f1e6;padding:22px 0;font:400 clamp(1.4rem,2.6vw,2.2rem)/1 Marcellus}
+.strip span[lang=ar]{font-size:.85em;color:#cfdc8a}
+.strip i{font-style:normal;color:var(--olive)}
+.menu{padding:120px 0}
+.menu h2,.about h2{font-size:clamp(2.4rem,5vw,4.4rem);margin-bottom:18px}
+.menu .lead{max-width:34em;margin-bottom:40px}
+.tablist button{padding:12px 24px;border-radius:99px;background:var(--paper-2);color:var(--ink);font-weight:500}
+.tablist button[aria-selected=true]{background:var(--olive-d);color:#fff}
+.card{position:relative;display:grid;justify-items:center;text-align:center;gap:6px;padding:28px 20px 24px;border-radius:28px;background:#fff;text-decoration:none;transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 50px -30px rgba(60,50,20,.4)}
+.card__plate{width:82%;aspect-ratio:1;display:grid;place-items:center}
+.card__plate img{max-height:100%;object-fit:contain;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.card:hover .card__plate img{transform:rotate(18deg) scale(1.06)}
+.card__name{font:400 1.45rem/1.2 Marcellus;color:var(--ink);margin-top:10px}
+.card__price{font-weight:600;color:var(--olive-d)}
+.card__go{position:absolute;top:18px;right:18px;padding:6px 14px;border-radius:99px;background:var(--olive);color:#fff;font-size:.8rem;font-weight:600;opacity:0;transform:translateY(-6px);transition:.4s}
+.card:hover .card__go{opacity:1;transform:none}
+.about{padding:0 0 120px}.about__grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about__img{border-radius:28px;overflow:hidden;transform:translateY(var(--drift,0))}.about__img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}.facts div{padding:20px;border-radius:20px;background:var(--paper-2)}.facts b{display:block;font:400 1.3rem Marcellus;color:var(--ink)}
+footer{background:var(--ink);color:#cfcab9;padding:70px 0}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}footer b{color:#fff;font:400 2rem Marcellus}
+@media (max-width:900px){.hero__grid,.about__grid{grid-template-columns:1fr}.nav ul{display:none}.facts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="nav" data-nav><img src="../assets/brand/logo-dark.png" alt="Zaitoon Restaurant"><ul><li><a href="#menu">Menu</a></li><li><a href="#about">About</a></li><li><a href="#visit">Visit</a></li></ul><a class="btn btn--olive" href="https://zaitoon.foodics.online/">Order online</a></header>
+<main>
+<section class="hero"><div class="hero__ar" aria-hidden="true">زيتون</div>
+ <div class="wrap hero__grid">
+  <div><p class="kicker" data-reveal>Pakistani, Indian &amp; Arabic</p>
+   <h1 data-split>Biryani, mandi and charcoal BBQ in Madinah.</h1>
+   <p data-reveal style="--i:2">Slow-cooked rice, grills off real charcoal and halal meat, served to families near the Holy Mosque.</p>
+   <div class="acts" data-reveal style="--i:3"><a class="btn btn--olive" href="https://zaitoon.foodics.online/">Order online</a><a class="btn btn--line" href="#menu">See the menu</a></div></div>
+  <div class="plate" data-spin="0.08"><img src="../assets/dish/chicken-biryani.webp" alt="Chicken biryani"><span class="price-tag">Chicken biryani<b>25 SAR</b></span></div>
+ </div></section>
+<div class="strip marquee"><div data-marquee><span>Mutton Mandi</span><i>✺</i><span>Chicken Biryani</span><i>✺</i><span>Chicken Chowmein</span><i>✺</i><span>Chicken Fried Rice</span><i>✺</i><span>Chicken Mandi</span><i>✺</i><span>Chicken Kabsa</span><i>✺</i><span>Chicken Korma</span><i>✺</i><span>Vegetable Mix</span><i>✺</i><span>Butter Prawn</span><i>✺</i><span>Chicken Karahi</span><i>✺</i><span>Beef Nihari</span><i>✺</i><span>Butter Chicken</span><i>✺</i></div></div>
+<section class="menu" id="menu"><div class="wrap"><h2 data-split>Our menu</h2><p class="lead" data-reveal>Tap a dish to order it online. Prices in Saudi riyals.</p><div class="tabs" data-tabs><div role="tablist" class="tablist"><button role="tab" type="button" aria-selected="true">Rice</button><button role="tab" type="button" aria-selected="false">Curries</button><button role="tab" type="button" aria-selected="false">BBQ</button><button role="tab" type="button" aria-selected="false">Burgers</button></div><div role="tabpanel" class="grid in"><a class="card" href="https://zaitoon.foodics.online/menu/-220238/2142251-mutton-mandi" style="--i:0"><span class="card__plate"><img src="../assets/dish/mutton-mandi.webp" alt="Mutton Mandi" loading="lazy"></span><span class="card__name">Mutton Mandi</span><span class="card__price">130 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220238/2142186-biryani-chicken--single" style="--i:1"><span class="card__plate"><img src="../assets/dish/chicken-biryani.webp" alt="Chicken Biryani" loading="lazy"></span><span class="card__name">Chicken Biryani</span><span class="card__price">25 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220238/2142311-chicken-chowmein" style="--i:2"><span class="card__plate"><img src="../assets/dish/chicken-chowmein.webp" alt="Chicken Chowmein" loading="lazy"></span><span class="card__name">Chicken Chowmein</span><span class="card__price">30 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220238/2142271-chicken-fried-rice" style="--i:3"><span class="card__plate"><img src="../assets/dish/chicken-fried-rice.webp" alt="Chicken Fried Rice" loading="lazy"></span><span class="card__name">Chicken Fried Rice</span><span class="card__price">25 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220238/2142250-chicken-mandi" style="--i:4"><span class="card__plate"><img src="../assets/dish/chicken-mandi.webp" alt="Chicken Mandi" loading="lazy"></span><span class="card__name">Chicken Mandi</span><span class="card__price">35 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220238/2142187-chicken-kabsa--single" style="--i:5"><span class="card__plate"><img src="../assets/dish/chicken-kabsa.webp" alt="Chicken Kabsa" loading="lazy"></span><span class="card__name">Chicken Kabsa</span><span class="card__price">25 SAR</span><span class="card__go">Order</span></a></div><div role="tabpanel" class="grid" hidden><a class="card" href="https://zaitoon.foodics.online/menu/-220239/2142188-chicken-korma" style="--i:0"><span class="card__plate"><img src="../assets/dish/chicken-korma.webp" alt="Chicken Korma" loading="lazy"></span><span class="card__name">Chicken Korma</span><span class="card__price">100 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220239/2142206-vegetable-mix" style="--i:1"><span class="card__plate"><img src="../assets/dish/vegetable-mix.webp" alt="Vegetable Mix" loading="lazy"></span><span class="card__name">Vegetable Mix</span><span class="card__price">15 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220239/2142214-butter-prawn" style="--i:2"><span class="card__plate"><img src="../assets/dish/butter-prawn.webp" alt="Butter Prawn" loading="lazy"></span><span class="card__name">Butter Prawn</span><span class="card__price">40 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220239/2142289-chicken-karahi" style="--i:3"><span class="card__plate"><img src="../assets/dish/chicken-karahi.webp" alt="Chicken Karahi" loading="lazy"></span><span class="card__name">Chicken Karahi</span><span class="card__price">120 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220239/2142299-beef-nihari" style="--i:4"><span class="card__plate"><img src="../assets/dish/beef-nihari.webp" alt="Beef Nihari" loading="lazy"></span><span class="card__name">Beef Nihari</span><span class="card__price">35 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220239/2142301-butter-chicken" style="--i:5"><span class="card__plate"><img src="../assets/dish/butter-chicken.webp" alt="Butter Chicken" loading="lazy"></span><span class="card__name">Butter Chicken</span><span class="card__price">40 SAR</span><span class="card__go">Order</span></a></div><div role="tabpanel" class="grid" hidden><a class="card" href="https://zaitoon.foodics.online/menu/-220235/2142201-laham-seekh-kabab-qtr" style="--i:0"><span class="card__plate"><img src="../assets/dish/laham-seekh-kabab.webp" alt="Laham Seekh Kabab" loading="lazy"></span><span class="card__name">Laham Seekh Kabab</span><span class="card__price">40 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220235/2142202-chicken-seekh-kabab-qtr" style="--i:1"><span class="card__plate"><img src="../assets/dish/chicken-seekh-kabab.webp" alt="Chicken Seekh Kabab" loading="lazy"></span><span class="card__name">Chicken Seekh Kabab</span><span class="card__price">30 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220235/2142209-malai-boti-chicken" style="--i:2"><span class="card__plate"><img src="../assets/dish/malai-boti-chicken.webp" alt="Malai Boti Chicken" loading="lazy"></span><span class="card__name">Malai Boti Chicken</span><span class="card__price">35 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220235/2142210-chicken-tikka" style="--i:3"><span class="card__plate"><img src="../assets/dish/chicken-tikka.webp" alt="Chicken Tikka" loading="lazy"></span><span class="card__name">Chicken Tikka</span><span class="card__price">25 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220235/2142225-beef-kabab-roll" style="--i:4"><span class="card__plate"><img src="../assets/photo/beef-kabab-roll.jpg" alt="Beef Kabab Roll" loading="lazy"></span><span class="card__name">Beef Kabab Roll</span><span class="card__price">35 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220235/2142256-bbq-prawn" style="--i:5"><span class="card__plate"><img src="../assets/dish/bbq-prawn.webp" alt="BBQ Prawn" loading="lazy"></span><span class="card__name">BBQ Prawn</span><span class="card__price">40 SAR</span><span class="card__go">Order</span></a></div><div role="tabpanel" class="grid" hidden><a class="card" href="https://zaitoon.foodics.online/menu/-220237/2142192-beef-burger" style="--i:0"><span class="card__plate"><img src="../assets/dish/beef-burger.webp" alt="Beef Burger" loading="lazy"></span><span class="card__name">Beef Burger</span><span class="card__price">35 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220237/2142290-zinger-burger" style="--i:1"><span class="card__plate"><img src="../assets/dish/zinger-burger.webp" alt="Zinger Burger" loading="lazy"></span><span class="card__name">Zinger Burger</span><span class="card__price">35 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220237/2142197-french-fries" style="--i:2"><span class="card__plate"><img src="../assets/dish/french-fries.webp" alt="French Fries" loading="lazy"></span><span class="card__name">French Fries</span><span class="card__price">10 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220237/2142300-chicken-nuggets" style="--i:3"><span class="card__plate"><img src="../assets/dish/chicken-nuggets.webp" alt="Chicken Nuggets" loading="lazy"></span><span class="card__name">Chicken Nuggets</span><span class="card__price">20 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220237/2142306-cutlets" style="--i:4"><span class="card__plate"><img src="../assets/dish/cutlets.webp" alt="Cutlets" loading="lazy"></span><span class="card__name">Cutlets</span><span class="card__price">20 SAR</span><span class="card__go">Order</span></a><a class="card" href="https://zaitoon.foodics.online/menu/-220237/2142212-chicken-burger" style="--i:5"><span class="card__plate"><img src="../assets/dish/chicken-burger.webp" alt="Chicken Burger" loading="lazy"></span><span class="card__name">Chicken Burger</span><span class="card__price">30 SAR</span><span class="card__go">Order</span></a></div></div></div></section>
+<section class="about" id="about"><div class="wrap about__grid"><div class="about__img" data-drift="-0.08" data-reveal><img src="../assets/photo/bbq-grill.jpg" alt="Skewers over charcoal" loading="lazy"></div>
+ <div><h2 data-split>Real charcoal, honest cooking.</h2><p data-reveal>Marinated meat, crisp vegetables and the smoke of real charcoal. Every meat is halal-certified.</p>
+ <div class="facts"><div data-reveal style="--i:0"><b>2 in Madinah</b>Makkah coming soon</div><div data-reveal style="--i:1"><b>Delivery</b>Holy Mosque area</div><div data-reveal style="--i:2"><b>Catering</b>Families and events</div></div></div></div></section>
+</main>
+<footer id="visit"><div class="wrap"><b>Zaitoon Restaurant</b><p>Sun to Thu 11 am to 10:30 pm<br>Fri and Sat 11 am to 11 pm</p><p>+966 54 316 3461<br>info@zaitoonksa.com</p></div></footer>
+<script src="concept.js" defer></script>
+</body>
+</html>

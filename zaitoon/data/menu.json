@@ -1,0 +1,194 @@
+[
+ {
+  "img": "assets/dish/mutton-mandi.webp",
+  "name": "Mutton Mandi",
+  "price": "130",
+  "order": "https://zaitoon.foodics.online/menu/-220238/2142251-mutton-mandi",
+  "section": "Rice Item",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-biryani.webp",
+  "name": "Chicken Biryani",
+  "price": "25",
+  "order": "https://zaitoon.foodics.online/menu/-220238/2142186-biryani-chicken--single",
+  "section": "Rice Item",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-chowmein.webp",
+  "name": "Chicken Chowmein",
+  "price": "30",
+  "order": "https://zaitoon.foodics.online/menu/-220238/2142311-chicken-chowmein",
+  "section": "Rice Item",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-fried-rice.webp",
+  "name": "Chicken Fried Rice",
+  "price": "25",
+  "order": "https://zaitoon.foodics.online/menu/-220238/2142271-chicken-fried-rice",
+  "section": "Rice Item",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-mandi.webp",
+  "name": "Chicken Mandi",
+  "price": "35",
+  "order": "https://zaitoon.foodics.online/menu/-220238/2142250-chicken-mandi",
+  "section": "Rice Item",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-kabsa.webp",
+  "name": "Chicken Kabsa",
+  "price": "25",
+  "order": "https://zaitoon.foodics.online/menu/-220238/2142187-chicken-kabsa--single",
+  "section": "Rice Item",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-korma.webp",
+  "name": "Chicken Korma",
+  "price": "100",
+  "order": "https://zaitoon.foodics.online/menu/-220239/2142188-chicken-korma",
+  "section": "Curries",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/vegetable-mix.webp",
+  "name": "Vegetable Mix",
+  "price": "15",
+  "order": "https://zaitoon.foodics.online/menu/-220239/2142206-vegetable-mix",
+  "section": "Curries",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/butter-prawn.webp",
+  "name": "Butter Prawn",
+  "price": "40",
+  "order": "https://zaitoon.foodics.online/menu/-220239/2142214-butter-prawn",
+  "section": "Curries",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-karahi.webp",
+  "name": "Chicken Karahi",
+  "price": "120",
+  "order": "https://zaitoon.foodics.online/menu/-220239/2142289-chicken-karahi",
+  "section": "Curries",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/beef-nihari.webp",
+  "name": "Beef Nihari",
+  "price": "35",
+  "order": "https://zaitoon.foodics.online/menu/-220239/2142299-beef-nihari",
+  "section": "Curries",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/butter-chicken.webp",
+  "name": "Butter Chicken",
+  "price": "40",
+  "order": "https://zaitoon.foodics.online/menu/-220239/2142301-butter-chicken",
+  "section": "Curries",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/laham-seekh-kabab.webp",
+  "name": "Laham Seekh Kabab",
+  "price": "40",
+  "order": "https://zaitoon.foodics.online/menu/-220235/2142201-laham-seekh-kabab-qtr",
+  "section": "BBQ",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-seekh-kabab.webp",
+  "name": "Chicken Seekh Kabab",
+  "price": "30",
+  "order": "https://zaitoon.foodics.online/menu/-220235/2142202-chicken-seekh-kabab-qtr",
+  "section": "BBQ",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/malai-boti-chicken.webp",
+  "name": "Malai Boti Chicken",
+  "price": "35",
+  "order": "https://zaitoon.foodics.online/menu/-220235/2142209-malai-boti-chicken",
+  "section": "BBQ",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-tikka.webp",
+  "name": "Chicken Tikka",
+  "price": "25",
+  "order": "https://zaitoon.foodics.online/menu/-220235/2142210-chicken-tikka",
+  "section": "BBQ",
+  "cutout": true
+ },
+ {
+  "img": "assets/photo/beef-kabab-roll.jpg",
+  "name": "Beef Kabab Roll",
+  "price": "35",
+  "order": "https://zaitoon.foodics.online/menu/-220235/2142225-beef-kabab-roll",
+  "section": "BBQ",
+  "cutout": false
+ },
+ {
+  "img": "assets/dish/bbq-prawn.webp",
+  "name": "BBQ Prawn",
+  "price": "40",
+  "order": "https://zaitoon.foodics.online/menu/-220235/2142256-bbq-prawn",
+  "section": "BBQ",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/beef-burger.webp",
+  "name": "Beef Burger",
+  "price": "35",
+  "order": "https://zaitoon.foodics.online/menu/-220237/2142192-beef-burger",
+  "section": "Burgers",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/zinger-burger.webp",
+  "name": "Zinger Burger",
+  "price": "35",
+  "order": "https://zaitoon.foodics.online/menu/-220237/2142290-zinger-burger",
+  "section": "Burgers",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/french-fries.webp",
+  "name": "French Fries",
+  "price": "10",
+  "order": "https://zaitoon.foodics.online/menu/-220237/2142197-french-fries",
+  "section": "Burgers",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-nuggets.webp",
+  "name": "Chicken Nuggets",
+  "price": "20",
+  "order": "https://zaitoon.foodics.online/menu/-220237/2142300-chicken-nuggets",
+  "section": "Burgers",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/cutlets.webp",
+  "name": "Cutlets",
+  "price": "20",
+  "order": "https://zaitoon.foodics.online/menu/-220237/2142306-cutlets",
+  "section": "Burgers",
+  "cutout": true
+ },
+ {
+  "img": "assets/dish/chicken-burger.webp",
+  "name": "Chicken Burger",
+  "price": "30",
+  "order": "https://zaitoon.foodics.online/menu/-220237/2142212-chicken-burger",
+  "section": "Burgers",
+  "cutout": true
+ }
+]
