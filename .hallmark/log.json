@@ -1,0 +1,27 @@
+[
+ {
+  "shape": "Index-First",
+  "theme": "werkstatt",
+  "axes": "mid/geometric-sans/cool",
+  "hero": "index",
+  "nav": "edge-aligned",
+  "footer": "index columns",
+  "imagery": "none",
+  "photos": [],
+  "entry": "vat-course/index.html",
+  "fingerprint": "index-first/index/edge/index-cols/none",
+  "sections": [
+   "hero-index",
+   "split-calculator",
+   "schedule-rows",
+   "form",
+   "rows-faq",
+   "footer"
+  ],
+  "signature": "eight modules boxed and coded in three primaries",
+  "waived": [],
+  "prompt": "a landing page for my KSA VAT course",
+  "date": "2026-12-16",
+  "mode": "build"
+ }
+]

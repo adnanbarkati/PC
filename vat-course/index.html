@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KSA VAT Course: Saudi VAT from registration to return</title>
+<meta name="description" content="An eight-module course on Saudi VAT for accountants and finance staff, from registration to the VAT return and FATOORA e-invoicing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav__row">
+    <a class="wordmark" href="#main" aria-label="KSA VAT Course, home">KSA VAT Course</a>
+    <nav class="nav__links" aria-label="Page">
+      <a href="#questions">Questions</a>
+      <a class="btn btn--line" href="#enrol">Enrol</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero__top">
+        <h1 id="hero-title">Saudi VAT, from registration to return</h1>
+        <div class="hero__aside">
+          <p class="lead">For accountants and finance staff who handle VAT in Saudi Arabia.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#enrol">Reserve a place</a>
+            <a class="btn" href="#calculator">Try the calculator</a>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="visually-hidden">The eight modules</h2>
+      <ol class="modules" id="modules">
+        <li class="mod mod--found"><h3>Scope and registration</h3><small class="tag">Foundations</small></li>
+        <li class="mod mod--found"><h3>Supplies and place of supply</h3><small class="tag">Foundations</small></li>
+        <li class="mod mod--trans"><h3>Zero-rated and exempt supplies</h3><small class="tag">Transactions</small></li>
+        <li class="mod mod--trans"><h3>Input tax and deductions</h3><small class="tag">Transactions</small></li>
+        <li class="mod mod--trans"><h3>Imports and the reverse charge</h3><small class="tag">Transactions</small></li>
+        <li class="mod mod--comp"><h3>Tax invoices and FATOORA</h3><small class="tag">Compliance</small></li>
+        <li class="mod mod--comp"><h3>Returns, payments and records</h3><small class="tag">Compliance</small></li>
+        <li class="mod mod--comp"><h3>Audits, penalties and corrections</h3><small class="tag">Compliance</small></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="calc-section" id="calculator" aria-labelledby="calc-title">
+    <div class="container split">
+      <div class="split__text">
+        <h2 id="calc-title">Work the 15% yourself</h2>
+        <p class="lead">Type an amount, then change the supply. This is how every class starts: with numbers.</p>
+      </div>
+
+      <form class="calc" data-calc>
+        <div class="calc__inputs">
+          <div class="cell">
+            <label for="amount">Amount in SAR</label>
+            <input id="amount" name="amount" type="number" inputmode="decimal" min="0" step="0.01" value="1000">
+          </div>
+          <fieldset class="cell seg">
+            <legend>Supply</legend>
+            <div class="seg__row">
+              <input type="radio" name="supply" id="sup-std" value="standard" checked><label for="sup-std">Standard</label>
+              <input type="radio" name="supply" id="sup-zero" value="zero"><label for="sup-zero">Zero-rated</label>
+              <input type="radio" name="supply" id="sup-ex" value="exempt"><label for="sup-ex">Exempt</label>
+            </div>
+          </fieldset>
+          <div class="cell cell--check">
+            <input type="checkbox" id="inclusive" name="inclusive">
+            <label for="inclusive">The amount already includes VAT</label>
+          </div>
+        </div>
+        <dl class="calc__out" aria-live="polite">
+          <div class="cell"><dt>Net</dt><dd class="num" data-out="net">1,000.00</dd></div>
+          <div class="cell"><dt>VAT</dt><dd class="num" data-out="vat">150.00</dd></div>
+          <div class="cell cell--total"><dt>Total</dt><dd class="num" data-out="total">1,150.00</dd></div>
+        </dl>
+        <p class="calc__note" data-out="note">Standard rate: 15% VAT is charged on the net amount.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="parts" aria-labelledby="parts-title">
+    <div class="container">
+      <h2 id="parts-title">Three parts, eight modules</h2>
+      <div class="parts__table">
+        <div class="part">
+          <p class="part__name part__name--found">Foundations</p>
+          <p class="part__mods">Modules 1 and 2</p>
+          <p class="part__does">Decide who must register and where a supply is taxed.</p>
+        </div>
+        <div class="part">
+          <p class="part__name part__name--trans">Transactions</p>
+          <p class="part__mods">Modules 3 to 5</p>
+          <p class="part__does">Treat zero-rated, exempt and imported supplies, and recover input tax.</p>
+        </div>
+        <div class="part">
+          <p class="part__name part__name--comp">Compliance</p>
+          <p class="part__mods">Modules 6 to 8</p>
+          <p class="part__does">Issue compliant e-invoices, file the return and handle a ZATCA review.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="enrol" id="enrol" aria-labelledby="enrol-title">
+    <div class="container enrol__grid">
+      <div class="enrol__text">
+        <h2 id="enrol-title">Reserve your place</h2>
+        <dl class="facts">
+          <div><dt>Starts</dt><dd><span class="fill" data-fill="start-date">Start date to be announced</span></dd></div>
+          <div><dt>Fee</dt><dd><span class="fill" data-fill="fee">Fee to be announced</span></dd></div>
+        </dl>
+      </div>
+
+      <form class="sheet" data-endpoint="" novalidate>
+        <div class="sheet__grid">
+          <div class="cell">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="cell">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="cell">
+            <label for="mobile">Mobile</label>
+            <input id="mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="+966">
+          </div>
+          <div class="cell">
+            <label for="role">Your work</label>
+            <select id="role" name="role">
+              <option>Accountant</option>
+              <option>Business owner</option>
+              <option>Finance student</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <button class="sheet__submit" type="submit">Reserve a place</button>
+        <p class="sheet__help" id="sheet-help" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" aria-labelledby="q-title">
+    <div class="container q__grid">
+      <h2 id="q-title">Questions</h2>
+      <dl class="q__rows">
+        <div class="q"><dt>Do I need to know VAT already?</dt><dd>No. Module one starts from the basics.</dd></div>
+        <div class="q"><dt>Does it cover e-invoicing?</dt><dd>Yes, both FATOORA phases.</dd></div>
+        <div class="q"><dt>Are the rules current?</dt><dd>Every rate and threshold is checked against ZATCA rules before each class.</dd></div>
+              </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <p class="wordmark wordmark--foot">KSA VAT Course</p>
+    <div class="footer__col">
+      <h2 class="footer__head">This course</h2>
+      <ul>
+        <li><a href="#modules">The modules</a></li>
+        <li><a href="#calculator">VAT calculator</a></li>
+        <li><a href="#enrol">Reserve a place</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2 class="footer__head">Also taught</h2>
+      <ul>
+        <li>Zakat</li>
+        <li>Income tax</li>
+        <li>Withholding tax</li>
+        <li>Excise tax</li>
+        <li>Real estate transaction tax</li>
+      </ul>
+    </div>
+    <p class="footer__legal">A course on Value Added Tax in the Kingdom of Saudi Arabia. Not affiliated with ZATCA.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const form = document.querySelector('[data-calc]');
+  const out = (k) => form.querySelector(`[data-out="${k}"]`);
+  const fmt = (n) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const notes = {
+    standard: 'Standard rate: 15% VAT is charged on the net amount.',
+    zero: 'Zero-rated: no VAT is charged, but the supplier still recovers input tax.',
+    exempt: 'Exempt: no VAT is charged, and the related input tax cannot be recovered.'
+  };
+  const run = () => {
+    const amount = Math.max(0, parseFloat(form.amount.value) || 0);
+    const supply = form.supply.value;
+    const rate = supply === 'standard' ? 0.15 : 0;
+    const net = form.inclusive.checked ? amount / (1 + rate) : amount;
+    const vat = net * rate;
+    out('net').textContent = fmt(net);
+    out('vat').textContent = fmt(vat);
+    out('total').textContent = fmt(net + vat);
+    out('note').textContent = notes[supply];
+  };
+  form.addEventListener('input', run);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  run();
+})();
+
+document.querySelectorAll('form[data-endpoint]').forEach((form) => {
+  const help = form.querySelector('[aria-live]');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const bad = [...form.querySelectorAll('input')].filter((i) => !i.checkValidity());
+    form.querySelectorAll('input').forEach((i) => i.toggleAttribute('aria-invalid', bad.includes(i)));
+    if (bad.length) { bad[0].setAttribute('aria-describedby', help.id); help.textContent = 'Add your name and an email written as name@example.com.'; bad[0].focus(); return; }
+    if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet.'; return; }
+    fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+      .then((r) => { help.textContent = r.ok ? 'Received. A confirmation goes to ' + form.email.value.trim() + '.' : 'That did not go through. Try again in a minute.'; })
+      .catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; });
+  });
+});
+</script>
+</body>
+</html>
