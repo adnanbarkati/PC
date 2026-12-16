@@ -1,340 +1,317 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="menu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Desserts, juices and drinks, Sigdi Madinah</title>
-<meta name="description" content="Sigdi&#x27;s desserts, juices and drinks menu with prices in SAR. Firni, gulab jamun, fresh juices, lassi, mojitos, chai and coffee.">
-<meta name="theme-color" content="#171819">
+<meta name="description" content="Sigdi&#x27;s desserts, juices and drinks menu with prices in SAR and dish names in English and Arabic.">
+<meta name="theme-color" content="#0d0a08">
 <link rel="icon" href="assets/brand/sigdi-icon.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <div class="nav__pill">
-    <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
-    <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html" aria-current="page">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
-    <a class="btn btn--primary btn--small" href="tel:+966508381469">Call to book</a>
-    <details class="nav__menu">
-      <summary>Menu and pages</summary>
-      <ul><li><a href="Dinning-Menu.html" aria-current="page">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li><li><a href="tel:+966508381469">Call to book</a></li></ul>
-    </details>
-  </div>
+<div class="curtain" aria-hidden="true"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt=""></div>
+<header class="nav" data-nav>
+  <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
+  <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html" aria-current="page">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
+  <a class="btn btn--ember nav__book" href="tel:+966508381469" data-magnetic><span>Book a table</span></a>
+  <button class="nav__burger" type="button" aria-expanded="false" aria-controls="overlay" data-burger><span></span><span></span><span class="sr">Open the menu</span></button>
 </header>
+<div class="overlay" id="overlay" data-overlay hidden>
+  <ul class="overlay__links"><li style="--i:0"><a href="Dinning-Menu.html">Menu</a></li><li style="--i:1"><a href="about.html">About</a></li><li style="--i:2"><a href="gallery.html">Gallery</a></li><li style="--i:3"><a href="contact-us.html">Visit</a></li></ul>
+  <div class="overlay__foot">
+    <a class="btn btn--ember" href="tel:+966508381469">Call +966 50 838 1469</a>
+    <p>Daily, 12 noon to 1 am</p>
+  </div>
+</div>
 
 <main id="main">
-  <section class="banner banner--menu" aria-labelledby="t">
-    <div class="container">
-      <p class="crumb"><a href="Dinning-Menu.html">Menu</a></p>
-      <h1 id="t">Desserts, juices and drinks</h1>
-      <p class="lead">Firni, gulab jamun, fresh juices, lassi, mojitos, chai and coffee. Prices in Saudi riyals.</p>
-      <nav class="chips" aria-label="Sections of this menu"><ul><li><a href="#s0">Desserts</a></li><li><a href="#s1">Fresh Juices &amp; Lassi</a></li><li><a href="#s2">Mocktail &amp; Milkshakes</a></li><li><a href="#s3">Hot Beverage &amp; Cold Beverage</a></li><li><a href="#s4">Water &amp; Soft Drink</a></li></ul></nav>
+  <section class="banner banner--photo" aria-labelledby="t">
+    <div class="banner__bg" aria-hidden="true"><img src="assets/menu/desserts/Gulab-Jamun.jpg" alt="" fetchpriority="high"></div>
+    <div class="wrap banner__in">
+      <p class="kicker" data-rise><a href="Dinning-Menu.html">The menu</a></p>
+      <h1 id="t" data-split>Desserts, juices and drinks</h1>
+      <p class="lead" data-rise>Firni, gulab jamun, fresh juices, lassi, mojitos, chai and coffee. Prices in Saudi riyals.</p>
+      
     </div>
   </section>
+  <nav class="tabs" aria-label="Sections of this menu" data-tabs><div class="tabs__scroll"><ul><li><a href="#s0">Desserts</a></li><li><a href="#s1">Fresh Juices &amp; Lassi</a></li><li><a href="#s2">Mocktail &amp; Milkshakes</a></li><li><a href="#s3">Hot Beverage &amp; Cold Beverage</a></li><li><a href="#s4">Water &amp; Soft Drink</a></li></ul><span class="tabs__ink" aria-hidden="true"></span></div></nav>
 
     <section class="msec" id="s0" aria-labelledby="h0">
-      <div class="container msec__grid">
-        <h2 id="h0" class="msec__head">Desserts</h2>
-        <ul class="msec__rows">
-          <li class="row"><img class="row__img" src="assets/menu/desserts/firni.jpg" width="800" height="533" alt="" loading="lazy">
-            <div class="row__body">
-              <h3 class="row__name">Firni</h3>
-              <p class="row__ar" lang="ar" dir="rtl">فيرني</p>
+      <div class="wrap">
+        <header class="msec__head"><h2 id="h0" data-split>Desserts</h2><p>3 dishes</p></header>
+        <ul class="msec__list">
+          <li class="dish dish--photo" data-peek="assets/menu/desserts/firni.jpg" data-reveal style="--i:0"><img class="dish__thumb" src="assets/menu/desserts/firni.jpg" alt="" loading="lazy">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Firni</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">10</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">فيرني</p>
               
             </div>
-            <p class="row__price">10</p>
           </li>
-          <li class="row"><img class="row__img" src="assets/menu/desserts/Gajar-halwa.jpg" width="800" height="533" alt="" loading="lazy">
-            <div class="row__body">
-              <h3 class="row__name">Gajar Halwa</h3>
-              <p class="row__ar" lang="ar" dir="rtl">حلوه بالجزر</p>
+          <li class="dish dish--photo" data-peek="assets/menu/desserts/Gajar-halwa.jpg" data-reveal style="--i:1"><img class="dish__thumb" src="assets/menu/desserts/Gajar-halwa.jpg" alt="" loading="lazy">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Gajar Halwa</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">14</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">حلوه بالجزر</p>
               
             </div>
-            <p class="row__price">14</p>
           </li>
-          <li class="row"><img class="row__img" src="assets/menu/desserts/Gulab-Jamun.jpg" width="800" height="533" alt="" loading="lazy">
-            <div class="row__body">
-              <h3 class="row__name">Gulab Jamun</h3>
-              <p class="row__ar" lang="ar" dir="rtl">كرات الحليب بالقطر</p>
+          <li class="dish dish--photo" data-peek="assets/menu/desserts/Gulab-Jamun.jpg" data-reveal style="--i:2"><img class="dish__thumb" src="assets/menu/desserts/Gulab-Jamun.jpg" alt="" loading="lazy">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Gulab Jamun</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">10</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">كرات الحليب بالقطر</p>
               
             </div>
-            <p class="row__price">10</p>
           </li>
         </ul>
       </div>
     </section>
     <section class="msec" id="s1" aria-labelledby="h1">
-      <div class="container msec__grid">
-        <h2 id="h1" class="msec__head">Fresh Juices &amp; Lassi</h2>
-        <ul class="msec__rows">
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Watermelon</h3>
-              <p class="row__ar" lang="ar" dir="rtl">بطيخ</p>
+      <div class="wrap">
+        <header class="msec__head"><h2 id="h1" data-split>Fresh Juices &amp; Lassi</h2><p>7 dishes</p></header>
+        <ul class="msec__list">
+          <li class="dish" data-reveal style="--i:0">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Watermelon</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">بطيخ</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Mango</h3>
-              <p class="row__ar" lang="ar" dir="rtl">مانجو</p>
+          <li class="dish" data-reveal style="--i:1">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Mango</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">مانجو</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Pineapple</h3>
-              <p class="row__ar" lang="ar" dir="rtl">أناناس</p>
+          <li class="dish" data-reveal style="--i:2">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Pineapple</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">أناناس</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Sweet Lassi</h3>
-              <p class="row__ar" lang="ar" dir="rtl">لاسي حلو</p>
+          <li class="dish" data-reveal style="--i:3">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Sweet Lassi</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">لاسي حلو</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Salted Lassi</h3>
-              <p class="row__ar" lang="ar" dir="rtl">لاسي مملح</p>
+          <li class="dish" data-reveal style="--i:4">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Salted Lassi</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">14</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">لاسي مملح</p>
               
             </div>
-            <p class="row__price">14</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Mango Lassi</h3>
-              <p class="row__ar" lang="ar" dir="rtl">مانجو لاسي</p>
+          <li class="dish" data-reveal style="--i:5">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Mango Lassi</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">مانجو لاسي</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Rose Lassi</h3>
-              <p class="row__ar" lang="ar" dir="rtl">لاسي بالورد</p>
+          <li class="dish" data-reveal style="--i:0">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Rose Lassi</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">لاسي بالورد</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
         </ul>
       </div>
     </section>
     <section class="msec" id="s2" aria-labelledby="h2">
-      <div class="container msec__grid">
-        <h2 id="h2" class="msec__head">Mocktail &amp; Milkshakes</h2>
-        <ul class="msec__rows">
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Lemon Soda</h3>
-              <p class="row__ar" lang="ar" dir="rtl">صودا الليمون</p>
-              <details class="row__more"><summary>More</summary><p>A refreshing blend of lemon and soda, perfectly balanced with a touch of sweetness and salt.</p><p lang="ar" dir="rtl">مزيج منعش من الليمون والصودا، متوازن تماماً مع لمسة من الحلاوة والملوحة.</p></details>
+      <div class="wrap">
+        <header class="msec__head"><h2 id="h2" data-split>Mocktail &amp; Milkshakes</h2><p>7 dishes</p></header>
+        <ul class="msec__list">
+          <li class="dish" data-reveal style="--i:0">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Lemon Soda</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">صودا الليمون</p>
+              <p class="dish__desc">A refreshing blend of lemon and soda, perfectly balanced with a touch of sweetness and salt.</p><p class="dish__desc" lang="ar" dir="rtl">مزيج منعش من الليمون والصودا، متوازن تماماً مع لمسة من الحلاوة والملوحة.</p>
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Lemon Mojito</h3>
-              <p class="row__ar" lang="ar" dir="rtl">موهيتو الليمون</p>
-              <details class="row__more"><summary>More</summary><p>A refreshing mix of fresh lemon and mint, served chilled over ice.</p><p lang="ar" dir="rtl">مزيج منعش من الليمون الطازج والنعناع، ​​يُقدَّم بارداً مع الثلج.</p></details>
+          <li class="dish" data-reveal style="--i:1">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Lemon Mojito</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">موهيتو الليمون</p>
+              <p class="dish__desc">A refreshing mix of fresh lemon and mint, served chilled over ice.</p><p class="dish__desc" lang="ar" dir="rtl">مزيج منعش من الليمون الطازج والنعناع، ​​يُقدَّم بارداً مع الثلج.</p>
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Blackberry Mojito</h3>
-              <p class="row__ar" lang="ar" dir="rtl">موهيتو التوت الأسود</p>
-              <details class="row__more"><summary>More</summary><p>A fruity blend of blackberry, fresh lemon, and mint, with a touch of sweetness.</p><p lang="ar" dir="rtl">مزيج فاكهي يجمع بين التوت الأسود والليمون الطازج والنعناع، ​​مع لمسة من الحلاوة.</p></details>
+          <li class="dish" data-reveal style="--i:2">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Blackberry Mojito</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">موهيتو التوت الأسود</p>
+              <p class="dish__desc">A fruity blend of blackberry, fresh lemon, and mint, with a touch of sweetness.</p><p class="dish__desc" lang="ar" dir="rtl">مزيج فاكهي يجمع بين التوت الأسود والليمون الطازج والنعناع، ​​مع لمسة من الحلاوة.</p>
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Blue Lagoon Mojito</h3>
-              <p class="row__ar" lang="ar" dir="rtl">موهيتو البحيرة الزرقاء</p>
-              <details class="row__more"><summary>More</summary><p>A refreshing blend of zesty lemon, cool mint, and sweet citrus flavors, served over ice.</p><p lang="ar" dir="rtl">مزيج منعش يجمع بين نكهة الليمون الحيوية، والنعناع البارد، والحمضيات الحلوة، يُقدَّم مع الثلج.</p></details>
+          <li class="dish" data-reveal style="--i:3">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Blue Lagoon Mojito</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">موهيتو البحيرة الزرقاء</p>
+              <p class="dish__desc">A refreshing blend of zesty lemon, cool mint, and sweet citrus flavors, served over ice.</p><p class="dish__desc" lang="ar" dir="rtl">مزيج منعش يجمع بين نكهة الليمون الحيوية، والنعناع البارد، والحمضيات الحلوة، يُقدَّم مع الثلج.</p>
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Chocolate Milkshake</h3>
-              <p class="row__ar" lang="ar" dir="rtl">ميلك شيك الشوكولاتة</p>
+          <li class="dish" data-reveal style="--i:4">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Chocolate Milkshake</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">ميلك شيك الشوكولاتة</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Vanilla Milkshake</h3>
-              <p class="row__ar" lang="ar" dir="rtl">ميلك شيك الفانيليا</p>
+          <li class="dish" data-reveal style="--i:5">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Vanilla Milkshake</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">ميلك شيك الفانيليا</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Strawberry Milkshake</h3>
-              <p class="row__ar" lang="ar" dir="rtl">ميلك شيك الفراولة</p>
+          <li class="dish" data-reveal style="--i:0">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Strawberry Milkshake</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">ميلك شيك الفراولة</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
         </ul>
       </div>
     </section>
     <section class="msec" id="s3" aria-labelledby="h3">
-      <div class="container msec__grid">
-        <h2 id="h3" class="msec__head">Hot Beverage &amp; Cold Beverage</h2>
-        <ul class="msec__rows">
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Black Tea</h3>
-              <p class="row__ar" lang="ar" dir="rtl">شاي أسود</p>
+      <div class="wrap">
+        <header class="msec__head"><h2 id="h3" data-split>Hot Beverage &amp; Cold Beverage</h2><p>9 dishes</p></header>
+        <ul class="msec__list">
+          <li class="dish" data-reveal style="--i:0">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Black Tea</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">3</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">شاي أسود</p>
               
             </div>
-            <p class="row__price">3</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Green Tea</h3>
-              <p class="row__ar" lang="ar" dir="rtl">الشاي الأخضر</p>
+          <li class="dish" data-reveal style="--i:1">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Green Tea</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">3</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">الشاي الأخضر</p>
               
             </div>
-            <p class="row__price">3</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Kadak Chai</h3>
-              <p class="row__ar" lang="ar" dir="rtl">شاي كرك</p>
+          <li class="dish" data-reveal style="--i:2">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Kadak Chai</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">5</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">شاي كرك</p>
               
             </div>
-            <p class="row__price">5</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Black Coffee</h3>
-              <p class="row__ar" lang="ar" dir="rtl">قهوة سوداء</p>
+          <li class="dish" data-reveal style="--i:3">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Black Coffee</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">5</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">قهوة سوداء</p>
               
             </div>
-            <p class="row__price">5</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Espresso</h3>
-              <p class="row__ar" lang="ar" dir="rtl">إسبريسو</p>
+          <li class="dish" data-reveal style="--i:4">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Espresso</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">12</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">إسبريسو</p>
               
             </div>
-            <p class="row__price">12</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Caffè Latte</h3>
-              <p class="row__ar" lang="ar" dir="rtl">كافيه لاتيه</p>
+          <li class="dish" data-reveal style="--i:5">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Caffè Latte</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">كافيه لاتيه</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Cappuccino</h3>
-              <p class="row__ar" lang="ar" dir="rtl">كابتشينو</p>
+          <li class="dish" data-reveal style="--i:0">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Cappuccino</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">كابتشينو</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Cold Coffee</h3>
-              <p class="row__ar" lang="ar" dir="rtl">قهوة باردة</p>
+          <li class="dish" data-reveal style="--i:1">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Cold Coffee</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">قهوة باردة</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
-          <li class="row row--plain">
-            <div class="row__body">
-              <h3 class="row__name">Iced Tea</h3>
-              <p class="row__ar" lang="ar" dir="rtl">شاي مثلج</p>
+          <li class="dish" data-reveal style="--i:2">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Iced Tea</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">15</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">شاي مثلج</p>
               
             </div>
-            <p class="row__price">15</p>
           </li>
         </ul>
       </div>
     </section>
     <section class="msec" id="s4" aria-labelledby="h4">
-      <div class="container msec__grid">
-        <h2 id="h4" class="msec__head">Water &amp; Soft Drink</h2>
-        <ul class="msec__rows">
-          <li class="row"><img class="row__img" src="assets/menu/desserts/Mineral-Water.jpg" width="800" height="533" alt="" loading="lazy">
-            <div class="row__body">
-              <h3 class="row__name">Mineral Water - Small / Large</h3>
-              <p class="row__ar" lang="ar" dir="rtl">مياه معدنية - مياه كبيرة /مياه صغيرة</p>
+      <div class="wrap">
+        <header class="msec__head"><h2 id="h4" data-split>Water &amp; Soft Drink</h2><p>2 dishes</p></header>
+        <ul class="msec__list">
+          <li class="dish dish--photo" data-peek="assets/menu/desserts/Mineral-Water.jpg" data-reveal style="--i:0"><img class="dish__thumb" src="assets/menu/desserts/Mineral-Water.jpg" alt="" loading="lazy">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Mineral Water - Small / Large</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">3 / 4</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">مياه معدنية - مياه كبيرة /مياه صغيرة</p>
               
             </div>
-            <p class="row__price">3 / 4</p>
           </li>
-          <li class="row"><img class="row__img" src="assets/menu/desserts/Aerated-Drinks.jpg" width="800" height="533" alt="" loading="lazy">
-            <div class="row__body">
-              <h3 class="row__name">Aerated Drink</h3>
-              <p class="row__ar" lang="ar" dir="rtl">مشروب غازي</p>
-              <details class="row__more"><summary>More</summary><p>Pepsi, Pepsi Lite, 7up, Mirinda</p></details>
+          <li class="dish dish--photo" data-peek="assets/menu/desserts/Aerated-Drinks.jpg" data-reveal style="--i:1"><img class="dish__thumb" src="assets/menu/desserts/Aerated-Drinks.jpg" alt="" loading="lazy">
+            <div class="dish__body">
+              <p class="dish__top"><span class="dish__name">Aerated Drink</span><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">5</span></p>
+              <p class="dish__ar" lang="ar" dir="rtl">مشروب غازي</p>
+              <p class="dish__desc">Pepsi, Pepsi Lite, 7up, Mirinda</p>
             </div>
-            <p class="row__price">5</p>
           </li>
         </ul>
       </div>
     </section>
   <section class="more" aria-labelledby="more-t">
-    <div class="container">
-      <h2 id="more-t">The other menus</h2>
-      <ul class="more__list"><li><a href="Mughlai-Cuisine.html">Indian cuisine</a></li><li><a href="Chinese-Cuisine.html">Chinese cuisine</a></li><li><a href="Tawa-Dishes.html">Tawa dishes</a></li><li><a href="kids-menu.html">Kids menu</a></li></ul>
+    <div class="wrap">
+      <h2 id="more-t" data-split>The other menus</h2>
+      <ul class="more__list"><li><a href="Mughlai-Cuisine.html" data-magnetic><span>Indian cuisine</span></a></li><li><a href="Chinese-Cuisine.html" data-magnetic><span>Chinese cuisine</span></a></li><li><a href="Tawa-Dishes.html" data-magnetic><span>Tawa dishes</span></a></li><li><a href="kids-menu.html" data-magnetic><span>Kids menu</span></a></li></ul>
     </div>
   </section>
 </main>
 <footer class="footer">
-  <div class="container footer__grid">
-    <div class="footer__letter">
-      <p class="footer__sign">“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
-      <p class="footer__by">Kumail Sayed, founder</p>
+  <div class="wrap">
+    <div class="footer__cta" data-reveal>
+      <p class="kicker">Tables every day, 12 noon to 1 am</p>
+      <a class="footer__call" href="tel:+966508381469" data-magnetic><span>+966 50 838 1469</span></a>
     </div>
-    <div class="footer__cols">
-      <ul>
+    <div class="footer__grid">
+      <blockquote class="footer__quote" data-reveal>
+        <p>“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
+        <cite>Kumail Sayed, founder</cite>
+      </blockquote>
+      <ul class="footer__links" data-reveal>
         <li><a href="Dinning-Menu.html">Menu</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="contact-us.html">Visit</a></li>
       </ul>
-      <ul>
+      <ul class="footer__links" data-reveal>
         <li><a href="https://www.instagram.com/sigdimadinah/">Instagram</a></li>
         <li><a href="mailto:sigdiksa@gmail.com">sigdiksa@gmail.com</a></li>
         <li><a href="https://www.google.com/maps/search/?api=1&query=Sigdi+Restaurant+As+Safiyyah+Museum+%26+Park+Madinah">Directions</a></li>
       </ul>
+      <div class="footer__halal" data-reveal>
+        <img src="assets/brand/Halal-logo.png" width="72" height="72" alt="Halal">
+        <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
+      </div>
     </div>
-    <div class="footer__halal">
-      <img src="assets/brand/Halal-logo.png" width="90" height="90" alt="">
-      <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
-    </div>
-    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum & Park, Madinah 42311, Saudi Arabia.</p>
+    <p class="footer__word" aria-hidden="true">Sigdi</p>
+    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum &amp; Park, Madinah 42311, Saudi Arabia.</p>
   </div>
 </footer>
-<aside class="bookbar" aria-label="Book a table">
-  <p class="bookbar__hours">Daily, 12 noon to 1 am</p>
-  <a class="btn btn--primary btn--small" href="tel:+966508381469">Call +966 50 838 1469</a>
-</aside>
-<script>
-document.querySelectorAll('.nav__menu').forEach((d) => d.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { d.open = false; d.querySelector('summary').focus(); } }));
-</script>
+<div class="peek" aria-hidden="true"><img alt=""></div>
+<script src="site.js" defer></script>
 </body>
 </html>

@@ -1,106 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="menus">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Menu, Sigdi Madinah</title>
 <meta name="description" content="Sigdi&#x27;s menus: Indian (Mughlai), Indo-Chinese, tawa dishes, kids, desserts and drinks, with prices in SAR.">
-<meta name="theme-color" content="#171819">
+<meta name="theme-color" content="#0d0a08">
 <link rel="icon" href="assets/brand/sigdi-icon.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <div class="nav__pill">
-    <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
-    <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html" aria-current="page">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
-    <a class="btn btn--primary btn--small" href="tel:+966508381469">Call to book</a>
-    <details class="nav__menu">
-      <summary>Menu and pages</summary>
-      <ul><li><a href="Dinning-Menu.html" aria-current="page">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li><li><a href="tel:+966508381469">Call to book</a></li></ul>
-    </details>
-  </div>
+<div class="curtain" aria-hidden="true"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt=""></div>
+<header class="nav" data-nav>
+  <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
+  <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html" aria-current="page">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
+  <a class="btn btn--ember nav__book" href="tel:+966508381469" data-magnetic><span>Book a table</span></a>
+  <button class="nav__burger" type="button" aria-expanded="false" aria-controls="overlay" data-burger><span></span><span></span><span class="sr">Open the menu</span></button>
 </header>
+<div class="overlay" id="overlay" data-overlay hidden>
+  <ul class="overlay__links"><li style="--i:0"><a href="Dinning-Menu.html">Menu</a></li><li style="--i:1"><a href="about.html">About</a></li><li style="--i:2"><a href="gallery.html">Gallery</a></li><li style="--i:3"><a href="contact-us.html">Visit</a></li></ul>
+  <div class="overlay__foot">
+    <a class="btn btn--ember" href="tel:+966508381469">Call +966 50 838 1469</a>
+    <p>Daily, 12 noon to 1 am</p>
+  </div>
+</div>
 
 <main id="main">
-  <section class="banner" aria-labelledby="t">
-    <div class="container">
-      <h1 id="t">The menu</h1>
-      <p class="lead">Five menus, each dish in English and Arabic.</p>
+  <section class="banner banner--photo" aria-labelledby="t">
+    <div class="banner__bg" aria-hidden="true"><img src="assets/menu/mughlai/Murgh-Malai-Tikka.jpg" alt="" fetchpriority="high"></div>
+    <div class="wrap banner__in">
+      <p class="kicker" data-rise>Sigdi, Madinah</p>
+      <h1 id="t" data-split>The menu</h1>
+      <p class="lead" data-rise>Five menus, every dish in English and Arabic. Prices in Saudi riyals.</p>
+      
     </div>
   </section>
-  <section class="menuidx">
-    <div class="container"><ul class="menuidx__list">
-      <li class="menuidx__row">
-        <a href="Mughlai-Cuisine.html">
-          <div class="photo" data-slot="menu-indian"><img src="assets/menu/mughlai/Mutton-Seekh-Kabab.jpg" width="800" height="533" alt="" loading="lazy"></div>
-          <span class="menuidx__text"><span class="menuidx__name">Indian cuisine</span><span class="menuidx__line">Mughlai cooking from the tandoor and the handi: kebabs, curries, biryani and breads.</span><span class="menuidx__secs">Salads &amp; Papad, From The Tandoor Chicken Starters, From The Tandoor Mutton Starters, From The Tandoor Seafood Starters…</span></span>
-        </a>
-      </li>
-      <li class="menuidx__row">
-        <a href="Chinese-Cuisine.html">
-          <div class="photo" data-slot="menu-chinese"><img src="assets/menu/chinese/Apple-Chicken.jpg" width="800" height="533" alt="" loading="lazy"></div>
-          <span class="menuidx__text"><span class="menuidx__name">Chinese cuisine</span><span class="menuidx__line">Indo-Chinese from the wok: soups, crisp starters, gravies, rice and noodles.</span><span class="menuidx__secs">Veg Soup, Non Veg Soups, Chicken Appetizers, Prawns Appetizers…</span></span>
-        </a>
-      </li>
-      <li class="menuidx__row">
-        <a href="Tawa-Dishes.html">
-          <div class="photo" data-slot="menu-tawa"><img src="assets/menu/tawa/Katakat.jpg" width="800" height="533" alt="" loading="lazy"></div>
-          <span class="menuidx__text"><span class="menuidx__name">Tawa dishes</span><span class="menuidx__line">Off the flat iron griddle: rolls, baida roti and tawa masala mains.</span><span class="menuidx__secs">Starters, Tawa Maincourse</span></span>
-        </a>
-      </li>
-      <li class="menuidx__row">
-        <a href="kids-menu.html">
-          <div class="menuidx__plain grained" aria-hidden="true"></div>
-          <span class="menuidx__text"><span class="menuidx__name">Kids menu</span><span class="menuidx__line">Mild, small plates for younger guests.</span><span class="menuidx__secs">Kids Special</span></span>
-        </a>
-      </li>
-      <li class="menuidx__row">
-        <a href="Desserts-Juices-Beverages.html">
-          <div class="photo" data-slot="menu-desserts"><img src="assets/menu/desserts/Gulab-Jamun.jpg" width="800" height="533" alt="" loading="lazy"></div>
-          <span class="menuidx__text"><span class="menuidx__name">Desserts, juices and drinks</span><span class="menuidx__line">Firni, gulab jamun, fresh juices, lassi, mojitos, chai and coffee.</span><span class="menuidx__secs">Desserts, Fresh Juices &amp; Lassi, Mocktail &amp; Milkshakes, Hot Beverage &amp; Cold Beverage…</span></span>
-        </a>
-      </li>
+  <section class="mlist">
+    <div class="wrap"><ul>
+      <li data-reveal style="--i:0"><a class="mlist__row" href="Mughlai-Cuisine.html" data-peek="assets/menu/mughlai/Mutton-Seekh-Kabab.jpg">
+        <span class="mlist__name">Indian cuisine</span>
+        <span class="mlist__line">Mughlai cooking from the tandoor and the handi: kebabs, curries, biryani and breads.</span>
+        <span class="mlist__n">47 dishes <b aria-hidden="true">→</b></span><img class="mlist__thumb" src="assets/menu/mughlai/Mutton-Seekh-Kabab.jpg" alt="" loading="lazy">
+      </a></li>
+      <li data-reveal style="--i:1"><a class="mlist__row" href="Chinese-Cuisine.html" data-peek="assets/menu/chinese/Apple-Chicken.jpg">
+        <span class="mlist__name">Chinese cuisine</span>
+        <span class="mlist__line">Indo-Chinese from the wok: soups, crisp starters, gravies, rice and noodles.</span>
+        <span class="mlist__n">47 dishes <b aria-hidden="true">→</b></span><img class="mlist__thumb" src="assets/menu/chinese/Apple-Chicken.jpg" alt="" loading="lazy">
+      </a></li>
+      <li data-reveal style="--i:2"><a class="mlist__row" href="Tawa-Dishes.html" data-peek="assets/menu/tawa/Katakat.jpg">
+        <span class="mlist__name">Tawa dishes</span>
+        <span class="mlist__line">Off the flat iron griddle: rolls, baida roti and tawa masala mains.</span>
+        <span class="mlist__n">14 dishes <b aria-hidden="true">→</b></span><img class="mlist__thumb" src="assets/menu/tawa/Katakat.jpg" alt="" loading="lazy">
+      </a></li>
+      <li data-reveal style="--i:3"><a class="mlist__row" href="kids-menu.html">
+        <span class="mlist__name">Kids menu</span>
+        <span class="mlist__line">Mild, small plates for younger guests.</span>
+        <span class="mlist__n">8 dishes <b aria-hidden="true">→</b></span>
+      </a></li>
+      <li data-reveal style="--i:4"><a class="mlist__row" href="Desserts-Juices-Beverages.html" data-peek="assets/menu/desserts/Gulab-Jamun.jpg">
+        <span class="mlist__name">Desserts, juices and drinks</span>
+        <span class="mlist__line">Firni, gulab jamun, fresh juices, lassi, mojitos, chai and coffee.</span>
+        <span class="mlist__n">28 dishes <b aria-hidden="true">→</b></span><img class="mlist__thumb" src="assets/menu/desserts/Gulab-Jamun.jpg" alt="" loading="lazy">
+      </a></li>
     </ul></div>
   </section>
 </main>
 <footer class="footer">
-  <div class="container footer__grid">
-    <div class="footer__letter">
-      <p class="footer__sign">“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
-      <p class="footer__by">Kumail Sayed, founder</p>
+  <div class="wrap">
+    <div class="footer__cta" data-reveal>
+      <p class="kicker">Tables every day, 12 noon to 1 am</p>
+      <a class="footer__call" href="tel:+966508381469" data-magnetic><span>+966 50 838 1469</span></a>
     </div>
-    <div class="footer__cols">
-      <ul>
+    <div class="footer__grid">
+      <blockquote class="footer__quote" data-reveal>
+        <p>“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
+        <cite>Kumail Sayed, founder</cite>
+      </blockquote>
+      <ul class="footer__links" data-reveal>
         <li><a href="Dinning-Menu.html">Menu</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="contact-us.html">Visit</a></li>
       </ul>
-      <ul>
+      <ul class="footer__links" data-reveal>
         <li><a href="https://www.instagram.com/sigdimadinah/">Instagram</a></li>
         <li><a href="mailto:sigdiksa@gmail.com">sigdiksa@gmail.com</a></li>
         <li><a href="https://www.google.com/maps/search/?api=1&query=Sigdi+Restaurant+As+Safiyyah+Museum+%26+Park+Madinah">Directions</a></li>
       </ul>
+      <div class="footer__halal" data-reveal>
+        <img src="assets/brand/Halal-logo.png" width="72" height="72" alt="Halal">
+        <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
+      </div>
     </div>
-    <div class="footer__halal">
-      <img src="assets/brand/Halal-logo.png" width="90" height="90" alt="">
-      <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
-    </div>
-    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum & Park, Madinah 42311, Saudi Arabia.</p>
+    <p class="footer__word" aria-hidden="true">Sigdi</p>
+    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum &amp; Park, Madinah 42311, Saudi Arabia.</p>
   </div>
 </footer>
-<aside class="bookbar" aria-label="Book a table">
-  <p class="bookbar__hours">Daily, 12 noon to 1 am</p>
-  <a class="btn btn--primary btn--small" href="tel:+966508381469">Call +966 50 838 1469</a>
-</aside>
-<script>
-document.querySelectorAll('.nav__menu').forEach((d) => d.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { d.open = false; d.querySelector('summary').focus(); } }));
-</script>
+<div class="peek" aria-hidden="true"><img alt=""></div>
+<script src="site.js" defer></script>
 </body>
 </html>

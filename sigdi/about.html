@@ -1,99 +1,105 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="about">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>About Sigdi, Madinah</title>
 <meta name="description" content="The story of Sigdi: Mughlai cooking in the dum pukht style, recipes passed down through generations, halal and family service in Madinah.">
-<meta name="theme-color" content="#171819">
+<meta name="theme-color" content="#0d0a08">
 <link rel="icon" href="assets/brand/sigdi-icon.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <div class="nav__pill">
-    <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
-    <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html">Menu</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
-    <a class="btn btn--primary btn--small" href="tel:+966508381469">Call to book</a>
-    <details class="nav__menu">
-      <summary>Menu and pages</summary>
-      <ul><li><a href="Dinning-Menu.html">Menu</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li><li><a href="tel:+966508381469">Call to book</a></li></ul>
-    </details>
-  </div>
+<div class="curtain" aria-hidden="true"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt=""></div>
+<header class="nav" data-nav>
+  <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
+  <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html">Menu</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
+  <a class="btn btn--ember nav__book" href="tel:+966508381469" data-magnetic><span>Book a table</span></a>
+  <button class="nav__burger" type="button" aria-expanded="false" aria-controls="overlay" data-burger><span></span><span></span><span class="sr">Open the menu</span></button>
 </header>
+<div class="overlay" id="overlay" data-overlay hidden>
+  <ul class="overlay__links"><li style="--i:0"><a href="Dinning-Menu.html">Menu</a></li><li style="--i:1"><a href="about.html">About</a></li><li style="--i:2"><a href="gallery.html">Gallery</a></li><li style="--i:3"><a href="contact-us.html">Visit</a></li></ul>
+  <div class="overlay__foot">
+    <a class="btn btn--ember" href="tel:+966508381469">Call +966 50 838 1469</a>
+    <p>Daily, 12 noon to 1 am</p>
+  </div>
+</div>
 
 <main id="main">
-  <section class="banner" aria-labelledby="t">
-    <div class="container">
-      <h1 id="t">The legacy of the royal kitchen</h1>
-      <p class="lead">Recipes passed down from one generation to the next.</p>
+  <section class="banner banner--photo" aria-labelledby="t">
+    <div class="banner__bg" aria-hidden="true"><img src="assets/menu/mughlai/Jhinga-Biryani.jpg" alt="" fetchpriority="high"></div>
+    <div class="wrap banner__in">
+      <p class="kicker" data-rise>About Sigdi</p>
+      <h1 id="t" data-split>The legacy of the royal kitchen</h1>
+      <p class="lead" data-rise>Recipes passed down from one generation to the next.</p>
+      
     </div>
   </section>
-  <section class="story" aria-label="Our story">
-    <div class="container story__grid">
-      <figure class="story__photo"><div class="photo" data-slot="about"><img src="assets/venue/about-image-1.jpg" width="350" height="196" alt="The brass plaque at the entrance: a name known for flavour, Mughlai and Indo-Chinese cuisine" loading="lazy"></div></figure>
-      <div class="story__text">
-        <p>Sigdi carries the legacy of the royal kitchen. Biryani is cooked in its earthenware handi, in the dum pukht style.</p>
-        <p>Mughlai cooking is rich with spices, dried fruits and nuts. Its recipes are Sigdi’s much guarded inheritance.</p>
-        <p class="story__by">Kumail Sayed, founder</p>
+  <section class="statement" aria-label="Our story">
+    <div class="wrap">
+      <p class="statement__text" data-scrub>Biryani is cooked in its earthenware handi, in the dum pukht style. Mughlai cooking is rich with spices, dried fruits and nuts, and its recipes are Sigdi’s much guarded inheritance.</p>
+      <p class="statement__by" data-reveal>Kumail Sayed, founder</p>
+    </div>
+  </section>
+  <section class="values" aria-labelledby="v-title">
+    <div class="wrap">
+      <div class="sechead"><p class="kicker" data-reveal>What we hold to</p><h2 id="v-title" data-split>Three promises.</h2></div>
+      <ul class="values__list">
+        <li data-reveal style="--i:0"><h3>Hygienic</h3><p>A clean kitchen and a fresh dining room.</p></li>
+        <li data-reveal style="--i:1"><h3>100% halal</h3><p>Meat and chicken slaughtered locally.</p></li>
+        <li data-reveal style="--i:2"><h3>Family service</h3><p>Personal service that makes it a home away from home.</p></li>
+      </ul>
+    </div>
+  </section>
+  <section class="room" aria-labelledby="room-title">
+    <div class="wrap room__grid">
+      <div class="room__text">
+        <p class="kicker" data-reveal>3rd floor, As Safiyyah Museum &amp; Park</p>
+        <h2 id="room-title" data-split>Come and sit with us.</h2>
+        <a class="btn btn--ghost" href="contact-us.html" data-magnetic data-reveal><span>How to find us</span></a>
       </div>
-    </div>
-  </section>
-  <section class="strengths" aria-labelledby="st">
-    <div class="container strengths__grid">
-      <h2 id="st">What we hold to</h2>
-      <dl class="hours">
-        <div><dt>Hygienic</dt><dd>A clean kitchen and a fresh dining room.</dd></div>
-        <div><dt>100% halal</dt><dd>Meat and chicken slaughtered locally.</dd></div>
-        <div><dt>Family service</dt><dd>Personal service that makes it a home away from home.</dd></div>
-      </dl>
-    </div>
-  </section>
-  <section class="room" aria-label="The dining room">
-    <div class="container room__grid room__grid--about">
-      <figure class="room__main"><div class="photo" data-slot="room"><img src="assets/venue/image-1.jpg" width="570" height="570" alt="Sigdi's dining room with a view over the museum's atrium" loading="lazy"></div></figure>
-      <figure class="room__side"><div class="photo" data-slot="room-2"><img src="assets/venue/restaurant.jpg" width="525" height="629" alt="Tables along the brick wall" loading="lazy"></div></figure>
-      <div class="room__note"><p class="room__where">3rd floor, As Safiyyah Museum & Park.</p><p><a href="contact-us.html">How to find us</a></p></div>
+      <figure class="room__a" data-speed="-0.08"><div class="frame" data-reveal><img src="assets/venue/restaurant.jpg" width="525" height="629" alt="Tables along the brick wall" loading="lazy"></div></figure>
+      <figure class="room__b" data-speed="0.1"><div class="frame" data-reveal><img src="assets/venue/about-image-1.jpg" width="350" height="196" alt="The brass plaque at the entrance" loading="lazy"></div></figure>
     </div>
   </section>
 </main>
 <footer class="footer">
-  <div class="container footer__grid">
-    <div class="footer__letter">
-      <p class="footer__sign">“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
-      <p class="footer__by">Kumail Sayed, founder</p>
+  <div class="wrap">
+    <div class="footer__cta" data-reveal>
+      <p class="kicker">Tables every day, 12 noon to 1 am</p>
+      <a class="footer__call" href="tel:+966508381469" data-magnetic><span>+966 50 838 1469</span></a>
     </div>
-    <div class="footer__cols">
-      <ul>
+    <div class="footer__grid">
+      <blockquote class="footer__quote" data-reveal>
+        <p>“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
+        <cite>Kumail Sayed, founder</cite>
+      </blockquote>
+      <ul class="footer__links" data-reveal>
         <li><a href="Dinning-Menu.html">Menu</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="contact-us.html">Visit</a></li>
       </ul>
-      <ul>
+      <ul class="footer__links" data-reveal>
         <li><a href="https://www.instagram.com/sigdimadinah/">Instagram</a></li>
         <li><a href="mailto:sigdiksa@gmail.com">sigdiksa@gmail.com</a></li>
         <li><a href="https://www.google.com/maps/search/?api=1&query=Sigdi+Restaurant+As+Safiyyah+Museum+%26+Park+Madinah">Directions</a></li>
       </ul>
+      <div class="footer__halal" data-reveal>
+        <img src="assets/brand/Halal-logo.png" width="72" height="72" alt="Halal">
+        <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
+      </div>
     </div>
-    <div class="footer__halal">
-      <img src="assets/brand/Halal-logo.png" width="90" height="90" alt="">
-      <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
-    </div>
-    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum & Park, Madinah 42311, Saudi Arabia.</p>
+    <p class="footer__word" aria-hidden="true">Sigdi</p>
+    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum &amp; Park, Madinah 42311, Saudi Arabia.</p>
   </div>
 </footer>
-<aside class="bookbar" aria-label="Book a table">
-  <p class="bookbar__hours">Daily, 12 noon to 1 am</p>
-  <a class="btn btn--primary btn--small" href="tel:+966508381469">Call +966 50 838 1469</a>
-</aside>
-<script>
-document.querySelectorAll('.nav__menu').forEach((d) => d.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { d.open = false; d.querySelector('summary').focus(); } }));
-</script>
+<div class="peek" aria-hidden="true"><img alt=""></div>
+<script src="site.js" defer></script>
 </body>
 </html>

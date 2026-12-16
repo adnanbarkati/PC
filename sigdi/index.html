@@ -1,148 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sigdi, Mughlai and Indo-Chinese restaurant in Madinah</title>
 <meta name="description" content="Sigdi serves Mughlai Indian and Indo-Chinese food on the 3rd floor of As Safiyyah Museum &amp; Park, Madinah. Open daily, 12 noon to 1 am.">
-<meta name="theme-color" content="#171819">
+<meta name="theme-color" content="#0d0a08">
 <link rel="icon" href="assets/brand/sigdi-icon.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <div class="nav__pill">
-    <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
-    <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
-    <a class="btn btn--primary btn--small" href="tel:+966508381469">Call to book</a>
-    <details class="nav__menu">
-      <summary>Menu and pages</summary>
-      <ul><li><a href="Dinning-Menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li><li><a href="tel:+966508381469">Call to book</a></li></ul>
-    </details>
-  </div>
+<div class="curtain" aria-hidden="true"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt=""></div>
+<header class="nav" data-nav>
+  <a class="nav__mark" href="index.html" aria-label="Sigdi, home"><img src="assets/brand/sigdi-logo.png" width="238" height="150" alt="Sigdi"></a>
+  <nav aria-label="Main"><ul class="nav__links"><li><a href="Dinning-Menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact-us.html">Visit</a></li></ul></nav>
+  <a class="btn btn--ember nav__book" href="tel:+966508381469" data-magnetic><span>Book a table</span></a>
+  <button class="nav__burger" type="button" aria-expanded="false" aria-controls="overlay" data-burger><span></span><span></span><span class="sr">Open the menu</span></button>
 </header>
+<div class="overlay" id="overlay" data-overlay hidden>
+  <ul class="overlay__links"><li style="--i:0"><a href="Dinning-Menu.html">Menu</a></li><li style="--i:1"><a href="about.html">About</a></li><li style="--i:2"><a href="gallery.html">Gallery</a></li><li style="--i:3"><a href="contact-us.html">Visit</a></li></ul>
+  <div class="overlay__foot">
+    <a class="btn btn--ember" href="tel:+966508381469">Call +966 50 838 1469</a>
+    <p>Daily, 12 noon to 1 am</p>
+  </div>
+</div>
 
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="container hero__grid">
-      <div class="hero__text">
-        <h1 id="hero-title">Mughlai and Indo-Chinese, by As Safiyyah Park</h1>
-        <p class="lead">Kebabs off the charcoal, biryani in the handi, noodles from the wok.</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="tel:+966508381469">Call to book a table</a>
-          <a class="btn btn--line" href="Dinning-Menu.html">See the menu</a>
-        </div>
+  <section class="hero" aria-labelledby="hero-title" data-hero>
+    <div class="hero__bg" aria-hidden="true"><img src="assets/menu/mughlai/Mutton-Seekh-Kabab.jpg" alt="" fetchpriority="high"></div>
+    <canvas class="hero__sparks" aria-hidden="true" data-sparks></canvas>
+    <div class="wrap hero__in">
+      <p class="kicker" data-rise>As Safiyyah Museum &amp; Park, Madinah</p>
+      <h1 id="hero-title" data-split>The royal kitchen, over charcoal.</h1>
+      <p class="lead" data-rise>Mughlai and Indo-Chinese cooking. Kebabs off the coals, biryani sealed in the handi, noodles tossed in the wok.</p>
+      <div class="actions" data-rise>
+        <a class="btn btn--ember" href="tel:+966508381469" data-magnetic><span>Book a table</span></a>
+        <a class="btn btn--ghost" href="Dinning-Menu.html" data-magnetic><span>See the menu</span></a>
       </div>
-      <figure class="hero__photo">
-        <div class="photo" data-slot="hero"><img src="assets/menu/mughlai/Mutton-Seekh-Kabab.jpg" width="1600" height="1066" alt="Mutton seekh kebabs on a black platter with mint chutney" fetchpriority="high"></div>
-        <figcaption><span>Mutton seekh kebab, off the charcoal</span><span class="dish__price">SAR 43</span></figcaption>
-      </figure>
+    </div>
+    <p class="hero__tag" data-rise><span>Mutton seekh kebab</span><b>SAR 43</b></p>
+  </section>
+
+  <div class="ribbon" aria-hidden="true"><div class="ribbon__track" data-ribbon><span>Fried Papad</span><i>✦</i><span lang="ar" dir="rtl">بابار مقلي</span><i>✦</i><span>Veg Raita</span><i>✦</i><span lang="ar" dir="rtl">زبادي بالخضار</span><i>✦</i><span>Dahi Kachumber</span><i>✦</i><span lang="ar" dir="rtl">زبادي خيار</span><i>✦</i><span>Murgh Seekh Kebab</span><i>✦</i><span lang="ar" dir="rtl">كباب دجاج سيخ</span><i>✦</i><span>Murgh Malai Tikka</span><i>✦</i><span lang="ar" dir="rtl">تكا دجاج مالاي</span><i>✦</i><span>Chicken Platter</span><i>✦</i><span lang="ar" dir="rtl">طبق دجاج</span><i>✦</i><span>Turki Boti Kebab</span><i>✦</i><span lang="ar" dir="rtl">الكباب التركي</span><i>✦</i><span>Machhi Lasooni Tikka</span><i>✦</i><span lang="ar" dir="rtl">سمك لاسوني تيكا</span><i>✦</i><span>Jhinga Lasooni</span><i>✦</i><span lang="ar" dir="rtl">روبيان لاسوني</span><i>✦</i></div></div>
+
+  <section class="statement" aria-label="About Sigdi">
+    <div class="wrap">
+      <p class="kicker" data-reveal>Sigdi means the coal stove</p>
+      <p class="statement__text" data-scrub>Sigdi carries the legacy of the royal kitchen. Recipes passed down from one generation to the next, spices toasted whole, biryani cooked slow in the dum pukht style, and every kebab finished over live coals.</p>
     </div>
   </section>
 
-  <section class="room" aria-label="The restaurant">
-    <div class="container room__grid">
-      <figure class="room__main"><div class="photo" data-slot="room"><img src="assets/venue/about-image-2.jpg" width="350" height="550" alt="Sigdi's dining room, wooden tables under a carved screen" loading="lazy"></div></figure>
-      <figure class="room__side"><div class="photo" data-slot="room-2"><img src="assets/venue/restaurant.jpg" width="525" height="629" alt="Tables along the brick wall" loading="lazy"></div></figure>
-      <div class="room__note">
-        <p class="room__where">3rd floor, As Safiyyah Museum & Park, Madinah.</p>
-        <p>Third floor, above the park. Come with family; tables for groups.</p>
-      </div>
+  <section class="kitchens" aria-labelledby="k-title">
+    <div class="wrap">
+      <div class="sechead"><p class="kicker" data-reveal>Three kitchens</p><h2 id="k-title" data-split>One table, three fires.</h2></div>
+      <div class="kitchens__row">
+      <a class="kitchen" href="Mughlai-Cuisine.html" data-reveal style="--i:0">
+        <img src="assets/menu/mughlai/Jhinga-Biryani.jpg" alt="" loading="lazy">
+        <span class="kitchen__no">Indian</span>
+        <span class="kitchen__line">From the tandoor and the handi</span>
+        <span class="kitchen__go">Open the indian menu <b aria-hidden="true">→</b></span>
+      </a>
+      <a class="kitchen" href="Chinese-Cuisine.html" data-reveal style="--i:1">
+        <img src="assets/menu/chinese/Hakka-Noodles.jpg" alt="" loading="lazy">
+        <span class="kitchen__no">Chinese</span>
+        <span class="kitchen__line">Indo-Chinese, from the wok</span>
+        <span class="kitchen__go">Open the chinese menu <b aria-hidden="true">→</b></span>
+      </a>
+      <a class="kitchen" href="Tawa-Dishes.html" data-reveal style="--i:2">
+        <img src="assets/menu/tawa/Katakat.jpg" alt="" loading="lazy">
+        <span class="kitchen__no">Tawa</span>
+        <span class="kitchen__line">Off the flat iron griddle</span>
+        <span class="kitchen__go">Open the tawa menu <b aria-hidden="true">→</b></span>
+      </a></div>
     </div>
   </section>
 
-    <section class="stack" aria-labelledby="stack-0">
-      <div class="container stack__grid">
-        <div class="stack__pane">
-          <p class="stack__kitchen">Indian</p>
-          <h2 id="stack-0">From the tandoor and the handi.</h2>
-          <p class="lead">Kebabs off the charcoal, curries cooked slow, biryani sealed in its pot.</p>
-          <a class="btn btn--line" href="Mughlai-Cuisine.html">The indian menu</a>
-        </div>
-        <div class="stack__scroll"><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/mughlai/Jhinga-Biryani.jpg" width="800" height="533" alt="Prawns Biryani" loading="lazy"></div><figcaption><span class="dish__name">Prawns Biryani</span><span class="dish__ar" lang="ar" dir="rtl">برياني الروبيان</span><span class="dish__price">SAR 54</span></figcaption></figure><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/mughlai/Murgh-Tikka-Masala.jpg" width="800" height="533" alt="Murgh Tikka Masala" loading="lazy"></div><figcaption><span class="dish__name">Murgh Tikka Masala</span><span class="dish__ar" lang="ar" dir="rtl">دجاج تكا ماسالاا</span><span class="dish__price">SAR 46</span></figcaption></figure><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/mughlai/Murgh-Malai-Tikka.jpg" width="800" height="533" alt="Murgh Malai Tikka" loading="lazy"></div><figcaption><span class="dish__name">Murgh Malai Tikka</span><span class="dish__ar" lang="ar" dir="rtl">تكا دجاج مالاي</span><span class="dish__price">SAR 42</span></figcaption></figure></div>
+  <section class="rail" aria-labelledby="r-title" data-rail>
+    <div class="rail__sticky">
+      <div class="wrap rail__head">
+        <p class="kicker">From the menu</p>
+        <h2 id="r-title">Nine plates to start with</h2>
+        <a class="link" href="Dinning-Menu.html">See all five menus</a>
       </div>
-    </section>
-    <section class="stack" aria-labelledby="stack-1">
-      <div class="container stack__grid">
-        <div class="stack__pane">
-          <p class="stack__kitchen">Chinese</p>
-          <h2 id="stack-1">From the wok, Indo-Chinese.</h2>
-          <p class="lead">Crisp starters, sweet and spicy gravies, fried rice and Hakka noodles.</p>
-          <a class="btn btn--line" href="Chinese-Cuisine.html">The chinese menu</a>
-        </div>
-        <div class="stack__scroll"><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/chinese/Apple-Chicken.jpg" width="800" height="533" alt="Apple Chicken" loading="lazy"></div><figcaption><span class="dish__name">Apple Chicken</span><span class="dish__ar" lang="ar" dir="rtl">دجاج التفاح</span><span class="dish__price">SAR 46</span></figcaption></figure><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/chinese/Teriyaki-Prawns.jpg" width="800" height="533" alt="Teriyaki Prawns" loading="lazy"></div><figcaption><span class="dish__name">Teriyaki Prawns</span><span class="dish__ar" lang="ar" dir="rtl">روبيان بتتبيلة الترياكي</span><span class="dish__price">SAR 47</span></figcaption></figure><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/chinese/Hakka-Noodles.jpg" width="800" height="533" alt="Hakka Noodles - Chicken / Prawns / Mix" loading="lazy"></div><figcaption><span class="dish__name">Hakka Noodles - Chicken / Prawns / Mix</span><span class="dish__ar" lang="ar" dir="rtl">نودلز هاكا - دجاج / روبيان / مشكل</span><span class="dish__price">SAR Chicken - 41 / Prawns - 44 / Mix - 45</span></figcaption></figure></div>
-      </div>
-    </section>
-    <section class="stack" aria-labelledby="stack-2">
-      <div class="container stack__grid">
-        <div class="stack__pane">
-          <p class="stack__kitchen">Tawa</p>
-          <h2 id="stack-2">From the flat iron tawa.</h2>
-          <p class="lead">Rolls and baida roti to start, then katakat and tawa masala.</p>
-          <a class="btn btn--line" href="Tawa-Dishes.html">The tawa menu</a>
-        </div>
-        <div class="stack__scroll"><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/tawa/Katakat.jpg" width="800" height="533" alt="Katakat" loading="lazy"></div><figcaption><span class="dish__name">Katakat</span><span class="dish__ar" lang="ar" dir="rtl">كاتاكات</span><span class="dish__price">SAR 48</span></figcaption></figure><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/tawa/Mutton-Kheema-Baida-Roti.jpg" width="800" height="533" alt="Mutton Kheema Baida Roti" loading="lazy"></div><figcaption><span class="dish__name">Mutton Kheema Baida Roti</span><span class="dish__ar" lang="ar" dir="rtl">لحم ضأن كيما بيدا خبز</span><span class="dish__price">SAR 28</span></figcaption></figure><figure class="dish"><div class="dish__photo" data-slot="dish"><img src="assets/menu/tawa/Jhinga-Tawase.jpg" width="800" height="533" alt="Jhinga Tawase" loading="lazy"></div><figcaption><span class="dish__name">Jhinga Tawase</span><span class="dish__ar" lang="ar" dir="rtl">روبيان على الصاج</span><span class="dish__price">SAR 46</span></figcaption></figure></div>
-      </div>
-    </section>
+      <div class="rail__track" data-rail-track><figure class="card" data-reveal style="--i:0"><div class="card__img"><img src="assets/menu/mughlai/Mutton-Seekh-Kabab.jpg" width="1600" height="1066" alt="Mutton Seekh Kebab" loading="lazy"></div><figcaption><span class="card__name">Mutton Seekh Kebab</span><span class="card__price">SAR 43</span><span class="card__ar" lang="ar" dir="rtl">لحم ضأن سيخ كباب</span></figcaption></figure><figure class="card" data-reveal style="--i:1"><div class="card__img"><img src="assets/menu/mughlai/Jhinga-Biryani.jpg" width="1600" height="1066" alt="Prawns Biryani" loading="lazy"></div><figcaption><span class="card__name">Prawns Biryani</span><span class="card__price">SAR 54</span><span class="card__ar" lang="ar" dir="rtl">برياني الروبيان</span></figcaption></figure><figure class="card" data-reveal style="--i:2"><div class="card__img"><img src="assets/menu/mughlai/Murgh-Tikka-Masala.jpg" width="1600" height="1066" alt="Murgh Tikka Masala" loading="lazy"></div><figcaption><span class="card__name">Murgh Tikka Masala</span><span class="card__price">SAR 46</span><span class="card__ar" lang="ar" dir="rtl">دجاج تكا ماسالاا</span></figcaption></figure><figure class="card" data-reveal style="--i:3"><div class="card__img"><img src="assets/menu/chinese/Apple-Chicken.jpg" width="1600" height="1066" alt="Apple Chicken" loading="lazy"></div><figcaption><span class="card__name">Apple Chicken</span><span class="card__price">SAR 46</span><span class="card__ar" lang="ar" dir="rtl">دجاج التفاح</span></figcaption></figure><figure class="card" data-reveal style="--i:4"><div class="card__img"><img src="assets/menu/mughlai/Murgh-Malai-Tikka.jpg" width="1600" height="1066" alt="Murgh Malai Tikka" loading="lazy"></div><figcaption><span class="card__name">Murgh Malai Tikka</span><span class="card__price">SAR 42</span><span class="card__ar" lang="ar" dir="rtl">تكا دجاج مالاي</span></figcaption></figure><figure class="card" data-reveal style="--i:5"><div class="card__img"><img src="assets/menu/chinese/Teriyaki-Prawns.jpg" width="1600" height="1066" alt="Teriyaki Prawns" loading="lazy"></div><figcaption><span class="card__name">Teriyaki Prawns</span><span class="card__price">SAR 47</span><span class="card__ar" lang="ar" dir="rtl">روبيان بتتبيلة الترياكي</span></figcaption></figure><figure class="card" data-reveal style="--i:6"><div class="card__img"><img src="assets/menu/tawa/Mutton-Kheema-Baida-Roti.jpg" width="1600" height="1066" alt="Mutton Kheema Baida Roti" loading="lazy"></div><figcaption><span class="card__name">Mutton Kheema Baida Roti</span><span class="card__price">SAR 28</span><span class="card__ar" lang="ar" dir="rtl">لحم ضأن كيما بيدا خبز</span></figcaption></figure><figure class="card" data-reveal style="--i:7"><div class="card__img"><img src="assets/menu/tawa/Jhinga-Tawase.jpg" width="1600" height="1066" alt="Jhinga Tawase" loading="lazy"></div><figcaption><span class="card__name">Jhinga Tawase</span><span class="card__price">SAR 46</span><span class="card__ar" lang="ar" dir="rtl">روبيان على الصاج</span></figcaption></figure><figure class="card" data-reveal style="--i:8"><div class="card__img"><img src="assets/menu/desserts/Gulab-Jamun.jpg" width="1600" height="1066" alt="Gulab Jamun" loading="lazy"></div><figcaption><span class="card__name">Gulab Jamun</span><span class="card__price">SAR 10</span><span class="card__ar" lang="ar" dir="rtl">كرات الحليب بالقطر</span></figcaption></figure></div>
+      <div class="rail__bar" aria-hidden="true"><span data-rail-bar></span></div>
+    </div>
+  </section>
 
   <section class="halal" aria-labelledby="halal-title">
-    <div class="container halal__grid grained">
-      <h2 id="halal-title" class="halal__head">Halal meat and chicken, slaughtered locally.</h2>
-      <p class="halal__ar" lang="ar" dir="rtl">نقدم لحومًا ودجاجًا حلالاً ومذبوحة محلياً.</p>
+    <div class="wrap halal__in">
+      <img class="halal__seal" src="assets/brand/Halal-logo.png" width="120" height="120" alt="" data-reveal>
+      <h2 id="halal-title" data-split>100% halal. Meat and chicken slaughtered locally.</h2>
+      <p class="halal__ar" lang="ar" dir="rtl" data-reveal>نقدم لحومًا ودجاجًا حلالاً ومذبوحة محلياً.</p>
     </div>
   </section>
 
-  <section class="visit" aria-labelledby="visit-title">
-    <div class="container visit__grid">
-      <div class="visit__text">
-        <h2 id="visit-title">Book by phone</h2>
-        <dl class="hours">
-          <div><dt>Every day</dt><dd>12 noon to 1 am</dd></div>
-          <div><dt>Call</dt><dd><a href="tel:+966508381469">+966 50 838 1469</a></dd></div>
-          <div><dt>Find us</dt><dd>3rd floor, As Safiyyah Museum & Park. <a href="https://www.google.com/maps/search/?api=1&query=Sigdi+Restaurant+As+Safiyyah+Museum+%26+Park+Madinah">Directions</a></dd></div>
-        </dl>
+  <section class="room" aria-labelledby="room-title">
+    <div class="wrap room__grid">
+      <div class="room__text">
+        <p class="kicker" data-reveal>Third floor, above the park</p>
+        <h2 id="room-title" data-split>A dining room for the whole family.</h2>
+        <p class="lead" data-reveal>Wooden tables under carved screens, a view over the museum atrium, and tables for groups.</p>
+        <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Sigdi+Restaurant+As+Safiyyah+Museum+%26+Park+Madinah" data-magnetic data-reveal><span>Get directions</span></a>
       </div>
-      <figure class="visit__photo"><div class="photo" data-slot="close"><img src="assets/venue/about-image-1.jpg" width="350" height="196" alt="The brass plaque at Sigdi's entrance: a name known for flavour" loading="lazy"></div></figure>
+      <figure class="room__a" data-speed="-0.08"><div class="frame" data-reveal><img src="assets/venue/image-1.jpg" width="570" height="570" alt="Sigdi's dining room looking over the atrium" loading="lazy"></div></figure>
+      <figure class="room__b" data-speed="0.1"><div class="frame" data-reveal><img src="assets/venue/about-image-2.jpg" width="350" height="550" alt="Wooden tables under a carved screen" loading="lazy"></div></figure>
     </div>
   </section>
 </main>
 <footer class="footer">
-  <div class="container footer__grid">
-    <div class="footer__letter">
-      <p class="footer__sign">“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
-      <p class="footer__by">Kumail Sayed, founder</p>
+  <div class="wrap">
+    <div class="footer__cta" data-reveal>
+      <p class="kicker">Tables every day, 12 noon to 1 am</p>
+      <a class="footer__call" href="tel:+966508381469" data-magnetic><span>+966 50 838 1469</span></a>
     </div>
-    <div class="footer__cols">
-      <ul>
+    <div class="footer__grid">
+      <blockquote class="footer__quote" data-reveal>
+        <p>“Our personalised service ensures that you feel like a part of the family. Your home away from home.”</p>
+        <cite>Kumail Sayed, founder</cite>
+      </blockquote>
+      <ul class="footer__links" data-reveal>
         <li><a href="Dinning-Menu.html">Menu</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="contact-us.html">Visit</a></li>
       </ul>
-      <ul>
+      <ul class="footer__links" data-reveal>
         <li><a href="https://www.instagram.com/sigdimadinah/">Instagram</a></li>
         <li><a href="mailto:sigdiksa@gmail.com">sigdiksa@gmail.com</a></li>
         <li><a href="https://www.google.com/maps/search/?api=1&query=Sigdi+Restaurant+As+Safiyyah+Museum+%26+Park+Madinah">Directions</a></li>
       </ul>
+      <div class="footer__halal" data-reveal>
+        <img src="assets/brand/Halal-logo.png" width="72" height="72" alt="Halal">
+        <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
+      </div>
     </div>
-    <div class="footer__halal">
-      <img src="assets/brand/Halal-logo.png" width="90" height="90" alt="">
-      <p>Halal meat and chicken, locally slaughtered.<br><span lang="ar" dir="rtl">لحم ودجاج حلال مذبوح محلياً</span></p>
-    </div>
-    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum & Park, Madinah 42311, Saudi Arabia.</p>
+    <p class="footer__word" aria-hidden="true">Sigdi</p>
+    <p class="footer__legal">© 2026 Sigdi Restaurant, Madinah. 3rd Floor, As Safiyyah Museum &amp; Park, Madinah 42311, Saudi Arabia.</p>
   </div>
 </footer>
-<aside class="bookbar" aria-label="Book a table">
-  <p class="bookbar__hours">Daily, 12 noon to 1 am</p>
-  <a class="btn btn--primary btn--small" href="tel:+966508381469">Call +966 50 838 1469</a>
-</aside>
-<script>
-document.querySelectorAll('.nav__menu').forEach((d) => d.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { d.open = false; d.querySelector('summary').focus(); } }));
-</script>
+<div class="peek" aria-hidden="true"><img alt=""></div>
+<script src="site.js" defer></script>
 </body>
 </html>
