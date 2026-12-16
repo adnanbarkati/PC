@@ -1,1760 +1,1760 @@
 {
- "Mughlai-Cuisine.html": [
-  {
-   "section": "Salads & Papad",
-   "items": [
+  "Mughlai-Cuisine.html": [
     {
-     "name": "Fried Papad",
-     "name_ar": "بابار مقلي",
-     "price": [
-      "04"
-     ],
-     "desc": [],
-     "img": "assets/menu/mughlai/Fried-Papad.jpg"
+      "section": "Salads & Papad",
+      "items": [
+        {
+          "name": "Fried Papad",
+          "name_ar": "بابار مقلي",
+          "price": [
+            "04"
+          ],
+          "desc": [],
+          "img": "assets/menu/mughlai/Fried-Papad.jpg"
+        },
+        {
+          "name": "Masala Papad",
+          "name_ar": "ماسالا بابار",
+          "price": [
+            "05"
+          ],
+          "desc": [
+            "Spicy Indian savory served with finely chopped onions and tomato",
+            "توابل هندية حارة تقدم مع البصل المفروم والطماطم"
+          ],
+          "img": "assets/menu/mughlai/Masala-Papad.jpg"
+        },
+        {
+          "name": "Veg Raita",
+          "name_ar": "زبادي بالخضار",
+          "price": [
+            "08"
+          ],
+          "desc": [
+            "Fresh yogurt mixed with tomatoes, onions and cucumber",
+            "زبادي طازج ممزوج بالطماطم، البصل والخيار"
+          ],
+          "img": "assets/menu/mughlai/Veg-Raita.jpg"
+        },
+        {
+          "name": "Green Salad",
+          "name_ar": "سلطة خضراء",
+          "price": [
+            "10"
+          ],
+          "desc": [
+            "Cucumber, onion, tomato, radish and carrot",
+            "خيار، بصل، طماطم، فجل وجزر"
+          ],
+          "img": "assets/menu/mughlai/Green-Salad.jpg"
+        },
+        {
+          "name": "Dahi Kachumber",
+          "name_ar": "زبادي خيار",
+          "price": [
+            "10"
+          ],
+          "desc": [
+            "Onion, tomato and cucumber are dressed in natural yogurt & garnished with coriander leaves",
+            "البصل والطماطم والخيار مغطى بالزبادي الطبيعي ومزين بأوراق الكزبرة"
+          ],
+          "img": "assets/menu/mughlai/Dahi-Cucumber.jpg"
+        },
+        {
+          "name": "Boondi Raita",
+          "name_ar": "بوندي سلطة",
+          "price": [
+            "10"
+          ],
+          "desc": [
+            "Curd with tiny, fried balls made from horse gram flour",
+            "خثارة مع كرات صغيرة مقلية مصنوعة من دقيق غرام الحصان"
+          ],
+          "img": "assets/menu/mughlai/Boondi-Raita.jpg"
+        }
+      ]
     },
     {
-     "name": "Masala Papad",
-     "name_ar": "ماسالا بابار",
-     "price": [
-      "05"
-     ],
-     "desc": [
-      "Spicy Indian savory served with finely chopped onions and tomato",
-      "توابل هندية حارة تقدم مع البصل المفروم والطماطم"
-     ],
-     "img": "assets/menu/mughlai/Masala-Papad.jpg"
+      "section": "From The Tandoor Chicken Starters",
+      "items": [
+        {
+          "name": "Murgh Seekh Kebab",
+          "name_ar": "كباب دجاج سيخ",
+          "price": [
+            "39"
+          ],
+          "desc": [
+            "Gently grilled minced Chicken Kebab",
+            "كباب دجاج مفروم مشوي بلطف"
+          ],
+          "img": "assets/menu/mughlai/Murgh-Seekh-Kabab.jpg"
+        },
+        {
+          "name": "Murgh Chakori Kebab",
+          "name_ar": "كباب دجاج تشكوري",
+          "price": [
+            "42"
+          ],
+          "desc": [
+            "Pieces of Tender chicken minced and mild cooked with green mint chutney",
+            "قطع دجاج طرية مفرومة و مطهية بشكل خفيف مع صلصة النعناع الأخضر"
+          ],
+          "img": "assets/menu/mughlai/Murgh-Chakori-Kebab.jpg"
+        },
+        {
+          "name": "Murgh Malai Tikka",
+          "name_ar": "تكا دجاج مالاي",
+          "price": [
+            "42"
+          ],
+          "desc": [
+            "Boneless chicken pieces marinated in a rich, creamy, and mild spice blend.",
+            "قطع دجاج مخلية من العظم، متبلة بخليط غني وكريمي ذي توابل معتدلة."
+          ],
+          "img": "assets/menu/mughlai/Murgh-Malai-Tikka.jpg"
+        },
+        {
+          "name": "Murgh Reshmi Tikka",
+          "name_ar": "تكا دجاج ريشمي",
+          "price": [
+            "42"
+          ],
+          "desc": [
+            "A rich, creamy, and mildly spiced Mughlai appetizer made with tender chunks of boneless chicken",
+            "مقبلات مغولية غنية وكريمية ومتبلة بتوابل خفيفة، تُحضر باستخدام قطع طرية من الدجاج المخلّي من العظم."
+          ],
+          "img": "assets/menu/mughlai/Murgh-Reshmi-Tikka.jpg"
+        },
+        {
+          "name": "Tandoori Murgh",
+          "name_ar": "Half / Full Red / Green",
+          "price": [
+            "42 / 62"
+          ],
+          "desc": [
+            "Chicken marinated in yogurt and chatpata spices, grilled over hot charcoal",
+            "دجاج متبل بالزبادي و بهارات التشاتباتا، مشوي على الفحم الساخن"
+          ],
+          "img": "assets/menu/mughlai/Tandoori-Murgh-Full.jpg"
+        },
+        {
+          "name": "Chicken Platter",
+          "name_ar": "طبق دجاج",
+          "price": [
+            "75"
+          ],
+          "desc": [
+            "Different types of assorted kebabs",
+            "أنواع مختلفة من الكباب المتنوع"
+          ],
+          "img": "assets/menu/mughlai/Chicken-Platter.jpg"
+        }
+      ]
     },
     {
-     "name": "Veg Raita",
-     "name_ar": "زبادي بالخضار",
-     "price": [
-      "08"
-     ],
-     "desc": [
-      "Fresh yogurt mixed with tomatoes, onions and cucumber",
-      "زبادي طازج ممزوج بالطماطم، البصل والخيار"
-     ],
-     "img": "assets/menu/mughlai/Veg-Raita.jpg"
+      "section": "From The Tandoor Mutton Starters",
+      "items": [
+        {
+          "name": "Mutton Seekh Kebab",
+          "name_ar": "لحم ضأن سيخ كباب",
+          "price": [
+            "43"
+          ],
+          "desc": [
+            "Lucknow Gently grilled mutton mince kebab",
+            "كباب لحم الضأن المفروم المشوي برفق على الطريقة اللكنووية"
+          ],
+          "img": "assets/menu/mughlai/Mutton-Seekh-Kabab.jpg"
+        },
+        {
+          "name": "Turki Boti Kebab",
+          "name_ar": "الكباب التركي",
+          "price": [
+            "44"
+          ],
+          "desc": [
+            "Mutton marinated in freshly grounded spices, topped with cashew nut cream sauce",
+            "لحم ضأن متبل بتوابل مطحونة طازجة، ومغطى بصلصة كريمة الكاجو"
+          ],
+          "img": "assets/menu/mughlai/Turki-Boti-Kebab.jpg"
+        },
+        {
+          "name": "Mutton Chops",
+          "name_ar": "شرائح لحم الضأن",
+          "price": [
+            "45"
+          ],
+          "desc": [
+            "Meat ribs simply steam, marinate, and roast these masala lamb chops to serve as a side",
+            "اطهوا قطع لحم الضأن المتبلة بخلطة \"المسالا\" عن طريق تبخيرها أولاً ثم تتبيلها وشويها، لتقديمها كطبق جانبي."
+          ],
+          "img": "assets/menu/mughlai/Mutton-Chops.jpg"
+        }
+      ]
     },
     {
-     "name": "Green Salad",
-     "name_ar": "سلطة خضراء",
-     "price": [
-      "10"
-     ],
-     "desc": [
-      "Cucumber, onion, tomato, radish and carrot",
-      "خيار، بصل، طماطم، فجل وجزر"
-     ],
-     "img": "assets/menu/mughlai/Green-Salad.jpg"
+      "section": "From The Tandoor Seafood Starters",
+      "items": [
+        {
+          "name": "Machhi Lasooni Tikka",
+          "name_ar": "سمك لاسوني تيكا",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Fish cubes marinated with garlic & barbecued in the traditional tandoori clay oven",
+            "مكعبات سمك متبلة بالثوم ومشوية في فرن \"التندور\" الطيني التقليدي"
+          ],
+          "img": "assets/menu/mughlai/Macchi-Lasooni.jpg"
+        },
+        {
+          "name": "Machhi Hariyali Tikka",
+          "name_ar": "سمك هاريالي تيكا",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Fish smeared with green masala and barbecued cooked in tandoor",
+            "سمك مدهون بالماسالا الخضراء ومشوي في التندور"
+          ],
+          "img": "assets/menu/mughlai/Machli-Hariyali-Tikka.jpg"
+        },
+        {
+          "name": "Jhinga Lasooni",
+          "name_ar": "روبيان لاسوني",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Prawns marinated in garlic & spiced with Indian herbs",
+            "روبيان متبل بالثوم ومتبل بالأعشاب الهندية"
+          ],
+          "img": "assets/menu/mughlai/Jhinga-Lassoni.jpg"
+        },
+        {
+          "name": "Jhinga Achari",
+          "name_ar": "روبيان أتشاري",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Prawns marinated in a tongue tickling Pickle masala",
+            "روبيان متبل في لسان دغدغة مخلل ماسالا"
+          ],
+          "img": "assets/menu/mughlai/Jhinga-Achari.jpg"
+        },
+        {
+          "name": "Machhi Ajwain Tikka",
+          "name_ar": "سمك أجوان تيكا",
+          "price": [
+            "48"
+          ],
+          "desc": [
+            "Chunks of boneless fish marinated with fresh spices and char grilled in the tandoor oven",
+            "قطع من السمك المسحب متبلة بالبهارات الطازجة و مشوية على الفحم في فرن التندور"
+          ],
+          "img": "assets/menu/mughlai/Macchi-Ajwain-Tikka.jpg"
+        },
+        {
+          "name": "Zaitooni Jhinga",
+          "name_ar": "زيتوني روبيان",
+          "price": [
+            "49"
+          ],
+          "desc": [
+            "Prawns dipped in a unusual mustard and olive oil marinated carefully grilled over charcoal",
+            "روبيان مغمس في خردل غير عادي وزيت زيتون متبل ومشوي بعناية على الفحم"
+          ],
+          "img": "assets/menu/mughlai/Zaitooni-Jhinga.jpg"
+        }
+      ]
     },
     {
-     "name": "Dahi Kachumber",
-     "name_ar": "زبادي خيار",
-     "price": [
-      "10"
-     ],
-     "desc": [
-      "Onion, tomato and cucumber are dressed in natural yogurt & garnished with coriander leaves",
-      "البصل والطماطم والخيار مغطى بالزبادي الطبيعي ومزين بأوراق الكزبرة"
-     ],
-     "img": "assets/menu/mughlai/Dahi-Cucumber.jpg"
+      "section": "Vegetable Main Courses",
+      "items": [
+        {
+          "name": "Dal Fry",
+          "name_ar": "عدس مقلي",
+          "price": [
+            "21"
+          ],
+          "desc": [
+            "Creamy, rich and smooth is the perfect accompaniment for rice or rotis",
+            "كريمي وغني وسلس هو المرافقة المثالية للأرز أو الروتي"
+          ],
+          "img": "assets/menu/mughlai/Dal-Fry.jpg"
+        },
+        {
+          "name": "Dal Tadka",
+          "name_ar": "عدس مخصوص",
+          "price": [
+            "23"
+          ],
+          "desc": [
+            "Yellow lentils, tempered with cumin seeds, garlic, onion tomato and red chilies",
+            "عدس أصفر مُطعَّم ببذور الكمون والثوم والبصل والطماطم والفلفل الأحمر الحار"
+          ],
+          "img": "assets/menu/mughlai/Dal-Tadka.jpg"
+        },
+        {
+          "name": "Sabzi Diwani Handi",
+          "name_ar": "خضار ديواني هندي",
+          "price": [
+            "34"
+          ],
+          "desc": [
+            "Assorted vegetables with onion base",
+            "خضروات متنوعة مع قاعدة البصل"
+          ],
+          "img": "assets/menu/mughlai/Subzi-Diwani-Handi.jpg"
+        }
+      ]
     },
     {
-     "name": "Boondi Raita",
-     "name_ar": "بوندي سلطة",
-     "price": [
-      "10"
-     ],
-     "desc": [
-      "Curd with tiny, fried balls made from horse gram flour",
-      "خثارة مع كرات صغيرة مقلية مصنوعة من دقيق غرام الحصان"
-     ],
-     "img": "assets/menu/mughlai/Boondi-Raita.jpg"
+      "section": "Chicken Main Courses",
+      "items": [
+        {
+          "name": "Chicken Kadai",
+          "name_ar": "دجاج مقلي",
+          "price": [
+            "42"
+          ],
+          "desc": [
+            "Chicken simmered in a rich, tangy tomato-onion gravy loaded with fresh ground spices",
+            "دجاج مطهو على نار هادئة في مرق غني بنكهة الطماطم والبصل، ومُعزز بمزيج من التوابل الطازجة المطحونة."
+          ],
+          "img": "assets/menu/mughlai/Chicken-Kadai.jpg"
+        },
+        {
+          "name": "Murgh Zaika",
+          "name_ar": "دجاج زايكا",
+          "price": [
+            "43"
+          ],
+          "desc": [
+            "Boneless chicken cooked in Onion & tomato base, thick gravy",
+            "دجاج مسحب مطبوخ في قاعدة البصل والطماطم والمرق السميك"
+          ],
+          "img": "assets/menu/mughlai/Murgh-Zaika.jpg"
+        },
+        {
+          "name": "Murgh Lahori",
+          "name_ar": "دجاج لاهوري",
+          "price": [
+            "41"
+          ],
+          "desc": [
+            "Boneless chicken cooked in special lahori gravy",
+            "دجاج مسحب مطبوخ في مرق لاهوري خاص"
+          ],
+          "img": "assets/menu/mughlai/Murgh-Lahori.jpg"
+        },
+        {
+          "name": "Murgh Makhanwala",
+          "name_ar": "دجاج بالزبدة",
+          "price": [
+            "44"
+          ],
+          "desc": [
+            "Chicken cooked in a mild creamy tomato based sauce topped with butter",
+            "دجاج مطهو في صلصة طماطم كريمية خفيفة، ومُغطى بالزبدة"
+          ],
+          "img": "assets/menu/mughlai/Murgh-Makhanwala.jpg"
+        },
+        {
+          "name": "Murgh Tikka Masala",
+          "name_ar": "دجاج تكا ماسالاا",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Chunks of chicken marinated in spices and yogurt, cooked in aromatic gravy",
+            "قطع من الدجاج متبلة بالتوابل والزبادي، ومطهوة في مرق غني بالنكهات العطرية"
+          ],
+          "img": "assets/menu/mughlai/Murgh-Tikka-Masala.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Mutton Main Courses",
+      "items": [
+        {
+          "name": "Mutton Rogan Gosht",
+          "name_ar": "لحم الضأن روجان غوشت",
+          "price": [
+            "44"
+          ],
+          "desc": [
+            "Rich Mughlai lamb curry cooked on slow fire",
+            "لحم ضأن موغلاي غني بالكاري مطبوخ على نار بطيئة"
+          ],
+          "img": "assets/menu/mughlai/Mutton-Rogan-Gosht.jpg"
+        },
+        {
+          "name": "Mutton Maharaja",
+          "name_ar": "لحم ضأن مهراجا",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Pieces of mutton cooked with brown gravy",
+            "قطع لحم ضأن مطبوخة مع مرق بني"
+          ],
+          "img": "assets/menu/mughlai/Mutton-Maharaja.jpg"
+        },
+        {
+          "name": "Rajasthani Mutton Handi",
+          "name_ar": "هاندي لحم الضأن على الطريقة الراجاستانية",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Mutton simmered with yogurt, whole garlic cloves, rich ghee, and red chilies.",
+            "لحم ضأن مطهو على نار هادئة مع الزبادي، وفصوص الثوم الكاملة، والسمن الغني، والفلفل الأحمر الحار."
+          ],
+          "img": "assets/menu/mughlai/Rajasthani-Mutton-Handi.jpg"
+        },
+        {
+          "name": "Mutton Kadai",
+          "name_ar": "كاراي لحم الضأن",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Tender mutton, fresh tomatoes, and a rich, freshly toasted blend of whole spices.",
+            "لحم ضأن طري، وطماطم طازجة، ومزيج غني من التوابل الكاملة المحمصة للتو."
+          ],
+          "img": "assets/menu/mughlai/Mutton-Kadai.jpg"
+        },
+        {
+          "name": "Shahi Raan Masala",
+          "name_ar": "ماسالا فخذ الضأن الملكيةا",
+          "price": [
+            "179"
+          ],
+          "desc": [
+            "Whole leg of lamb marinated overnight with our Chef Special ingredients cooked in Clay pot oven and finish in tawa with homemade special shahi gravy",
+            "ساق كاملة من لحم الضأن متبلة طوال الليل مع مكونات الشيف الخاصة المطبوخة في فرن فخاري وتنتهي في تاوا مع مرق الشاهي الخاص محلي الصنع"
+          ],
+          "img": "assets/menu/mughlai/Shahi-Raan-Masala.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Seafood Main Courses",
+      "items": [
+        {
+          "name": "Fish Fry Masala",
+          "name_ar": "سمك مقلي ماسالا",
+          "price": [
+            "51"
+          ],
+          "desc": [
+            "Prepared with different spices",
+            "محضرة ببهارات مختلفة"
+          ],
+          "img": "assets/menu/mughlai/Fish-Fry-Masala.jpg"
+        },
+        {
+          "name": "Jhinga Dum Missa",
+          "name_ar": "روبيان دم ميسا",
+          "price": [
+            "53"
+          ],
+          "desc": [
+            "Prawns made in chef special masala medium spicy cooked in Indian style",
+            "روبيان محضر في ماسالا الشيف الخاصة متوسطة حارة مطبوخة على الطريقة الهندية"
+          ],
+          "img": "assets/menu/mughlai/Jhinga-Dum-Missa.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Rice & Biryani",
+      "items": [
+        {
+          "name": "Steam Rice",
+          "name_ar": "رز بالبخار",
+          "price": [
+            "19"
+          ],
+          "desc": [],
+          "img": "assets/menu/mughlai/Steam-Rice.jpg"
+        },
+        {
+          "name": "Jeera Rice",
+          "name_ar": "رز جيرا",
+          "price": [
+            "22"
+          ],
+          "desc": [
+            "Rice flavored with cumin seeds and coriander",
+            "أرز بنكهة بذور الكمون والكزبرة"
+          ],
+          "img": "assets/menu/mughlai/Jeera-Rice.jpg"
+        },
+        {
+          "name": "Ghee Rice",
+          "name_ar": "رز بالسمن",
+          "price": [
+            "24"
+          ],
+          "desc": [
+            "Rice made with ghee, whole spices, onions and cashews",
+            "أرز مُحضَّر بالسمن، والتوابل الصحيحة، والبصل، والكاجو"
+          ],
+          "img": "assets/menu/mughlai/Ghee-Rice.jpg"
+        },
+        {
+          "name": "Prawns Biryani",
+          "name_ar": "برياني الروبيان",
+          "price": [
+            "54"
+          ],
+          "desc": [
+            "Rice and prawns cooked with herbs and spices",
+            "أرز و روبيان مطبوخ مع الأعشاب و البهارات"
+          ],
+          "img": "assets/menu/mughlai/Jhinga-Biryani.jpg"
+        },
+        {
+          "name": "Fish Tikka Biryani",
+          "name_ar": "برياني سمك تيكا",
+          "price": [
+            "52"
+          ],
+          "desc": [
+            "Tandoori Boneless fish cubes cooked in special Sigdi fish masala",
+            "مكعبات سمك تندوري مسحب مطبوخة في ماسالا سمك سيجدي الخاصة"
+          ],
+          "img": "assets/menu/mughlai/Machli-Tikka-Biryani.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Rotis & Naans",
+      "items": [
+        {
+          "name": "Tandoori Roti / Butter Roti",
+          "name_ar": "تندوري روتي / روتي بالزبدة",
+          "price": [
+            "03 / 3.5"
+          ],
+          "desc": [
+            "Fluffy whole wheat flour Indian bread from clay oven",
+            "خبز هندي من دقيق القمح الكامل الرقيق من فرن الطين"
+          ],
+          "img": "assets/menu/mughlai/Tandoori-Roti.jpg"
+        },
+        {
+          "name": "Naan / Butter Naan",
+          "name_ar": "أنا /زبدة أنا",
+          "price": [
+            "4.50 / 5.00"
+          ],
+          "desc": [
+            "Fluffy Indian bread made from fine wheat flour",
+            "خبز هندي رقيق مصنوع من دقيق القمح الناعم"
+          ],
+          "img": "assets/menu/mughlai/Naan.jpg"
+        },
+        {
+          "name": "Paratha / Butter Paratha",
+          "name_ar": "براتا / براتا بالزبدة",
+          "price": [
+            "4.50 /5.00"
+          ],
+          "desc": [
+            "Aromatic rice delicately flavored with cumin seeds and garnished with coriander",
+            "رأرز عطري بنكهة بذور الكمون ومزين بالكزبرة"
+          ],
+          "img": "assets/menu/mughlai/Paratha.jpg"
+        },
+        {
+          "name": "Garlic Naan",
+          "name_ar": "نان بالثوم",
+          "price": [
+            "06"
+          ],
+          "desc": [
+            "Fluffy Indian bread, made from wheat flour and a hint of garlic",
+            "خبز هندي رقيق، مصنوع من دقيق القمح وقليل من الثوم"
+          ],
+          "img": "assets/menu/mughlai/Garlic-Naan.jpg"
+        },
+        {
+          "name": "Cheese Naan",
+          "name_ar": "نان بالجبن",
+          "price": [
+            "09"
+          ],
+          "desc": [
+            "Prawns made in chef special masala medium spicy cooked in Indian style",
+            "روبيان محضر في ماسالا الشيف الخاصة متوسطة حارة مطبوخة على الطريقة الهندية"
+          ],
+          "img": "assets/menu/mughlai/Cheese-Naan.jpg"
+        },
+        {
+          "name": "Garlic Cheese Naan",
+          "name_ar": "خبز نان بالثوم والجبن",
+          "price": [
+            "10"
+          ],
+          "desc": [
+            "Rice flavored with cumin seeds and coriander",
+            "أرز بنكهة بذور الكمون والكزبرة"
+          ],
+          "img": "assets/menu/mughlai/Garlic-Cheese-Naan.jpg"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "section": "From The Tandoor Chicken Starters",
-   "items": [
+  ],
+  "Chinese-Cuisine.html": [
     {
-     "name": "Murgh Seekh Kebab",
-     "name_ar": "كباب دجاج سيخ",
-     "price": [
-      "39"
-     ],
-     "desc": [
-      "Gently grilled minced Chicken Kebab",
-      "كباب دجاج مفروم مشوي بلطف"
-     ],
-     "img": "assets/menu/mughlai/Murgh-Seekh-Kabab.jpg"
+      "section": "Veg Soup",
+      "items": [
+        {
+          "name": "Manchow Soup",
+          "name_ar": "سحساء المانشو",
+          "price": [
+            "14"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Veg-Manchow-Soup.jpg"
+        },
+        {
+          "name": "Sweet Corn Soup",
+          "name_ar": "شوربة الذرة الحلوة",
+          "price": [
+            "14"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Veg-Sweet-Corn-Soup.jpg"
+        },
+        {
+          "name": "Cream of Tomato",
+          "name_ar": "شوربة الطماطم بالكريمة",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Veg-Cream-of-Tomato.jpg"
+        }
+      ]
     },
     {
-     "name": "Murgh Chakori Kebab",
-     "name_ar": "كباب دجاج تشكوري",
-     "price": [
-      "42"
-     ],
-     "desc": [
-      "Pieces of Tender chicken minced and mild cooked with green mint chutney",
-      "قطع دجاج طرية مفرومة و مطهية بشكل خفيف مع صلصة النعناع الأخضر"
-     ],
-     "img": "assets/menu/mughlai/Murgh-Chakori-Kebab.jpg"
+      "section": "Non Veg Soups",
+      "items": [
+        {
+          "name": "Lemon Coriander Soup",
+          "name_ar": "Chicken / Prawns",
+          "price": [
+            "15 / 22"
+          ],
+          "desc": [
+            "A bright, zesty, and aromatic broth filled with finely chopped vegetables, tender chicken or prawns, and vibrant herbs.",
+            "مرقٌ غني بالنكهات المنعشة والعبق الزكي، يزخر بالخضروات المقطعة بدقة، وقطع الدجاج أو الروبيان الطرية، والأعشاب الطازجة النابضة بالحيوية."
+          ],
+          "img": "assets/menu/chinese/Veg-Lemon-Grass-Soup.jpg"
+        },
+        {
+          "name": "Clear Soup",
+          "name_ar": "Chicken / Prawns",
+          "price": [
+            "15 / 22"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Clear-Soup.jpg"
+        },
+        {
+          "name": "Hot & Sour Soup",
+          "name_ar": "Chicken / Prawns",
+          "price": [
+            "20 / 24"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Prawns-Hot-and-Sour-Soup.jpg"
+        },
+        {
+          "name": "Tom Yam Soup",
+          "name_ar": "Chicken / Prawns",
+          "price": [
+            "20 / 24"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Veg-Tom-Yum-Soup.jpg"
+        },
+        {
+          "name": "Sweet Corn Soup",
+          "name_ar": "Chicken / Prawns",
+          "price": [
+            "20 / 24"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Chicken-Sweet-Corn-Soup.jpg"
+        },
+        {
+          "name": "Manchow Soup",
+          "name_ar": "Chicken / Prawns",
+          "price": [
+            "20 / 24"
+          ],
+          "desc": [
+            "A rich, melt-in-the-mouth North Indian appetizer featuring paneer cubes marinated in a creamy blend of yogurt, cream, cheese, and mild spices",
+            "مقبلات غنية من شمال الهند تذوب في الفم، وتتألف من مكعبات جبن \"البانير\" المتبلة في مزيج كريمي يجمع بين الزبادي والقشدة والجبن والتوابل الخفيفة."
+          ],
+          "img": "assets/menu/chinese/Chicken-Manchow-Soup.jpg"
+        }
+      ]
     },
     {
-     "name": "Murgh Malai Tikka",
-     "name_ar": "تكا دجاج مالاي",
-     "price": [
-      "42"
-     ],
-     "desc": [
-      "Boneless chicken pieces marinated in a rich, creamy, and mild spice blend.",
-      "قطع دجاج مخلية من العظم، متبلة بخليط غني وكريمي ذي توابل معتدلة."
-     ],
-     "img": "assets/menu/mughlai/Murgh-Malai-Tikka.jpg"
+      "section": "Chicken Appetizers",
+      "items": [
+        {
+          "name": "Chicken Chilli Basil",
+          "name_ar": "دجاج بالفلفل الحار والريحان",
+          "price": [
+            "42"
+          ],
+          "desc": [
+            "Flash-fry minced or diced chicken with chopped garlic and Thai chilies, toss in a savory glaze of soy and fish sauce, and fold in fresh basil leaves until perfectly wilted",
+            "شوّح الدجاج المفروم أو المقطّع إلى مكعبات بسرعة مع الثوم المفروم وفلفل التشيلي التايلاندي، ثم قلّبه في مزيج لذيذ من صلصة الصويا وصلصة السمك، وأضف إليه أوراق الريحان الطازجة مع التقليب حتى تذبل تماماً."
+          ],
+          "img": "assets/menu/chinese/Chicken-Chilli-Basil.jpg"
+        },
+        {
+          "name": "Kung Pao Chicken",
+          "name_ar": "دجاج على طريقة شنغهاي",
+          "price": [
+            "42"
+          ],
+          "desc": [
+            "Diced Chicken sauteed in a sweet and spicy red sauce, garnished with cashew nuts and spring onions",
+            "قطع دجاج مُشوّحة في صلصة حمراء حلوة وحارّة، ومُزيّنة بحبات الكاجو والبصل الأخضر."
+          ],
+          "img": "assets/menu/chinese/Kung-Pao-Chicken-starter.jpg"
+        },
+        {
+          "name": "Sizzling Chicken",
+          "name_ar": "دجاج ساخن (على الصاج)",
+          "price": [
+            "44"
+          ],
+          "desc": [
+            "Cooked with bell peppers, cashew nuts and seasoned with soya sauce and served on hot plate",
+            "مطهوة مع الفلفل الحلو والكاجو ومتبلة بصلصة الصويا وتقدم على طبق ساخن"
+          ],
+          "img": "assets/menu/chinese/Sizzling.jpg"
+        },
+        {
+          "name": "Teriyaki Chicken",
+          "name_ar": "دجاج ترياكي",
+          "price": [
+            "39"
+          ],
+          "desc": [
+            "Chicken cubes are infused with tasty teriyaki Asian flavors. Then cook them on wooden skewers on a hot grill.",
+            "تُتبَّل مكعبات الدجاج بنكهات الترياكي الآسيوية اللذيذة، ثم تُطهى في أسياخ خشبية على شواية ساخنة."
+          ],
+          "img": "assets/menu/chinese/Teriyaki-Chicken.jpg"
+        },
+        {
+          "name": "Chicken Black Pepper Dry",
+          "name_ar": "دجاج بالفلفل الأسود (جاف)",
+          "price": [
+            "40"
+          ],
+          "desc": [
+            "Chicken tossed in butter and garlic topped with crushed black pepper.",
+            "دجاج مُقلّب في الزبدة والثوم، ومُغطّى بالفلفل الأسود المجروش."
+          ],
+          "img": "assets/menu/chinese/Black-Pepper-Dry.jpg"
+        },
+        {
+          "name": "Chicken Butter Garlic",
+          "name_ar": "دجاج بالزبدة والثوم",
+          "price": [
+            "44"
+          ],
+          "desc": [
+            "Crispy, bite-sized chicken tossed in a rich, glossy, and savory garlic butter sauce.",
+            "قطع دجاج مقرمشة بحجم اللقمة، مغطاة بصلصة غنية ولامعة ولذيذة من الزبدة والثوم."
+          ],
+          "img": "assets/menu/chinese/Chicken-Butter-Garlic.jpg"
+        },
+        {
+          "name": "Crispy Spinanch Chicken",
+          "name_ar": "دجاج بالسبانخ مقرمش",
+          "price": [
+            "45"
+          ],
+          "desc": [
+            "Crispy chicken tossed in red sweet and spicy sauce garnished with crispy spinach",
+            "دجاج مقرمش متبل بصلصة حمراء حلوة وحارة ومزينة بالسبانخ المقرمشة"
+          ],
+          "img": "assets/menu/chinese/Crispy-Spinanch-Chicken.jpg"
+        },
+        {
+          "name": "Apple Chicken",
+          "name_ar": "دجاج التفاح",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Chicken tossed in red sauce",
+            "دجاج متبل بالصلصة الحمراء"
+          ],
+          "img": "assets/menu/chinese/Apple-Chicken.jpg"
+        },
+        {
+          "name": "Chicken Barbeque",
+          "name_ar": "دجاج باربيكيو",
+          "price": [
+            "45"
+          ],
+          "desc": [
+            "A sweet, savory, and sticky dish featuring flavors like five-spice, soy sauce, and hoisin.",
+            "طبق يجمع بين المذاق الحلو والمالح وقوامٍ لزج، ويتميز بنكهات مثل خلطة التوابل الخمسة، وصلصة الصويا، وصلصة الهويسين."
+          ],
+          "img": "assets/menu/chinese/Chicken-Barbeque.jpg"
+        }
+      ]
     },
     {
-     "name": "Murgh Reshmi Tikka",
-     "name_ar": "تكا دجاج ريشمي",
-     "price": [
-      "42"
-     ],
-     "desc": [
-      "A rich, creamy, and mildly spiced Mughlai appetizer made with tender chunks of boneless chicken",
-      "مقبلات مغولية غنية وكريمية ومتبلة بتوابل خفيفة، تُحضر باستخدام قطع طرية من الدجاج المخلّي من العظم."
-     ],
-     "img": "assets/menu/mughlai/Murgh-Reshmi-Tikka.jpg"
+      "section": "Prawns Appetizers",
+      "items": [
+        {
+          "name": "Thai Basil Prawns",
+          "name_ar": "الروبيان بالريحان التايلاندي",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Prawns stir-fried in a savory sauce with fresh chili, garlic, and peppery Thai basil, it delivers a punchy flavor profile.",
+            "يُقلى الروبيان في صلصة غنية بالنكهات مع الفلفل الحار الطازج والثوم وريحان تايلاندي ذي نكهة لاذعة، ليقدم تجربةً غنيةً بنكهات قوية ومميزة."
+          ],
+          "img": "assets/menu/chinese/Thai-Basil-Prawns.jpg"
+        },
+        {
+          "name": "Teriyaki Prawns",
+          "name_ar": "روبيان بتتبيلة الترياكي",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Combines succulent, quickly seared prawns with a sticky, savory-sweet homemade teriyaki glaze and crunchy vegetables.",
+            "يجمع بين الروبيان الطري والمُشوّح سريعاً، وصلصة \"ترياكي\" منزلية الصنع (ذات قوام كثيف ومذاق يجمع بين الملوحة والحلاوة)، والخضروات المقرمشة."
+          ],
+          "img": "assets/menu/chinese/Teriyaki-Prawns.jpg"
+        },
+        {
+          "name": "Prawns Chilli Basil",
+          "name_ar": "الروبيان بالفلفل الحار والريحان",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Prawns with the vibrant punch of fresh basil, garlic, and hot chilies.",
+            "الروبيان بنكهة قوية ومميزة تجمع بين الريحان الطازج والثوم والفلفل الحار."
+          ],
+          "img": "assets/menu/chinese/Prawns-Chilli-Basil.jpg"
+        },
+        {
+          "name": "Black Pepper Dry",
+          "name_ar": "فلفل أسود مجفف",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Prawns tossed in butter and garlic topped with crushed black pepper",
+            "روبيان مُقلّب في الزبدة والثوم، ومُغطى بالفلفل الأسود المجروش."
+          ],
+          "img": "assets/menu/chinese/Black-Pepper-Dry.jpg"
+        },
+        {
+          "name": "Prawns Butter Garlic",
+          "name_ar": "الروبيان بالزبدة والثوم",
+          "price": [
+            "45"
+          ],
+          "desc": [
+            "Crispy bite-sized Prawns tossed in a rich, glossy, and savory garlic butter sauce.",
+            "قطع روبيان مقرمشة بحجم اللقمة، مغطاة بصلصة غنية ولامعة ولذيذة من الزبدة والثوم."
+          ],
+          "img": "assets/menu/chinese/Prawns-Butter-Garlic.jpg"
+        },
+        {
+          "name": "Prawns Butter Pepper Garlic",
+          "name_ar": "الروبيان بالزبدة والفلفل والثوم",
+          "price": [
+            "48"
+          ],
+          "desc": [
+            "A buttery, aromatic stir-fry cooked in a wok. Toss peeled, deveined prawns in a mix of butter, freshly minced garlic, cracked black pepper",
+            "طبق مقلي غني بالزبدة وذو رائحة عطرية، يُطهى في مقلاة ووك. يُقلب الروبيان المقشر والمنظف في مزيج من الزبدة والثوم المفروم الطازج والفلفل الأسود المطحون."
+          ],
+          "img": "assets/menu/chinese/Prawns-Butter-Pepper-Garlic.jpg"
+        }
+      ]
     },
     {
-     "name": "Tandoori Murgh",
-     "name_ar": "Half / Full Red / Green",
-     "price": [
-      "42 / 62"
-     ],
-     "desc": [
-      "Chicken marinated in yogurt and chatpata spices, grilled over hot charcoal",
-      "دجاج متبل بالزبادي و بهارات التشاتباتا، مشوي على الفحم الساخن"
-     ],
-     "img": "assets/menu/mughlai/Tandoori-Murgh-Full.jpg"
+      "section": "Fish Appetizers",
+      "items": [
+        {
+          "name": "Fish Finger",
+          "name_ar": "أصابع السمك",
+          "price": [
+            "48"
+          ],
+          "desc": [
+            "Crispy, baton-shaped pieces of boneless white fish that are marinated, coated in breadcrumbs or batter, and deep-fried or baked until golden",
+            "قطع من السمك الأبيض الخالي من العظم، ذات شكل طولي (أصابع)، تُتبل وتُغلف بفتات الخبز أو بخليط التغطية (العجينة السائلة)، ثم تُقلى في زيت غزير أو تُخبز حتى تكتسب لوناً ذهبياً."
+          ],
+          "img": "assets/menu/chinese/Fish-Finger.jpg"
+        },
+        {
+          "name": "Golden Fried Fish",
+          "name_ar": "سمك مقلي ذهبي",
+          "price": [
+            "45"
+          ],
+          "desc": [
+            "Bite-sized pieces of tender white fish in a seasoned batter or breadcrumb coating, deep-fried until shatteringly crispy and golden brown.",
+            "قطع صغيرة من السمك الأبيض الطري، مغلفة بخليط متبل أو بفتات الخبز، ومقلية في زيت غزير حتى تصبح ذهبية اللون ومقرمشة للغاية."
+          ],
+          "img": "assets/menu/chinese/Golden-Fried-Fish.jpg"
+        },
+        {
+          "name": "Teriyaki Fish",
+          "name_ar": "سمك بتتبيلة الترياكي",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Combines succulent, quickly seared fish with a sticky, savory-sweet homemade teriyaki glaze and crunchy",
+            "يجمع بين السمك الطري المُحَمَّر سريعاً، وصلصة \"ترياكي\" منزلية الصنع ذات قوام كثيف ومذاق يمزج بين الملوحة والحلاوة، مع إضافة لمسة مقرمشة."
+          ],
+          "img": "assets/menu/chinese/Teriyaki-Fish.jpg"
+        },
+        {
+          "name": "Fish Black Pepper Dry",
+          "name_ar": "سمك بالفلفل الأسود (جاف)",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Fish tossed in butter and garlic topped with crushed black pepper",
+            "سمك مُقلّب في الزبدة والثوم، ومُغطّى بالفلفل الأسود المطحون"
+          ],
+          "img": "assets/menu/chinese/Fish-Black-Pepper-Dry.jpg"
+        },
+        {
+          "name": "Fish Red Chilli Dry",
+          "name_ar": "سمك بالفلفل الأحمر الحار (مجفف)",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Crispy, batter-fried boneless fish cubes tossed in a high-heat wok with garlic, ginger, onions, bell peppers, soy sauce, and spicy red chilli.",
+            "مكعبات سمك مقلية ومقرمشة (مغلفة بخليط العجين)، تُقلّب في مقلاة ساخنة مع الثوم، والزنجبيل، والبصل، والفلفل الملون، وصلصة الصويا، والفلفل الأحمر الحار."
+          ],
+          "img": "assets/menu/chinese/Red-Chilli-Dry-Fish.jpg"
+        },
+        {
+          "name": "Butter Garlic Fish",
+          "name_ar": "سمك بالزبدة والثوم",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Crispy bite-sized Fish tossed in a rich, glossy, and savory garlic butter sauce.",
+            "قطع سمك مقرمشة بحجم اللقمة، مغمّسة في صلصة غنية ولامعة ولذيذة من الزبدة والثوم."
+          ],
+          "img": "assets/menu/chinese/Butter-Garlic-Fish.jpg"
+        }
+      ]
     },
     {
-     "name": "Chicken Platter",
-     "name_ar": "طبق دجاج",
-     "price": [
-      "75"
-     ],
-     "desc": [
-      "Different types of assorted kebabs",
-      "أنواع مختلفة من الكباب المتنوع"
-     ],
-     "img": "assets/menu/mughlai/Chicken-Platter.jpg"
+      "section": "Vegetable Main Courses",
+      "items": [
+        {
+          "name": "Veg Manchurian Gravy",
+          "name_ar": "صلصة منشوريا النباتية",
+          "price": [
+            "29"
+          ],
+          "desc": [
+            "Semi gravy dish made with deep fried veg balls tossed in a soya sauce based thick manchurian gravy.",
+            "طبق يتميز بصلصة كثيفة (شبه سائلة)، يتكون من كرات الخضار المقلية بعمق والممزوجة بصلصة \"المانشوريان\" السميكة المعتمدة على صلصة الصويا."
+          ],
+          "img": "assets/menu/chinese/Veg-Manchurian-Sauce.jpg"
+        },
+        {
+          "name": "Stir Fried Exotic Veggies",
+          "name_ar": "خضروات متنوعة ومميزة مقلية",
+          "price": [
+            "36"
+          ],
+          "desc": [
+            "Tossing exotic veggies like bok choy, snow peas, mushrooms, and baby corn in a rich sauce.",
+            "تقليب خضروات متنوعة وغير تقليدية - مثل البوك تشوي، والبازلاء السكرية، والفطر، والذرة الصغيرة - في صلصة غنية."
+          ],
+          "img": "assets/menu/chinese/Exotic-Veggies-with-Choice-of-Sauce.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Non-Veg Main Courses",
+      "items": [
+        {
+          "name": "Manchurian Gravy - Chicken / Fish / Prawns",
+          "name_ar": "كونغ باو جاف - دجاج / سمك / روبيان",
+          "price": [
+            "Chicken - 37 / Fish - 39 / Prawns - 41"
+          ],
+          "desc": [
+            "Fired Chicken / Fish / Prawns pieces in a ginger, garlic and Chinese sauce based thick gravy",
+            "يقطع دجاج / سمك / روبيان مشوية في مرق سميك بالزنجبيل والثوم والصلصة الصينية"
+          ],
+          "img": "assets/menu/chinese/Chicken-Manchurian-Gravy.jpg"
+        },
+        {
+          "name": "Schezwan Sauce - Chicken / Fish / Prawns",
+          "name_ar": "صلصة شيزوان - دجاج / سمك / روبيان",
+          "price": [
+            "Chicken - 35 / Fish - 39 / Prawns - 41"
+          ],
+          "desc": [
+            "Chicken / Fish / Prawns cooked in spicy red sauce",
+            "دجاج / سمك / روبيان مطبوخ في صلصة حمراء حارة"
+          ],
+          "img": "assets/menu/chinese/Veg-Manchurian-Schezwan-Gravy.jpg"
+        },
+        {
+          "name": "Kung Pao Gravy - Chicken / Fish / Prawns",
+          "name_ar": "مرق كونغ باو - دجاج / سمك / روبيان",
+          "price": [
+            "Chicken - 37 / Fish - 39 Prawns - 41"
+          ],
+          "desc": [
+            "Chicken / Fish / Prawns cooked in sweet & spicy sauce",
+            "دجاج / سمك / روبيان مطبوخ في صلصة حلوة وحارة"
+          ],
+          "img": "assets/menu/chinese/Kung-Pao-Chicken.jpg"
+        },
+        {
+          "name": "Soya Chilli Garlic Sauce - Chicken / Fish / Prawns",
+          "name_ar": "صلصة الصويا والثوم والفلفل الحار - دجاج / سمك / روبيان",
+          "price": [
+            "Chicken - 36 / Fish - 41 / Prawns - 45"
+          ],
+          "desc": [
+            "Chicken / Fish / Prawns Toss crispy, batter-fried Chicken / Fish / Prawns in a bold, savory sauce made from dark soy sauce, minced ginger, heavy garlic, red chili flakes, and vinegar",
+            "دجاج / سمك / روبيان: تُقلّب قطع الدجاج أو السمك أو الروبيان المقرمشة (والمغطاة بطبقة مقلية من العجين) في صلصة غنية وقوية النكهة، مُعدّة من صلصة الصويا الداكنة، والزنجبيل المفروم، وكمية وفيرة من الثوم، ورقائق الفلفل الأحمر الحار، والخل."
+          ],
+          "img": "assets/menu/chinese/Soya-Chilli-Garlic-Sauce.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Rice",
+      "items": [
+        {
+          "name": "Fried Rice - Chicken / Prawns / Mix",
+          "name_ar": "أرز مقلي - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 38 / Prawns - 44 / Mix - 45"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Chicken-Fried-Rice.jpg"
+        },
+        {
+          "name": "Schezwan Rice - Chicken / Prawns / Mix",
+          "name_ar": "أرز سيتشوان - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 39 / Prawns - 44 / Mix - 45"
+          ],
+          "desc": [],
+          "img": "assets/menu/chinese/Chicken-Schezhwan-Rice.jpg"
+        },
+        {
+          "name": "Mongolian Pot Rice - Chicken / Prawns / Mix",
+          "name_ar": "أرز القدر المنغولي - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 45 / Prawns - 48 / Mix - 49"
+          ],
+          "desc": [
+            "Baby corn, american corn, broccoli and black shitake mushroom sauteed in soya sauce cooked in clay pot",
+            "ذرة صغيرة، ذرة أمريكية، بروكلي وفطر شيتاكي أسود مقلي في صلصة الصويا مطبوخ في وعاء فخار"
+          ],
+          "img": "assets/menu/chinese/Mongolian-Pot-Rice.jpg"
+        },
+        {
+          "name": "Pot Rice Non Spicy - Chicken / Prawns / Mix",
+          "name_ar": "أرز في وعاء فخاري (غير حار) - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 43 / Prawns - 45 / Mix - 49"
+          ],
+          "desc": [
+            "Steamed rice flavored with aromatic red curry cooked in clay pot",
+            "أرز مطهو على البخار بنكهة الكاري الأحمر العطري المطبوخ في وعاء فخار"
+          ],
+          "img": "assets/menu/chinese/Thai-Pot-Rice-Chicken.jpg"
+        },
+        {
+          "name": "Wong Rice - Chicken / Prawns / Mix",
+          "name_ar": "أرز وونغ - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 43 / Prawns - 45 / Mix - 49"
+          ],
+          "desc": [
+            "Fried rice topped with chicken / prawns sauteed in schezwan sauce",
+            "أرز مقلي يعلوه دجاج أو روبيان مُشوّح في صلصة سيتشوان."
+          ],
+          "img": "assets/menu/chinese/Wong-Rice-Chicken.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Noodles",
+      "items": [
+        {
+          "name": "Hakka Noodles - Chicken / Prawns / Mix",
+          "name_ar": "نودلز هاكا - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 41 / Prawns - 44 / Mix - 45"
+          ],
+          "desc": [
+            "Noodles tossed on high heat in a wok with crunchy vegetables, soy sauce, garlic, and spices.",
+            "نودلز تُقلّب على نار عالية في مقلاة \"الوك\" مع خضروات مقرمشة، وصلصة الصويا، والثوم، والتوابل."
+          ],
+          "img": "assets/menu/chinese/Hakka-Noodles.jpg"
+        },
+        {
+          "name": "Schezwan Noodles - Chicken / Prawns / Mix",
+          "name_ar": "نودلز على طريقة \"سيتشوان\" - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 42 / Prawns - 45 / Mix - 46"
+          ],
+          "desc": [
+            "Noodles are a fiery, tangy Indo-Chinese dish made by stir-frying boiled noodles, crisp vegetables, and your choice of protein with a bold, garlicky Schezwan sauce.",
+            "تُعد النودلز طبقاً هندو-صينياً يتميز بمذاق حار ولاذع، ويُحضر عن طريق تقليب النودلز المسلوقة والخضروات المقرمشة ونوع البروتين المفضل لديك مع صلصة \"سيتشوان\" (Schezwan) الغنية بنكهة الثوم القوية."
+          ],
+          "img": "assets/menu/chinese/Schezwan-Noodles.jpg"
+        },
+        {
+          "name": "Chopsuey - Chicken / Prawns / Mix",
+          "name_ar": "تشوب سوي - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 43 / Prawns - 47 / Mix - 49"
+          ],
+          "desc": [
+            "A popular Indo-Chinese fusion dish that features a bed of crispy, golden-fried noodles topped with a savory, sweet, and tangy gravy. It is loaded with stir-fried chicken or prawns, colorful crunchy vegetables, and coated in a glossy tomato and soy-based sauce.",
+            "طبق شهير يجمع بين المطبخين الهندي والصيني، يتكون من قاعدة من المعكرونة المقلية المقرمشة والذهبية اللون، تعلوها صلصة غنية تجمع بين المذاق المالح والحلو والحامض. يزخر الطبق بقطع الدجاج أو الروبيان المقلي مع الخضروات الملونة والمقرمشة، وتغلفه جميعاً صلصة لامعة تعتمد في تحضيرها على الطماطم وصلصة الصويا."
+          ],
+          "img": "assets/menu/chinese/Chicken-American-Choysuey.jpg"
+        },
+        {
+          "name": "Mandarin Noodles - Chicken / Prawns / Mix",
+          "name_ar": "نودلز الماندرين - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 41 / Prawns - 45 / Mix - 49"
+          ],
+          "desc": [
+            "Pan Fried Crispy Noodles topped with shredded Veggies Green Chilly sauteed in ginger soya sauce",
+            "نودلز مقلية مقرمشة مغطاة بالخضار المبشورة والفلفل الأخضر المقلي في صلصة الصويا بالزنجبيل"
+          ],
+          "img": "assets/menu/chinese/Mandarin-Chicken-Noodles.jpg"
+        },
+        {
+          "name": "Thai Pot Noodles - Chicken / Prawns / Mix",
+          "name_ar": "نودلز تايلاندية في كوب - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 41 / Prawns - 45 / Mix - 49"
+          ],
+          "desc": [
+            "Noodles tossed on high heat in a wok with crunchy vegetables, soy sauce, garlic, and spices.",
+            "نودلز تُقلّب على نار عالية في مقلاة \"الوك\" مع خضروات مقرمشة، وصلصة الصويا، والثوم، والتوابل."
+          ],
+          "img": "assets/menu/chinese/Thai-Pot-Noodles.jpg"
+        },
+        {
+          "name": "Pan Fried Noodles - Chicken / Prawns / Mix",
+          "name_ar": "نودلز مقلية - دجاج / روبيان / مشكل",
+          "price": [
+            "Chicken - 41 / Prawns - 46 / Mix - 50"
+          ],
+          "desc": [
+            "Crispy on the outside, tender on the inside egg noodles topped with a savory stir-fry of marinated chicken or prawns and crisp vegetables.",
+            "نودلز البيض المقرمشة من الخارج والطريّة من الداخل، تعلوها تشكيلة لذيذة ومقلية من الدجاج أو الروبيان المتبّل والخضروات الطازجة المقرمشة."
+          ],
+          "img": "assets/menu/chinese/Pan-Fried-Noodles.jpg"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "section": "From The Tandoor Mutton Starters",
-   "items": [
+  ],
+  "Tawa-Dishes.html": [
     {
-     "name": "Mutton Seekh Kebab",
-     "name_ar": "لحم ضأن سيخ كباب",
-     "price": [
-      "43"
-     ],
-     "desc": [
-      "Lucknow Gently grilled mutton mince kebab",
-      "كباب لحم الضأن المفروم المشوي برفق على الطريقة اللكنووية"
-     ],
-     "img": "assets/menu/mughlai/Mutton-Seekh-Kabab.jpg"
+      "section": "Starters",
+      "items": [
+        {
+          "name": "Chicken Bhuna Tawa Roll",
+          "name_ar": "رول دجاج مقلي",
+          "price": [
+            "24"
+          ],
+          "desc": [
+            "Soft flatbread filled with chicken tossed in a flavorful bhuna masala",
+            "خبز مسطح طري محشو بقطع الدجاج الممزوجة بتتبيلة \"بهونا ماسالا\" الغنية بالنكهات"
+          ],
+          "img": "assets/menu/tawa/Chicken-Tawa-Bhuna-Masala.jpg"
+        },
+        {
+          "name": "Chicken Tawa Baida Roti",
+          "name_ar": "خبز زبدة بالدجاج مقلي",
+          "price": [
+            "26"
+          ],
+          "desc": [
+            "Crispy egg-layered roti stuffed with seasoned chicken and aromatic spices.",
+            "خبز \"الروتي\" المقرمش المضاف إليه طبقة من البيض، والمحشو بالدجاج المتبل والتوابل العطرية."
+          ],
+          "img": "assets/menu/tawa/Chicken-Tawa-Baida-Roti.jpg"
+        },
+        {
+          "name": "Mutton Bhuna Tawa Roll",
+          "name_ar": "رول لحم ضأن مقلي",
+          "price": [
+            "27"
+          ],
+          "desc": [
+            "Soft flatbread filled with succulent mutton and rich bhuna masala.",
+            "خبز مسطح طري محشو بلحم الضأن الشهي وتتبيلة \"بهونا\" الغنية."
+          ],
+          "img": "assets/menu/tawa/Mutton-Bhuna-Tawa-Roll.jpg"
+        },
+        {
+          "name": "Chicken Naan Sandwich",
+          "name_ar": "شطيرة نان بالدجاج",
+          "price": [
+            "22"
+          ],
+          "desc": [
+            "Soft naan filled with tender chicken and flavorful seasonings.",
+            "خبز النان الطري المحشو بالدجاج الطري والتوابل الغنية بالنكهة."
+          ],
+          "img": "assets/menu/tawa/Chicken-Naan-Sandwich.jpg"
+        },
+        {
+          "name": "Chicken Pappe Sandwich",
+          "name_ar": "شطيرة دجاج \"بابي”",
+          "price": [
+            "24"
+          ],
+          "desc": [
+            "A savory sandwich filled with seasoned chicken.",
+            "شطيرة شهية محشوة بالدجاج المتبل."
+          ],
+          "img": "assets/menu/tawa/Chicken-Pappe-Sandwich.jpg"
+        },
+        {
+          "name": "Chicken Cheese Baida Roti",
+          "name_ar": "خبز بالبيض والدجاج والجبن",
+          "price": [
+            "27"
+          ],
+          "desc": [
+            "Crispy egg-layered roti stuffed with chicken and melted cheese.",
+            "مزيج فاكهي يجمع بين التوت الأسود والليمونخبز الروتي المقرمش المضاف إليه طبقات من البيض، والمحشو بالدجاج والجبن المذاب."
+          ],
+          "img": "assets/menu/tawa/Chicken-Tawa-Cheese-Baida-Roti.jpg"
+        },
+        {
+          "name": "Mutton Kheema Baida Roti",
+          "name_ar": "لحم ضأن كيما بيدا خبز",
+          "price": [
+            "28"
+          ],
+          "desc": [
+            "Crispy egg-layered roti stuffed with aromatic minced mutton.",
+            "خبز روتي مقرمش متعدد الطبقات محشو بلحم ضأن مفروم عطري."
+          ],
+          "img": "assets/menu/tawa/Mutton-Kheema-Baida-Roti.jpg"
+        },
+        {
+          "name": "Mutton Cheese Roll",
+          "name_ar": "رول لحم ضأن بالجبنة",
+          "price": [
+            "27"
+          ],
+          "desc": [
+            "Soft flatbread filled with succulent mutton and melted cheese.",
+            "خبز مسطح طري محشو بلحم الضأن الشهي والجبن المذاب."
+          ],
+          "img": "assets/menu/tawa/Mutton-Cheese-Roll.jpg"
+        }
+      ]
     },
     {
-     "name": "Turki Boti Kebab",
-     "name_ar": "الكباب التركي",
-     "price": [
-      "44"
-     ],
-     "desc": [
-      "Mutton marinated in freshly grounded spices, topped with cashew nut cream sauce",
-      "لحم ضأن متبل بتوابل مطحونة طازجة، ومغطى بصلصة كريمة الكاجو"
-     ],
-     "img": "assets/menu/mughlai/Turki-Boti-Kebab.jpg"
-    },
-    {
-     "name": "Mutton Chops",
-     "name_ar": "شرائح لحم الضأن",
-     "price": [
-      "45"
-     ],
-     "desc": [
-      "Meat ribs simply steam, marinate, and roast these masala lamb chops to serve as a side",
-      "اطهوا قطع لحم الضأن المتبلة بخلطة \"المسالا\" عن طريق تبخيرها أولاً ثم تتبيلها وشويها، لتقديمها كطبق جانبي."
-     ],
-     "img": "assets/menu/mughlai/Mutton-Chops.jpg"
+      "section": "Tawa Maincourse",
+      "items": [
+        {
+          "name": "Bheja Tawa Masala",
+          "name_ar": "مخ ضأن علي الصاجا",
+          "price": [
+            "45"
+          ],
+          "desc": [
+            "Brain cooked with onions, tomatoes and traditional Indian spices.",
+            "مخ مطهو مع البصل والطماطم والتوابل الهندية التقليدية."
+          ],
+          "img": "assets/menu/tawa/Bheja-Masala.jpg"
+        },
+        {
+          "name": "Bheja Tawa Kalimiri",
+          "name_ar": "مخ ضأن كالي ميري",
+          "price": [
+            "45"
+          ],
+          "desc": [
+            "Brain cooked with freshly crushed black pepper and aromatic spices.",
+            "مزيج فاكهي يجمع بين التوت الأسود والليمونمخٌّ مطهوٌّ مع فلفل أسود مطحونٍ طازجاً وتوابل عطرية."
+          ],
+          "img": "assets/menu/tawa/Bheja-Kalimiri.jpg"
+        },
+        {
+          "name": "Gurda Masala",
+          "name_ar": "كلاوي ماسالا",
+          "price": [
+            "47"
+          ],
+          "desc": [
+            "Kidney cooked in a rich, flavorful masala.",
+            "كلى مطبوخة في صلصة \"ماسالا\" غنية وذات نكهة قوية."
+          ],
+          "img": "assets/menu/tawa/Gurda-Masala.jpg"
+        },
+        {
+          "name": "Katakat",
+          "name_ar": "كاتاكات",
+          "price": [
+            "48"
+          ],
+          "desc": [
+            "A traditional specialty of finely chopped meat, tossed with onions, tomatoes and aromatic spices.",
+            "طبق تقليدي متميز يتكون من لحم مفروم ناعماً، مضافاً إليه البصل والطماطم وتوابل عطرية."
+          ],
+          "img": "assets/menu/tawa/Katakat.jpg"
+        },
+        {
+          "name": "Fish Tawa Masala",
+          "name_ar": "سمك مقلي ماسالا",
+          "price": [
+            "44"
+          ],
+          "desc": [
+            "Fish coated in a flavorful blend of traditional Indian spices.",
+            "مزيج فاكهي يجمع بين التوت الأسود والليمون الطازجسمك مغطى بمزيج غني بالنكهات من التوابل الهندية التقليدية."
+          ],
+          "img": "assets/menu/tawa/Fish-Tawa-Masala.jpg"
+        },
+        {
+          "name": "Jhinga Tawase",
+          "name_ar": "روبيان على الصاج",
+          "price": [
+            "46"
+          ],
+          "desc": [
+            "Juicy prawns tossed with onions, tomatoes and aromatic spices.",
+            "روبيان غني بالعصارة، ممزوج مع البصل والطماطم والتوابل العطرية."
+          ],
+          "img": "assets/menu/tawa/Jhinga-Tawase.jpg"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "section": "From The Tandoor Seafood Starters",
-   "items": [
+  ],
+  "kids-menu.html": [
     {
-     "name": "Machhi Lasooni Tikka",
-     "name_ar": "سمك لاسوني تيكا",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Fish cubes marinated with garlic & barbecued in the traditional tandoori clay oven",
-      "مكعبات سمك متبلة بالثوم ومشوية في فرن \"التندور\" الطيني التقليدي"
-     ],
-     "img": "assets/menu/mughlai/Macchi-Lasooni.jpg"
-    },
-    {
-     "name": "Machhi Hariyali Tikka",
-     "name_ar": "سمك هاريالي تيكا",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Fish smeared with green masala and barbecued cooked in tandoor",
-      "سمك مدهون بالماسالا الخضراء ومشوي في التندور"
-     ],
-     "img": "assets/menu/mughlai/Machli-Hariyali-Tikka.jpg"
-    },
-    {
-     "name": "Jhinga Lasooni",
-     "name_ar": "روبيان لاسوني",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Prawns marinated in garlic & spiced with Indian herbs",
-      "روبيان متبل بالثوم ومتبل بالأعشاب الهندية"
-     ],
-     "img": "assets/menu/mughlai/Jhinga-Lassoni.jpg"
-    },
-    {
-     "name": "Jhinga Achari",
-     "name_ar": "روبيان أتشاري",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Prawns marinated in a tongue tickling Pickle masala",
-      "روبيان متبل في لسان دغدغة مخلل ماسالا"
-     ],
-     "img": "assets/menu/mughlai/Jhinga-Achari.jpg"
-    },
-    {
-     "name": "Machhi Ajwain Tikka",
-     "name_ar": "سمك أجوان تيكا",
-     "price": [
-      "48"
-     ],
-     "desc": [
-      "Chunks of boneless fish marinated with fresh spices and char grilled in the tandoor oven",
-      "قطع من السمك المسحب متبلة بالبهارات الطازجة و مشوية على الفحم في فرن التندور"
-     ],
-     "img": "assets/menu/mughlai/Macchi-Ajwain-Tikka.jpg"
-    },
-    {
-     "name": "Zaitooni Jhinga",
-     "name_ar": "زيتوني روبيان",
-     "price": [
-      "49"
-     ],
-     "desc": [
-      "Prawns dipped in a unusual mustard and olive oil marinated carefully grilled over charcoal",
-      "روبيان مغمس في خردل غير عادي وزيت زيتون متبل ومشوي بعناية على الفحم"
-     ],
-     "img": "assets/menu/mughlai/Zaitooni-Jhinga.jpg"
+      "section": "Kids Special",
+      "items": [
+        {
+          "name": "Junior’s Sandwich",
+          "name_ar": "شطيرة جونيور",
+          "price": [
+            "19"
+          ],
+          "desc": [
+            "Soft bread filled with tender shredded chicken and creamy mayonnaise, served with potato crisps."
+          ],
+          "img": null
+        },
+        {
+          "name": "Junior’s Hakka Noodles (Chicken or Veg)",
+          "name_ar": "نودلز هاكا جونيور - دجاج أو خضار (دجاج أو خضار)",
+          "price": [
+            "20"
+          ],
+          "desc": [
+            "Soft noodles tossed with mild seasoning, available with your choice of tender chicken or fresh vegetables."
+          ],
+          "img": null
+        },
+        {
+          "name": "Little Rice Bowl",
+          "name_ar": "صحن رز الصغير",
+          "price": [
+            "22"
+          ],
+          "desc": [
+            "Fluffy rice topped with golden crispy chicken bites."
+          ],
+          "img": null
+        },
+        {
+          "name": "Mini Kebabs",
+          "name_ar": "كباب صغير",
+          "price": [
+            "25"
+          ],
+          "desc": [
+            "Tender chicken kebabs served with yogurt dip and Rice or Naan"
+          ],
+          "img": null
+        },
+        {
+          "name": "French Fries",
+          "name_ar": "بطاطس مقلية",
+          "price": [
+            "10"
+          ],
+          "desc": [
+            "Deep fried potato strips golden, crisp exterior crust, warm and fluffy interior."
+          ],
+          "img": null
+        },
+        {
+          "name": "Chocolate Cookie",
+          "name_ar": "كوكي شوكولاتة",
+          "price": [
+            "06"
+          ],
+          "desc": [
+            "A soft, chocolatey cookie filled with delicious chocolate chips."
+          ],
+          "img": null
+        },
+        {
+          "name": "Apple Juice",
+          "name_ar": "عصير تفاح",
+          "price": [
+            "03"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Orange Juice",
+          "name_ar": "عصير برتقال",
+          "price": [
+            "03"
+          ],
+          "desc": [],
+          "img": null
+        }
+      ]
     }
-   ]
-  },
-  {
-   "section": "Vegetable Main Courses",
-   "items": [
+  ],
+  "Desserts-Juices-Beverages.html": [
     {
-     "name": "Dal Fry",
-     "name_ar": "عدس مقلي",
-     "price": [
-      "21"
-     ],
-     "desc": [
-      "Creamy, rich and smooth is the perfect accompaniment for rice or rotis",
-      "كريمي وغني وسلس هو المرافقة المثالية للأرز أو الروتي"
-     ],
-     "img": "assets/menu/mughlai/Dal-Fry.jpg"
+      "section": "Desserts",
+      "items": [
+        {
+          "name": "Firni",
+          "name_ar": "فيرني",
+          "price": [
+            "10"
+          ],
+          "desc": [],
+          "img": "assets/menu/desserts/firni.jpg"
+        },
+        {
+          "name": "Gajar Halwa",
+          "name_ar": "حلوه بالجزر",
+          "price": [
+            "14"
+          ],
+          "desc": [],
+          "img": "assets/menu/desserts/Gajar-halwa.jpg"
+        },
+        {
+          "name": "Gulab Jamun",
+          "name_ar": "كرات الحليب بالقطر",
+          "price": [
+            "10"
+          ],
+          "desc": [],
+          "img": "assets/menu/desserts/Gulab-Jamun.jpg"
+        }
+      ]
     },
     {
-     "name": "Dal Tadka",
-     "name_ar": "عدس مخصوص",
-     "price": [
-      "23"
-     ],
-     "desc": [
-      "Yellow lentils, tempered with cumin seeds, garlic, onion tomato and red chilies",
-      "عدس أصفر مُطعَّم ببذور الكمون والثوم والبصل والطماطم والفلفل الأحمر الحار"
-     ],
-     "img": "assets/menu/mughlai/Dal-Tadka.jpg"
+      "section": "Fresh Juices & Lassi",
+      "items": [
+        {
+          "name": "Watermelon",
+          "name_ar": "بطيخ",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Mango",
+          "name_ar": "مانجو",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Pineapple",
+          "name_ar": "أناناس",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Sweet Lassi",
+          "name_ar": "لاسي حلو",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Salted Lassi",
+          "name_ar": "لاسي مملح",
+          "price": [
+            "14"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Mango Lassi",
+          "name_ar": "مانجو لاسي",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Rose Lassi",
+          "name_ar": "لاسي بالورد",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        }
+      ]
     },
     {
-     "name": "Sabzi Diwani Handi",
-     "name_ar": "خضار ديواني هندي",
-     "price": [
-      "34"
-     ],
-     "desc": [
-      "Assorted vegetables with onion base",
-      "خضروات متنوعة مع قاعدة البصل"
-     ],
-     "img": "assets/menu/mughlai/Subzi-Diwani-Handi.jpg"
+      "section": "Mocktail & Milkshakes",
+      "items": [
+        {
+          "name": "Lemon Soda",
+          "name_ar": "صودا الليمون",
+          "price": [
+            "15"
+          ],
+          "desc": [
+            "A refreshing blend of lemon and soda, perfectly balanced with a touch of sweetness and salt.",
+            "مزيج منعش من الليمون والصودا، متوازن تماماً مع لمسة من الحلاوة والملوحة."
+          ],
+          "img": null
+        },
+        {
+          "name": "Lemon Mojito",
+          "name_ar": "موهيتو الليمون",
+          "price": [
+            "15"
+          ],
+          "desc": [
+            "A refreshing mix of fresh lemon and mint, served chilled over ice.",
+            "مزيج منعش من الليمون الطازج والنعناع، ​​يُقدَّم بارداً مع الثلج."
+          ],
+          "img": null
+        },
+        {
+          "name": "Blackberry Mojito",
+          "name_ar": "موهيتو التوت الأسود",
+          "price": [
+            "15"
+          ],
+          "desc": [
+            "A fruity blend of blackberry, fresh lemon, and mint, with a touch of sweetness.",
+            "مزيج فاكهي يجمع بين التوت الأسود والليمون الطازج والنعناع، ​​مع لمسة من الحلاوة."
+          ],
+          "img": null
+        },
+        {
+          "name": "Blue Lagoon Mojito",
+          "name_ar": "موهيتو البحيرة الزرقاء",
+          "price": [
+            "15"
+          ],
+          "desc": [
+            "A refreshing blend of zesty lemon, cool mint, and sweet citrus flavors, served over ice.",
+            "مزيج منعش يجمع بين نكهة الليمون الحيوية، والنعناع البارد، والحمضيات الحلوة، يُقدَّم مع الثلج."
+          ],
+          "img": null
+        },
+        {
+          "name": "Chocolate Milkshake",
+          "name_ar": "ميلك شيك الشوكولاتة",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Vanilla Milkshake",
+          "name_ar": "ميلك شيك الفانيليا",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Strawberry Milkshake",
+          "name_ar": "ميلك شيك الفراولة",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        }
+      ]
+    },
+    {
+      "section": "Hot Beverage & Cold Beverage",
+      "items": [
+        {
+          "name": "Black Tea",
+          "name_ar": "شاي أسود",
+          "price": [
+            "03"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Green Tea",
+          "name_ar": "الشاي الأخضر",
+          "price": [
+            "03"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Kadak Chai",
+          "name_ar": "شاي كرك",
+          "price": [
+            "05"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Black Coffee",
+          "name_ar": "قهوة سوداء",
+          "price": [
+            "05"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Espresso",
+          "name_ar": "إسبريسو",
+          "price": [
+            "12"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Caffè Latte",
+          "name_ar": "كافيه لاتيه",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Cappuccino",
+          "name_ar": "كابتشينو",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Cold Coffee",
+          "name_ar": "قهوة باردة",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        },
+        {
+          "name": "Iced Tea",
+          "name_ar": "شاي مثلج",
+          "price": [
+            "15"
+          ],
+          "desc": [],
+          "img": null
+        }
+      ]
+    },
+    {
+      "section": "Water & Soft Drink",
+      "items": [
+        {
+          "name": "Mineral Water - Small / Large",
+          "name_ar": "مياه معدنية - مياه كبيرة /مياه صغيرة",
+          "price": [
+            "03 / 04"
+          ],
+          "desc": [],
+          "img": "assets/menu/desserts/Mineral-Water.jpg"
+        },
+        {
+          "name": "Aerated Drink",
+          "name_ar": "مشروب غازي",
+          "price": [
+            "05"
+          ],
+          "desc": [
+            "Pepsi, Pepsi Lite, 7up, Mirinda"
+          ],
+          "img": "assets/menu/desserts/Aerated-Drinks.jpg"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "section": "Chicken Main Courses",
-   "items": [
-    {
-     "name": "Chicken Kadai",
-     "name_ar": "دجاج مقلي",
-     "price": [
-      "42"
-     ],
-     "desc": [
-      "Chicken simmered in a rich, tangy tomato-onion gravy loaded with fresh ground spices",
-      "دجاج مطهو على نار هادئة في مرق غني بنكهة الطماطم والبصل، ومُعزز بمزيج من التوابل الطازجة المطحونة."
-     ],
-     "img": "assets/menu/mughlai/Chicken-Kadai.jpg"
-    },
-    {
-     "name": "Murgh Zaika",
-     "name_ar": "دجاج زايكا",
-     "price": [
-      "43"
-     ],
-     "desc": [
-      "Boneless chicken cooked in Onion & tomato base, thick gravy",
-      "دجاج مسحب مطبوخ في قاعدة البصل والطماطم والمرق السميك"
-     ],
-     "img": "assets/menu/mughlai/Murgh-Zaika.jpg"
-    },
-    {
-     "name": "Murgh Lahori",
-     "name_ar": "دجاج لاهوري",
-     "price": [
-      "41"
-     ],
-     "desc": [
-      "Boneless chicken cooked in special lahori gravy",
-      "دجاج مسحب مطبوخ في مرق لاهوري خاص"
-     ],
-     "img": "assets/menu/mughlai/Murgh-Lahori.jpg"
-    },
-    {
-     "name": "Murgh Makhanwala",
-     "name_ar": "دجاج بالزبدة",
-     "price": [
-      "44"
-     ],
-     "desc": [
-      "Chicken cooked in a mild creamy tomato based sauce topped with butter",
-      "دجاج مطهو في صلصة طماطم كريمية خفيفة، ومُغطى بالزبدة"
-     ],
-     "img": "assets/menu/mughlai/Murgh-Makhanwala.jpg"
-    },
-    {
-     "name": "Murgh Tikka Masala",
-     "name_ar": "دجاج تكا ماسالاا",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Chunks of chicken marinated in spices and yogurt, cooked in aromatic gravy",
-      "قطع من الدجاج متبلة بالتوابل والزبادي، ومطهوة في مرق غني بالنكهات العطرية"
-     ],
-     "img": "assets/menu/mughlai/Murgh-Tikka-Masala.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Mutton Main Courses",
-   "items": [
-    {
-     "name": "Mutton Rogan Gosht",
-     "name_ar": "لحم الضأن روجان غوشت",
-     "price": [
-      "44"
-     ],
-     "desc": [
-      "Rich Mughlai lamb curry cooked on slow fire",
-      "لحم ضأن موغلاي غني بالكاري مطبوخ على نار بطيئة"
-     ],
-     "img": "assets/menu/mughlai/Mutton-Rogan-Gosht.jpg"
-    },
-    {
-     "name": "Mutton Maharaja",
-     "name_ar": "لحم ضأن مهراجا",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Pieces of mutton cooked with brown gravy",
-      "قطع لحم ضأن مطبوخة مع مرق بني"
-     ],
-     "img": "assets/menu/mughlai/Mutton-Maharaja.jpg"
-    },
-    {
-     "name": "Rajasthani Mutton Handi",
-     "name_ar": "هاندي لحم الضأن على الطريقة الراجاستانية",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Mutton simmered with yogurt, whole garlic cloves, rich ghee, and red chilies.",
-      "لحم ضأن مطهو على نار هادئة مع الزبادي، وفصوص الثوم الكاملة، والسمن الغني، والفلفل الأحمر الحار."
-     ],
-     "img": "assets/menu/mughlai/Rajasthani-Mutton-Handi.jpg"
-    },
-    {
-     "name": "Mutton Kadai",
-     "name_ar": "كاراي لحم الضأن",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Tender mutton, fresh tomatoes, and a rich, freshly toasted blend of whole spices.",
-      "لحم ضأن طري، وطماطم طازجة، ومزيج غني من التوابل الكاملة المحمصة للتو."
-     ],
-     "img": "assets/menu/mughlai/Mutton-Kadai.jpg"
-    },
-    {
-     "name": "Shahi Raan Masala",
-     "name_ar": "ماسالا فخذ الضأن الملكيةا",
-     "price": [
-      "179"
-     ],
-     "desc": [
-      "Whole leg of lamb marinated overnight with our Chef Special ingredients cooked in Clay pot oven and finish in tawa with homemade special shahi gravy",
-      "ساق كاملة من لحم الضأن متبلة طوال الليل مع مكونات الشيف الخاصة المطبوخة في فرن فخاري وتنتهي في تاوا مع مرق الشاهي الخاص محلي الصنع"
-     ],
-     "img": "assets/menu/mughlai/Shahi-Raan-Masala.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Seafood Main Courses",
-   "items": [
-    {
-     "name": "Fish Fry Masala",
-     "name_ar": "سمك مقلي ماسالا",
-     "price": [
-      "51"
-     ],
-     "desc": [
-      "Prepared with different spices",
-      "محضرة ببهارات مختلفة"
-     ],
-     "img": "assets/menu/mughlai/Fish-Fry-Masala.jpg"
-    },
-    {
-     "name": "Jhinga Dum Missa",
-     "name_ar": "روبيان دم ميسا",
-     "price": [
-      "53"
-     ],
-     "desc": [
-      "Prawns made in chef special masala medium spicy cooked in Indian style",
-      "روبيان محضر في ماسالا الشيف الخاصة متوسطة حارة مطبوخة على الطريقة الهندية"
-     ],
-     "img": "assets/menu/mughlai/Jhinga-Dum-Missa.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Rice & Biryani",
-   "items": [
-    {
-     "name": "Steam Rice",
-     "name_ar": "رز بالبخار",
-     "price": [
-      "19"
-     ],
-     "desc": [],
-     "img": "assets/menu/mughlai/Steam-Rice.jpg"
-    },
-    {
-     "name": "Jeera Rice",
-     "name_ar": "رز جيرا",
-     "price": [
-      "22"
-     ],
-     "desc": [
-      "Rice flavored with cumin seeds and coriander",
-      "أرز بنكهة بذور الكمون والكزبرة"
-     ],
-     "img": "assets/menu/mughlai/Jeera-Rice.jpg"
-    },
-    {
-     "name": "Ghee Rice",
-     "name_ar": "رز بالسمن",
-     "price": [
-      "24"
-     ],
-     "desc": [
-      "Rice made with ghee, whole spices, onions and cashews",
-      "أرز مُحضَّر بالسمن، والتوابل الصحيحة، والبصل، والكاجو"
-     ],
-     "img": "assets/menu/mughlai/Ghee-Rice.jpg"
-    },
-    {
-     "name": "Prawns Biryani",
-     "name_ar": "برياني الروبيان",
-     "price": [
-      "54"
-     ],
-     "desc": [
-      "Rice and prawns cooked with herbs and spices",
-      "أرز و روبيان مطبوخ مع الأعشاب و البهارات"
-     ],
-     "img": "assets/menu/mughlai/Jhinga-Biryani.jpg"
-    },
-    {
-     "name": "Fish Tikka Biryani",
-     "name_ar": "برياني سمك تيكا",
-     "price": [
-      "52"
-     ],
-     "desc": [
-      "Tandoori Boneless fish cubes cooked in special Sigdi fish masala",
-      "مكعبات سمك تندوري مسحب مطبوخة في ماسالا سمك سيجدي الخاصة"
-     ],
-     "img": "assets/menu/mughlai/Machli-Tikka-Biryani.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Rotis & Naans",
-   "items": [
-    {
-     "name": "Tandoori Roti / Butter Roti",
-     "name_ar": "تندوري روتي / روتي بالزبدة",
-     "price": [
-      "03 / 3.5"
-     ],
-     "desc": [
-      "Fluffy whole wheat flour Indian bread from clay oven",
-      "خبز هندي من دقيق القمح الكامل الرقيق من فرن الطين"
-     ],
-     "img": "assets/menu/mughlai/Tandoori-Roti.jpg"
-    },
-    {
-     "name": "Naan / Butter Naan",
-     "name_ar": "أنا /زبدة أنا",
-     "price": [
-      "4.50 / 5.00"
-     ],
-     "desc": [
-      "Fluffy Indian bread made from fine wheat flour",
-      "خبز هندي رقيق مصنوع من دقيق القمح الناعم"
-     ],
-     "img": "assets/menu/mughlai/Naan.jpg"
-    },
-    {
-     "name": "Paratha / Butter Paratha",
-     "name_ar": "براتا / براتا بالزبدة",
-     "price": [
-      "4.50 /5.00"
-     ],
-     "desc": [
-      "Aromatic rice delicately flavored with cumin seeds and garnished with coriander",
-      "رأرز عطري بنكهة بذور الكمون ومزين بالكزبرة"
-     ],
-     "img": "assets/menu/mughlai/Paratha.jpg"
-    },
-    {
-     "name": "Garlic Naan",
-     "name_ar": "نان بالثوم",
-     "price": [
-      "06"
-     ],
-     "desc": [
-      "Fluffy Indian bread, made from wheat flour and a hint of garlic",
-      "خبز هندي رقيق، مصنوع من دقيق القمح وقليل من الثوم"
-     ],
-     "img": "assets/menu/mughlai/Garlic-Naan.jpg"
-    },
-    {
-     "name": "Cheese Naan",
-     "name_ar": "نان بالجبن",
-     "price": [
-      "09"
-     ],
-     "desc": [
-      "Prawns made in chef special masala medium spicy cooked in Indian style",
-      "روبيان محضر في ماسالا الشيف الخاصة متوسطة حارة مطبوخة على الطريقة الهندية"
-     ],
-     "img": "assets/menu/mughlai/Cheese-Naan.jpg"
-    },
-    {
-     "name": "Garlic Cheese Naan",
-     "name_ar": "خبز نان بالثوم والجبن",
-     "price": [
-      "10"
-     ],
-     "desc": [
-      "Rice flavored with cumin seeds and coriander",
-      "أرز بنكهة بذور الكمون والكزبرة"
-     ],
-     "img": "assets/menu/mughlai/Garlic-Cheese-Naan.jpg"
-    }
-   ]
-  }
- ],
- "Chinese-Cuisine.html": [
-  {
-   "section": "Veg Soup",
-   "items": [
-    {
-     "name": "Manchow Soup",
-     "name_ar": "سحساء المانشو",
-     "price": [
-      "14"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Veg-Manchow-Soup.jpg"
-    },
-    {
-     "name": "Sweet Corn Soup",
-     "name_ar": "شوربة الذرة الحلوة",
-     "price": [
-      "14"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Veg-Sweet-Corn-Soup.jpg"
-    },
-    {
-     "name": "Cream of Tomato",
-     "name_ar": "شوربة الطماطم بالكريمة",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Veg-Cream-of-Tomato.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Non Veg Soups",
-   "items": [
-    {
-     "name": "Lemon Coriander Soup",
-     "name_ar": "Chicken / Prawns",
-     "price": [
-      "15 / 22"
-     ],
-     "desc": [
-      "A bright, zesty, and aromatic broth filled with finely chopped vegetables, tender chicken or prawns, and vibrant herbs.",
-      "مرقٌ غني بالنكهات المنعشة والعبق الزكي، يزخر بالخضروات المقطعة بدقة، وقطع الدجاج أو الروبيان الطرية، والأعشاب الطازجة النابضة بالحيوية."
-     ],
-     "img": "assets/menu/chinese/Veg-Lemon-Grass-Soup.jpg"
-    },
-    {
-     "name": "Clear Soup",
-     "name_ar": "Chicken / Prawns",
-     "price": [
-      "15 / 22"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Clear-Soup.jpg"
-    },
-    {
-     "name": "Hot & Sour Soup",
-     "name_ar": "Chicken / Prawns",
-     "price": [
-      "20 / 24"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Prawns-Hot-and-Sour-Soup.jpg"
-    },
-    {
-     "name": "Tom Yam Soup",
-     "name_ar": "Chicken / Prawns",
-     "price": [
-      "20 / 24"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Veg-Tom-Yum-Soup.jpg"
-    },
-    {
-     "name": "Sweet Corn Soup",
-     "name_ar": "Chicken / Prawns",
-     "price": [
-      "20 / 24"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Chicken-Sweet-Corn-Soup.jpg"
-    },
-    {
-     "name": "Manchow Soup",
-     "name_ar": "Chicken / Prawns",
-     "price": [
-      "20 / 24"
-     ],
-     "desc": [
-      "A rich, melt-in-the-mouth North Indian appetizer featuring paneer cubes marinated in a creamy blend of yogurt, cream, cheese, and mild spices",
-      "مقبلات غنية من شمال الهند تذوب في الفم، وتتألف من مكعبات جبن \"البانير\" المتبلة في مزيج كريمي يجمع بين الزبادي والقشدة والجبن والتوابل الخفيفة."
-     ],
-     "img": "assets/menu/chinese/Chicken-Manchow-Soup.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Chicken Appetizers",
-   "items": [
-    {
-     "name": "Chicken Chilli Basil",
-     "name_ar": "دجاج بالفلفل الحار والريحان",
-     "price": [
-      "42"
-     ],
-     "desc": [
-      "Flash-fry minced or diced chicken with chopped garlic and Thai chilies, toss in a savory glaze of soy and fish sauce, and fold in fresh basil leaves until perfectly wilted",
-      "شوّح الدجاج المفروم أو المقطّع إلى مكعبات بسرعة مع الثوم المفروم وفلفل التشيلي التايلاندي، ثم قلّبه في مزيج لذيذ من صلصة الصويا وصلصة السمك، وأضف إليه أوراق الريحان الطازجة مع التقليب حتى تذبل تماماً."
-     ],
-     "img": "assets/menu/chinese/Chicken-Chilli-Basil.jpg"
-    },
-    {
-     "name": "Kung Pao Chicken",
-     "name_ar": "دجاج على طريقة شنغهاي",
-     "price": [
-      "42"
-     ],
-     "desc": [
-      "Diced Chicken sauteed in a sweet and spicy red sauce, garnished with cashew nuts and spring onions",
-      "قطع دجاج مُشوّحة في صلصة حمراء حلوة وحارّة، ومُزيّنة بحبات الكاجو والبصل الأخضر."
-     ],
-     "img": "assets/menu/chinese/Kung-Pao-Chicken-starter.jpg"
-    },
-    {
-     "name": "Sizzling Chicken",
-     "name_ar": "دجاج ساخن (على الصاج)",
-     "price": [
-      "44"
-     ],
-     "desc": [
-      "Cooked with bell peppers, cashew nuts and seasoned with soya sauce and served on hot plate",
-      "مطهوة مع الفلفل الحلو والكاجو ومتبلة بصلصة الصويا وتقدم على طبق ساخن"
-     ],
-     "img": "assets/menu/chinese/Sizzling.jpg"
-    },
-    {
-     "name": "Teriyaki Chicken",
-     "name_ar": "دجاج ترياكي",
-     "price": [
-      "39"
-     ],
-     "desc": [
-      "Chicken cubes are infused with tasty teriyaki Asian flavors. Then cook them on wooden skewers on a hot grill.",
-      "تُتبَّل مكعبات الدجاج بنكهات الترياكي الآسيوية اللذيذة، ثم تُطهى في أسياخ خشبية على شواية ساخنة."
-     ],
-     "img": "assets/menu/chinese/Teriyaki-Chicken.jpg"
-    },
-    {
-     "name": "Chicken Black Pepper Dry",
-     "name_ar": "دجاج بالفلفل الأسود (جاف)",
-     "price": [
-      "40"
-     ],
-     "desc": [
-      "Chicken tossed in butter and garlic topped with crushed black pepper.",
-      "دجاج مُقلّب في الزبدة والثوم، ومُغطّى بالفلفل الأسود المجروش."
-     ],
-     "img": "assets/menu/chinese/Black-Pepper-Dry.jpg"
-    },
-    {
-     "name": "Chicken Butter Garlic",
-     "name_ar": "دجاج بالزبدة والثوم",
-     "price": [
-      "44"
-     ],
-     "desc": [
-      "Crispy, bite-sized chicken tossed in a rich, glossy, and savory garlic butter sauce.",
-      "قطع دجاج مقرمشة بحجم اللقمة، مغطاة بصلصة غنية ولامعة ولذيذة من الزبدة والثوم."
-     ],
-     "img": "assets/menu/chinese/Chicken-Butter-Garlic.jpg"
-    },
-    {
-     "name": "Crispy Spinanch Chicken",
-     "name_ar": "دجاج بالسبانخ مقرمش",
-     "price": [
-      "45"
-     ],
-     "desc": [
-      "Crispy chicken tossed in red sweet and spicy sauce garnished with crispy spinach",
-      "دجاج مقرمش متبل بصلصة حمراء حلوة وحارة ومزينة بالسبانخ المقرمشة"
-     ],
-     "img": "assets/menu/chinese/Crispy-Spinanch-Chicken.jpg"
-    },
-    {
-     "name": "Apple Chicken",
-     "name_ar": "دجاج التفاح",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Chicken tossed in red sauce",
-      "دجاج متبل بالصلصة الحمراء"
-     ],
-     "img": "assets/menu/chinese/Apple-Chicken.jpg"
-    },
-    {
-     "name": "Chicken Barbeque",
-     "name_ar": "دجاج باربيكيو",
-     "price": [
-      "45"
-     ],
-     "desc": [
-      "A sweet, savory, and sticky dish featuring flavors like five-spice, soy sauce, and hoisin.",
-      "طبق يجمع بين المذاق الحلو والمالح وقوامٍ لزج، ويتميز بنكهات مثل خلطة التوابل الخمسة، وصلصة الصويا، وصلصة الهويسين."
-     ],
-     "img": "assets/menu/chinese/Chicken-Barbeque.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Prawns Appetizers",
-   "items": [
-    {
-     "name": "Thai Basil Prawns",
-     "name_ar": "الروبيان بالريحان التايلاندي",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Prawns stir-fried in a savory sauce with fresh chili, garlic, and peppery Thai basil, it delivers a punchy flavor profile.",
-      "يُقلى الروبيان في صلصة غنية بالنكهات مع الفلفل الحار الطازج والثوم وريحان تايلاندي ذي نكهة لاذعة، ليقدم تجربةً غنيةً بنكهات قوية ومميزة."
-     ],
-     "img": "assets/menu/chinese/Thai-Basil-Prawns.jpg"
-    },
-    {
-     "name": "Teriyaki Prawns",
-     "name_ar": "روبيان بتتبيلة الترياكي",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Combines succulent, quickly seared prawns with a sticky, savory-sweet homemade teriyaki glaze and crunchy vegetables.",
-      "يجمع بين الروبيان الطري والمُشوّح سريعاً، وصلصة \"ترياكي\" منزلية الصنع (ذات قوام كثيف ومذاق يجمع بين الملوحة والحلاوة)، والخضروات المقرمشة."
-     ],
-     "img": "assets/menu/chinese/Teriyaki-Prawns.jpg"
-    },
-    {
-     "name": "Prawns Chilli Basil",
-     "name_ar": "الروبيان بالفلفل الحار والريحان",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Prawns with the vibrant punch of fresh basil, garlic, and hot chilies.",
-      "الروبيان بنكهة قوية ومميزة تجمع بين الريحان الطازج والثوم والفلفل الحار."
-     ],
-     "img": "assets/menu/chinese/Prawns-Chilli-Basil.jpg"
-    },
-    {
-     "name": "Black Pepper Dry",
-     "name_ar": "فلفل أسود مجفف",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Prawns tossed in butter and garlic topped with crushed black pepper",
-      "روبيان مُقلّب في الزبدة والثوم، ومُغطى بالفلفل الأسود المجروش."
-     ],
-     "img": "assets/menu/chinese/Black-Pepper-Dry.jpg"
-    },
-    {
-     "name": "Prawns Butter Garlic",
-     "name_ar": "الروبيان بالزبدة والثوم",
-     "price": [
-      "45"
-     ],
-     "desc": [
-      "Crispy bite-sized Prawns tossed in a rich, glossy, and savory garlic butter sauce.",
-      "قطع روبيان مقرمشة بحجم اللقمة، مغطاة بصلصة غنية ولامعة ولذيذة من الزبدة والثوم."
-     ],
-     "img": "assets/menu/chinese/Prawns-Butter-Garlic.jpg"
-    },
-    {
-     "name": "Prawns Butter Pepper Garlic",
-     "name_ar": "الروبيان بالزبدة والفلفل والثوم",
-     "price": [
-      "48"
-     ],
-     "desc": [
-      "A buttery, aromatic stir-fry cooked in a wok. Toss peeled, deveined prawns in a mix of butter, freshly minced garlic, cracked black pepper",
-      "طبق مقلي غني بالزبدة وذو رائحة عطرية، يُطهى في مقلاة ووك. يُقلب الروبيان المقشر والمنظف في مزيج من الزبدة والثوم المفروم الطازج والفلفل الأسود المطحون."
-     ],
-     "img": "assets/menu/chinese/Prawns-Butter-Pepper-Garlic.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Fish Appetizers",
-   "items": [
-    {
-     "name": "Fish Finger",
-     "name_ar": "أصابع السمك",
-     "price": [
-      "48"
-     ],
-     "desc": [
-      "Crispy, baton-shaped pieces of boneless white fish that are marinated, coated in breadcrumbs or batter, and deep-fried or baked until golden",
-      "قطع من السمك الأبيض الخالي من العظم، ذات شكل طولي (أصابع)، تُتبل وتُغلف بفتات الخبز أو بخليط التغطية (العجينة السائلة)، ثم تُقلى في زيت غزير أو تُخبز حتى تكتسب لوناً ذهبياً."
-     ],
-     "img": "assets/menu/chinese/Fish-Finger.jpg"
-    },
-    {
-     "name": "Golden Fried Fish",
-     "name_ar": "سمك مقلي ذهبي",
-     "price": [
-      "45"
-     ],
-     "desc": [
-      "Bite-sized pieces of tender white fish in a seasoned batter or breadcrumb coating, deep-fried until shatteringly crispy and golden brown.",
-      "قطع صغيرة من السمك الأبيض الطري، مغلفة بخليط متبل أو بفتات الخبز، ومقلية في زيت غزير حتى تصبح ذهبية اللون ومقرمشة للغاية."
-     ],
-     "img": "assets/menu/chinese/Golden-Fried-Fish.jpg"
-    },
-    {
-     "name": "Teriyaki Fish",
-     "name_ar": "سمك بتتبيلة الترياكي",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Combines succulent, quickly seared fish with a sticky, savory-sweet homemade teriyaki glaze and crunchy",
-      "يجمع بين السمك الطري المُحَمَّر سريعاً، وصلصة \"ترياكي\" منزلية الصنع ذات قوام كثيف ومذاق يمزج بين الملوحة والحلاوة، مع إضافة لمسة مقرمشة."
-     ],
-     "img": "assets/menu/chinese/Teriyaki-Fish.jpg"
-    },
-    {
-     "name": "Fish Black Pepper Dry",
-     "name_ar": "سمك بالفلفل الأسود (جاف)",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Fish tossed in butter and garlic topped with crushed black pepper",
-      "سمك مُقلّب في الزبدة والثوم، ومُغطّى بالفلفل الأسود المطحون"
-     ],
-     "img": "assets/menu/chinese/Fish-Black-Pepper-Dry.jpg"
-    },
-    {
-     "name": "Fish Red Chilli Dry",
-     "name_ar": "سمك بالفلفل الأحمر الحار (مجفف)",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Crispy, batter-fried boneless fish cubes tossed in a high-heat wok with garlic, ginger, onions, bell peppers, soy sauce, and spicy red chilli.",
-      "مكعبات سمك مقلية ومقرمشة (مغلفة بخليط العجين)، تُقلّب في مقلاة ساخنة مع الثوم، والزنجبيل، والبصل، والفلفل الملون، وصلصة الصويا، والفلفل الأحمر الحار."
-     ],
-     "img": "assets/menu/chinese/Red-Chilli-Dry-Fish.jpg"
-    },
-    {
-     "name": "Butter Garlic Fish",
-     "name_ar": "سمك بالزبدة والثوم",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Crispy bite-sized Fish tossed in a rich, glossy, and savory garlic butter sauce.",
-      "قطع سمك مقرمشة بحجم اللقمة، مغمّسة في صلصة غنية ولامعة ولذيذة من الزبدة والثوم."
-     ],
-     "img": "assets/menu/chinese/Butter-Garlic-Fish.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Vegetable Main Courses",
-   "items": [
-    {
-     "name": "Veg Manchurian Gravy",
-     "name_ar": "صلصة منشوريا النباتية",
-     "price": [
-      "29"
-     ],
-     "desc": [
-      "Semi gravy dish made with deep fried veg balls tossed in a soya sauce based thick manchurian gravy.",
-      "طبق يتميز بصلصة كثيفة (شبه سائلة)، يتكون من كرات الخضار المقلية بعمق والممزوجة بصلصة \"المانشوريان\" السميكة المعتمدة على صلصة الصويا."
-     ],
-     "img": "assets/menu/chinese/Veg-Manchurian-Sauce.jpg"
-    },
-    {
-     "name": "Stir Fried Exotic Veggies",
-     "name_ar": "خضروات متنوعة ومميزة مقلية",
-     "price": [
-      "36"
-     ],
-     "desc": [
-      "Tossing exotic veggies like bok choy, snow peas, mushrooms, and baby corn in a rich sauce.",
-      "تقليب خضروات متنوعة وغير تقليدية - مثل البوك تشوي، والبازلاء السكرية، والفطر، والذرة الصغيرة - في صلصة غنية."
-     ],
-     "img": "assets/menu/chinese/Exotic-Veggies-with-Choice-of-Sauce.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Non-Veg Main Courses",
-   "items": [
-    {
-     "name": "Manchurian Gravy - Chicken / Fish / Prawns",
-     "name_ar": "كونغ باو جاف - دجاج / سمك / روبيان",
-     "price": [
-      "Chicken - 37 / Fish - 39 / Prawns - 41"
-     ],
-     "desc": [
-      "Fired Chicken / Fish / Prawns pieces in a ginger, garlic and Chinese sauce based thick gravy",
-      "يقطع دجاج / سمك / روبيان مشوية في مرق سميك بالزنجبيل والثوم والصلصة الصينية"
-     ],
-     "img": "assets/menu/chinese/Chicken-Manchurian-Gravy.jpg"
-    },
-    {
-     "name": "Schezwan Sauce - Chicken / Fish / Prawns",
-     "name_ar": "صلصة شيزوان - دجاج / سمك / روبيان",
-     "price": [
-      "Chicken - 35 / Fish - 39 / Prawns - 41"
-     ],
-     "desc": [
-      "Chicken / Fish / Prawns cooked in spicy red sauce",
-      "دجاج / سمك / روبيان مطبوخ في صلصة حمراء حارة"
-     ],
-     "img": "assets/menu/chinese/Veg-Manchurian-Schezwan-Gravy.jpg"
-    },
-    {
-     "name": "Kung Pao Gravy - Chicken / Fish / Prawns",
-     "name_ar": "مرق كونغ باو - دجاج / سمك / روبيان",
-     "price": [
-      "Chicken - 37 / Fish - 39 Prawns - 41"
-     ],
-     "desc": [
-      "Chicken / Fish / Prawns cooked in sweet & spicy sauce",
-      "دجاج / سمك / روبيان مطبوخ في صلصة حلوة وحارة"
-     ],
-     "img": "assets/menu/chinese/Kung-Pao-Chicken.jpg"
-    },
-    {
-     "name": "Soya Chilli Garlic Sauce - Chicken / Fish / Prawns",
-     "name_ar": "صلصة الصويا والثوم والفلفل الحار - دجاج / سمك / روبيان",
-     "price": [
-      "Chicken - 36 / Fish - 41 / Prawns - 45"
-     ],
-     "desc": [
-      "Chicken / Fish / Prawns Toss crispy, batter-fried Chicken / Fish / Prawns in a bold, savory sauce made from dark soy sauce, minced ginger, heavy garlic, red chili flakes, and vinegar",
-      "دجاج / سمك / روبيان: تُقلّب قطع الدجاج أو السمك أو الروبيان المقرمشة (والمغطاة بطبقة مقلية من العجين) في صلصة غنية وقوية النكهة، مُعدّة من صلصة الصويا الداكنة، والزنجبيل المفروم، وكمية وفيرة من الثوم، ورقائق الفلفل الأحمر الحار، والخل."
-     ],
-     "img": "assets/menu/chinese/Soya-Chilli-Garlic-Sauce.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Rice",
-   "items": [
-    {
-     "name": "Fried Rice - Chicken / Prawns / Mix",
-     "name_ar": "أرز مقلي - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 38 / Prawns - 44 / Mix - 45"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Chicken-Fried-Rice.jpg"
-    },
-    {
-     "name": "Schezhwan Rice - Chicken / Prawns / Mix",
-     "name_ar": "أرز سيتشوان - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 39 / Prawns - 44 / Mix - 45"
-     ],
-     "desc": [],
-     "img": "assets/menu/chinese/Chicken-Schezhwan-Rice.jpg"
-    },
-    {
-     "name": "Mangolian Pot Rice - Chicken / Prawns / Mix",
-     "name_ar": "أرز القدر المنغولي - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 45 / Prawns - 48 / Mix - 49"
-     ],
-     "desc": [
-      "Baby corn, american corn, broccoli and black shitake mushroom sauteed in soya sauce cooked in clay pot",
-      "ذرة صغيرة، ذرة أمريكية، بروكلي وفطر شيتاكي أسود مقلي في صلصة الصويا مطبوخ في وعاء فخا"
-     ],
-     "img": "assets/menu/chinese/Mongolian-Pot-Rice.jpg"
-    },
-    {
-     "name": "Pot Rice Non Spicy - Chicken / Prawns / Mix",
-     "name_ar": "أرز في وعاء فخاري (غير حار) - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 43 / Prawns - 45 / Mix - 49"
-     ],
-     "desc": [
-      "Steamed rice flavored with aromatic red curry cooked in clay pot",
-      "أرز مطهو على البخار بنكهة الكاري الأحمر العطري المطبوخ في وعاء فخار"
-     ],
-     "img": "assets/menu/chinese/Thai-Pot-Rice-Chicken.jpg"
-    },
-    {
-     "name": "Wong Rice - Chicken / Prawns / Mix",
-     "name_ar": "أرز وونغ - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 43 / Prawns - 45 / Mix - 49"
-     ],
-     "desc": [
-      "Fried rice topped with chicken / prawns sauteed in schezwan sauce",
-      "أرز مقلي يعلوه دجاج أو روبيان مُشوّح في صلصة سيتشوان."
-     ],
-     "img": "assets/menu/chinese/Wong-Rice-Chicken.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Noodles",
-   "items": [
-    {
-     "name": "Hakka Noodles - Chicken / Prawns / Mix",
-     "name_ar": "نودلز هاكا - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 41 / Prawns - 44 / Mix - 45"
-     ],
-     "desc": [
-      "Noodles tossed on high heat in a wok with crunchy vegetables, soy sauce, garlic, and spices.",
-      "نودلز تُقلّب على نار عالية في مقلاة \"الوك\" مع خضروات مقرمشة، وصلصة الصويا، والثوم، والتوابل."
-     ],
-     "img": "assets/menu/chinese/Hakka-Noodles.jpg"
-    },
-    {
-     "name": "Schezwan Noodles - Chicken / Prawns / Mix",
-     "name_ar": "نودلز على طريقة \"سيتشوان\" - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 42 / Prawns - 45 / Mix - 46"
-     ],
-     "desc": [
-      "Noodles are a fiery, tangy Indo-Chinese dish made by stir-frying boiled noodles, crisp vegetables, and your choice of protein with a bold, garlicky Schezwan sauce.",
-      "تُعد النودلز طبقاً هندو-صينياً يتميز بمذاق حار ولاذع، ويُحضر عن طريق تقليب النودلز المسلوقة والخضروات المقرمشة ونوع البروتين المفضل لديك مع صلصة \"سيتشوان\" (Schezwan) الغنية بنكهة الثوم القوية."
-     ],
-     "img": "assets/menu/chinese/Schezwan-Noodles.jpg"
-    },
-    {
-     "name": "Chopsuey - Chicken / Prawns / Mix",
-     "name_ar": "تشوب سوي - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 43 / Prawns - 47 / Mix - 49"
-     ],
-     "desc": [
-      "A popular Indo-Chinese fusion dish that features a bed of crispy, golden-fried noodles topped with a savory, sweet, and tangy gravy. It is loaded with stir-fried chicken or prawns, colorful crunchy vegetables, and coated in a glossy tomato and soy-based sauce.",
-      "طبق شهير يجمع بين المطبخين الهندي والصيني، يتكون من قاعدة من المعكرونة المقلية المقرمشة والذهبية اللون، تعلوها صلصة غنية تجمع بين المذاق المالح والحلو والحامض. يزخر الطبق بقطع الدجاج أو الروبيان المقلي مع الخضروات الملونة والمقرمشة، وتغلفه جميعاً صلصة لامعة تعتمد في تحضيرها على الطماطم وصلصة الصويا."
-     ],
-     "img": "assets/menu/chinese/Chicken-American-Choysuey.jpg"
-    },
-    {
-     "name": "Mandarian Noodles - Chicken / Prawns / Mix",
-     "name_ar": "نودلز الماندرين - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 41 / Prawns - 45 / Mix - 49"
-     ],
-     "desc": [
-      "Pan Fried Crispy Noodles topped with shredded Veggies Green Chilly sauteed in ginger soya sauce",
-      "نودلز مقلية مقرمشة مغطاة بالخضار المبشورة والفلفل الأخضر المقلي في صلصة الصويا بالزنجبيل"
-     ],
-     "img": "assets/menu/chinese/Mandarin-Chicken-Noodles.jpg"
-    },
-    {
-     "name": "Thai Pot Noodles - Chicken / Prawns / Mix",
-     "name_ar": "نودلز تايلاندية في كوب - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 41 / Prawns - 45 / Mix - 49"
-     ],
-     "desc": [
-      "Noodles tossed on high heat in a wok with crunchy vegetables, soy sauce, garlic, and spices.",
-      "نودلز تُقلّب على نار عالية في مقلاة \"الوك\" مع خضروات مقرمشة، وصلصة الصويا، والثوم، والتوابل."
-     ],
-     "img": "assets/menu/chinese/Thai-Pot-Noodles.jpg"
-    },
-    {
-     "name": "Pan Fried Noodles - Chicken / Prawns / Mix",
-     "name_ar": "نودلز مقلية - دجاج / روبيان / مشكل",
-     "price": [
-      "Chicken - 41 / Prawns - 46 / Mix - 50"
-     ],
-     "desc": [
-      "Crispy on the outside, tender on the inside egg noodles topped with a savory stir-fry of marinated chicken or prawns and crisp vegetables.",
-      "نودلز البيض المقرمشة من الخارج والطريّة من الداخل، تعلوها تشكيلة لذيذة ومقلية من الدجاج أو الروبيان المتبّل والخضروات الطازجة المقرمشة."
-     ],
-     "img": "assets/menu/chinese/Pan-Fried-Noodles.jpg"
-    }
-   ]
-  }
- ],
- "Tawa-Dishes.html": [
-  {
-   "section": "Starters",
-   "items": [
-    {
-     "name": "Chicken Bhuna Tawa Roll",
-     "name_ar": "رول دجاج مقلي",
-     "price": [
-      "24"
-     ],
-     "desc": [
-      "Soft flatbread filled with chicken tossed in a flavorful bhuna masala",
-      "خبز مسطح طري محشو بقطع الدجاج الممزوجة بتتبيلة \"بهونا ماسالا\" الغنية بالنكهات"
-     ],
-     "img": "assets/menu/tawa/Chicken-Tawa-Bhuna-Masala.jpg"
-    },
-    {
-     "name": "Chicken Tawa Baida Roti",
-     "name_ar": "خبز زبدة بالدجاج مقلي",
-     "price": [
-      "26"
-     ],
-     "desc": [
-      "Crispy egg-layered roti stuffed with seasoned chicken and aromatic spices.",
-      "خبز \"الروتي\" المقرمش المضاف إليه طبقة من البيض، والمحشو بالدجاج المتبل والتوابل العطرية."
-     ],
-     "img": "assets/menu/tawa/Chicken-Tawa-Baida-Roti.jpg"
-    },
-    {
-     "name": "Mutton Bhuna Tawa Roll",
-     "name_ar": "رول لحم ضأن مقلي",
-     "price": [
-      "27"
-     ],
-     "desc": [
-      "Soft flatbread filled with succulent mutton and rich bhuna masala.",
-      "خبز مسطح طري محشو بلحم الضأن الشهي وتتبيلة \"بهونا\" الغنية."
-     ],
-     "img": "assets/menu/tawa/Mutton-Bhuna-Tawa-Roll.jpg"
-    },
-    {
-     "name": "Chicken Naan Sandwich",
-     "name_ar": "شطيرة نان بالدجاج",
-     "price": [
-      "22"
-     ],
-     "desc": [
-      "Soft naan filled with tender chicken and flavorful seasonings.",
-      "خبز النان الطري المحشو بالدجاج الطري والتوابل الغنية بالنكهة."
-     ],
-     "img": "assets/menu/tawa/Chicken-Naan-Sandwich.jpg"
-    },
-    {
-     "name": "Chicken Pappe Sandwich",
-     "name_ar": "شطيرة دجاج \"بابي”",
-     "price": [
-      "24"
-     ],
-     "desc": [
-      "A savory sandwich filled with seasoned chicken.",
-      "شطيرة شهية محشوة بالدجاج المتبل."
-     ],
-     "img": "assets/menu/tawa/Chicken-Pappe-Sandwich.jpg"
-    },
-    {
-     "name": "Chicken Cheese Baida Roti",
-     "name_ar": "خبز بالبيض والدجاج والجبن",
-     "price": [
-      "27"
-     ],
-     "desc": [
-      "Crispy egg-layered roti stuffed with chicken and melted cheese.",
-      "مزيج فاكهي يجمع بين التوت الأسود والليمونخبز الروتي المقرمش المضاف إليه طبقات من البيض، والمحشو بالدجاج والجبن المذاب."
-     ],
-     "img": "assets/menu/tawa/Chicken-Tawa-Cheese-Baida-Roti.jpg"
-    },
-    {
-     "name": "Mutton Kheema Baida Roti",
-     "name_ar": "لحم ضأن كيما بيدا خبز",
-     "price": [
-      "28"
-     ],
-     "desc": [
-      "Crispy egg-layered roti stuffed with aromatic minced mutton.",
-      "خبز روتي مقرمش متعدد الطبقات محشو بلحم ضأن مفروم عطري."
-     ],
-     "img": "assets/menu/tawa/Mutton-Kheema-Baida-Roti.jpg"
-    },
-    {
-     "name": "Mutton Cheese Roll",
-     "name_ar": "رول لحم ضأن بالجبنة",
-     "price": [
-      "27"
-     ],
-     "desc": [
-      "Soft flatbread filled with succulent mutton and melted cheese.",
-      "خبز مسطح طري محشو بلحم الضأن الشهي والجبن المذاب."
-     ],
-     "img": "assets/menu/tawa/Mutton-Cheese-Roll.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Tawa Maincourse",
-   "items": [
-    {
-     "name": "Bheja Tawa Masala",
-     "name_ar": "مخ ضأن علي الصاجا",
-     "price": [
-      "45"
-     ],
-     "desc": [
-      "Brain cooked with onions, tomatoes and traditional Indian spices.",
-      "مخ مطهو مع البصل والطماطم والتوابل الهندية التقليدية."
-     ],
-     "img": "assets/menu/tawa/Bheja-Masala.jpg"
-    },
-    {
-     "name": "Bheja Tawa Kalimiri",
-     "name_ar": "مخ ضأن كالي ميري",
-     "price": [
-      "45"
-     ],
-     "desc": [
-      "Brain cooked with freshly crushed black pepper and aromatic spices.",
-      "مزيج فاكهي يجمع بين التوت الأسود والليمونمخٌّ مطهوٌّ مع فلفل أسود مطحونٍ طازجاً وتوابل عطرية."
-     ],
-     "img": "assets/menu/tawa/Bheja-Kalimiri.jpg"
-    },
-    {
-     "name": "Gurda Masala",
-     "name_ar": "كبدة ماسالا",
-     "price": [
-      "47"
-     ],
-     "desc": [
-      "Kidney cooked in a rich, flavorful masala.",
-      "مزيج فاكهي يجمع بين التوت الأسود والليمون الطازج والنعناع، ​​مع لمسةكلى مطبوخة في صلصة \"ماسالا\" غنية وذات نكهة قوية."
-     ],
-     "img": "assets/menu/tawa/Gurda-Masala.jpg"
-    },
-    {
-     "name": "Katakat",
-     "name_ar": "كاتاكات",
-     "price": [
-      "48"
-     ],
-     "desc": [
-      "A traditional specialty of finely chopped meat, tossed with onions, tomatoes and aromatic spices.",
-      "طبق تقليدي متميز يتكون من لحم مفروم ناعماً، مضافاً إليه البصل والطماطم وتوابل عطرية."
-     ],
-     "img": "assets/menu/tawa/Katakat.jpg"
-    },
-    {
-     "name": "Fish Tawa Masala",
-     "name_ar": "سمك مقلي ماسالا",
-     "price": [
-      "44"
-     ],
-     "desc": [
-      "Fish coated in a flavorful blend of traditional Indian spices.",
-      "مزيج فاكهي يجمع بين التوت الأسود والليمون الطازجسمك مغطى بمزيج غني بالنكهات من التوابل الهندية التقليدية."
-     ],
-     "img": "assets/menu/tawa/Fish-Tawa-Masala.jpg"
-    },
-    {
-     "name": "Jhinga Tawase",
-     "name_ar": "روبيان علي الصاجs",
-     "price": [
-      "46"
-     ],
-     "desc": [
-      "Juicy prawns tossed with onions, tomatoes and aromatic spices.",
-      "روبيان غني بالعصارة، ممزوج مع البصل والطماطم والتوابل العطرية."
-     ],
-     "img": "assets/menu/tawa/Jhinga-Tawase.jpg"
-    }
-   ]
-  }
- ],
- "kids-menu.html": [
-  {
-   "section": "Kids Special",
-   "items": [
-    {
-     "name": "Junior’s Sandwich",
-     "name_ar": "شطيرة جونيور",
-     "price": [
-      "19"
-     ],
-     "desc": [
-      "Soft bread filled with tender shredded chicken and creamy mayonnaise, served with potato crisps."
-     ],
-     "img": null
-    },
-    {
-     "name": "Junior’s Hakka Noodles (Chicken or Veg)",
-     "name_ar": "نودلز هاكا جونيور - دجاج أو خضار (دجاج أو خضار)",
-     "price": [
-      "20"
-     ],
-     "desc": [
-      "Soft noodles tossed with mild seasoning, available with your choice of tender chicken or fresh vegetables."
-     ],
-     "img": null
-    },
-    {
-     "name": "Little Rice Bowl",
-     "name_ar": "صحن رز الصغير",
-     "price": [
-      "22"
-     ],
-     "desc": [
-      "Fluffy rice topped with golden crispy chicken bites."
-     ],
-     "img": null
-    },
-    {
-     "name": "Mini Kebabs",
-     "name_ar": "كباب صغير",
-     "price": [
-      "25"
-     ],
-     "desc": [
-      "Tender chicken kebabs served with yogurt dip and Rice or Naan"
-     ],
-     "img": null
-    },
-    {
-     "name": "French Fries",
-     "name_ar": "بطاطس مقلية",
-     "price": [
-      "10"
-     ],
-     "desc": [
-      "Deep fried potato strips golden, crisp exterior crust, warm and fluffy interior."
-     ],
-     "img": null
-    },
-    {
-     "name": "Chocolate Cookie",
-     "name_ar": "كوكي شوكولاتة",
-     "price": [
-      "06"
-     ],
-     "desc": [
-      "A soft, chocolatey cookie filled with delicious chocolate chips."
-     ],
-     "img": null
-    },
-    {
-     "name": "Apple Juice",
-     "name_ar": "عصير تفاح",
-     "price": [
-      "03"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Orange Juice",
-     "name_ar": "عصير برتقال",
-     "price": [
-      "03"
-     ],
-     "desc": [],
-     "img": null
-    }
-   ]
-  }
- ],
- "Desserts-Juices-Beverages.html": [
-  {
-   "section": "Desserts",
-   "items": [
-    {
-     "name": "Firni",
-     "name_ar": "فيرني",
-     "price": [
-      "10"
-     ],
-     "desc": [],
-     "img": "assets/menu/desserts/firni.jpg"
-    },
-    {
-     "name": "Gajar Halwa",
-     "name_ar": "حلوه بالجزر",
-     "price": [
-      "14"
-     ],
-     "desc": [],
-     "img": "assets/menu/desserts/Gajar-halwa.jpg"
-    },
-    {
-     "name": "Gulab Jamun",
-     "name_ar": "كرات الحليب بالقطر",
-     "price": [
-      "10"
-     ],
-     "desc": [],
-     "img": "assets/menu/desserts/Gulab-Jamun.jpg"
-    }
-   ]
-  },
-  {
-   "section": "Fresh Juices & Lassi",
-   "items": [
-    {
-     "name": "Watermelon",
-     "name_ar": "بطيخ",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Mango",
-     "name_ar": "البرتقالي",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Pineapple",
-     "name_ar": "أناناس",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Sweet Lassi",
-     "name_ar": "لاسي حلو",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Salted Lassi",
-     "name_ar": "لاسي مملح",
-     "price": [
-      "14"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Mango Lassi",
-     "name_ar": "مانجو لاسي",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Rose Lassi",
-     "name_ar": "لاسي بالورد",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    }
-   ]
-  },
-  {
-   "section": "Mocktail & Milkshakes",
-   "items": [
-    {
-     "name": "Lemon Soda",
-     "name_ar": "صودا الليمون",
-     "price": [
-      "15"
-     ],
-     "desc": [
-      "A refreshing blend of lemon and soda, perfectly balanced with a touch of sweetness and salt.",
-      "مزيج منعش من الليمون والصودا، متوازن تماماً مع لمسة من الحلاوة والملوحة."
-     ],
-     "img": null
-    },
-    {
-     "name": "Lemon Mojito",
-     "name_ar": "موهيتو الليمون",
-     "price": [
-      "15"
-     ],
-     "desc": [
-      "A refreshing mix of fresh lemon and mint, served chilled over ice.",
-      "مزيج منعش من الليمون الطازج والنعناع، ​​يُقدَّم بارداً مع الثلج."
-     ],
-     "img": null
-    },
-    {
-     "name": "Blackberry Mojito",
-     "name_ar": "موهيتو التوت الأسود",
-     "price": [
-      "15"
-     ],
-     "desc": [
-      "A fruity blend of blackberry, fresh lemon, and mint, with a touch of sweetness.",
-      "مزيج فاكهي يجمع بين التوت الأسود والليمون الطازج والنعناع، ​​مع لمسة من الحلاوة."
-     ],
-     "img": null
-    },
-    {
-     "name": "Blue Lagoon Mojito",
-     "name_ar": "موهيتو البحيرة الزرقاء",
-     "price": [
-      "15"
-     ],
-     "desc": [
-      "A refreshing blend of zesty lemon, cool mint, and sweet citrus flavors, served over ice.",
-      "مزيج منعش يجمع بين نكهة الليمون الحيوية، والنعناع البارد، والحمضيات الحلوة، يُقدَّم مع الثلج."
-     ],
-     "img": null
-    },
-    {
-     "name": "Chocolate Milkshake",
-     "name_ar": "ميلك شيك الشوكولاتة",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Vanilla Milkshake",
-     "name_ar": "ميلك شيك الفانيليا",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Strawberry Milkshake",
-     "name_ar": "ميلك شيك الفراولة",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    }
-   ]
-  },
-  {
-   "section": "Hot Beverage & Cold Beverage",
-   "items": [
-    {
-     "name": "Black Tea",
-     "name_ar": "شاي أسود",
-     "price": [
-      "03"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Green Tea",
-     "name_ar": "الشاي الأخضر",
-     "price": [
-      "03"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Kadak Chai",
-     "name_ar": "شاي كرك",
-     "price": [
-      "05"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Black Coffee",
-     "name_ar": "قهوة سوداء",
-     "price": [
-      "05"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Espresso",
-     "name_ar": "إسبريسو",
-     "price": [
-      "12"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Caffè Latte",
-     "name_ar": "كافيه لاتيه",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Cappuccino",
-     "name_ar": "كابتشينو",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Cold Coffee",
-     "name_ar": "قهوة باردة",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    },
-    {
-     "name": "Iced Tea",
-     "name_ar": "شاي مثلج",
-     "price": [
-      "15"
-     ],
-     "desc": [],
-     "img": null
-    }
-   ]
-  },
-  {
-   "section": "Water & Soft Drink",
-   "items": [
-    {
-     "name": "Mineral Water - Small / Large",
-     "name_ar": "مياه معدنية - مياه كبيرة /مياه صغيرة",
-     "price": [
-      "03 / 04"
-     ],
-     "desc": [],
-     "img": "assets/menu/desserts/Mineral-Water.jpg"
-    },
-    {
-     "name": "Aerated Drink",
-     "name_ar": "مشروب غازي",
-     "price": [
-      "05"
-     ],
-     "desc": [
-      "Pepsi, Pepsi Lite, 7up, Mirinda"
-     ],
-     "img": "assets/menu/desserts/Aerated-Drinks.jpg"
-    }
-   ]
-  }
- ]
+  ]
 }
