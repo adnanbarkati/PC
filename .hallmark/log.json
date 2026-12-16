@@ -1,5 +1,36 @@
 [
  {
+  "shape": "Feature Stack",
+  "theme": "spore",
+  "axes": "dark/roman-serif/warm",
+  "hero": "stage",
+  "nav": "floating pill",
+  "footer": "letter close",
+  "imagery": "photographs, the restaurant own",
+  "photos": [],
+  "entry": "sigdi/index.html",
+  "fingerprint": "feature-stack/stage/pill/letter/photos",
+  "sections": [
+   "hero-stage",
+   "room-photos",
+   "stack-indian",
+   "stack-chinese",
+   "stack-tawa",
+   "halal-well",
+   "visit",
+   "footer"
+  ],
+  "signature": "the kebab off the charcoal, the stove the name means",
+  "waived": [
+   "77",
+   "83"
+  ],
+  "prompt": "remake sigdimadinah.com, every page, new look, best for the restaurant",
+  "mode": "redesign",
+  "depth": "full",
+  "date": "2026-12-16"
+ },
+ {
   "shape": "Index-First",
   "theme": "werkstatt",
   "axes": "mid/geometric-sans/cool",
